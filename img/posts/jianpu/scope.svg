@@ -1,35 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="762" viewBox="0 0 800 381" role="img">
-<title>一次错页如何转化为可检验的假设</title>
-<desc>按记录重构位置，数字仅示意。旧版把段内的 A 当成全曲调号。候选方案需要恢复两个起点，并在无换调的页面上检查是否引入新错。</desc>
-<rect x="0" y="0" width="800" height="381" fill="white" stroke="none" stroke-width="1.4"/>
-<text x="24" y="35" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输入 · 两处调号</text>
-<text x="476" y="35" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输出 · 作用范围</text>
-<rect x="23" y="57" width="370" height="292" fill="none" stroke="#c4c4bd" stroke-width="1.4"/>
-<text x="46" y="102" fill="#335f7b" text-anchor="start" font-size="27" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1 = D</text>
-<text x="62" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
-<text x="114" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<text x="166" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
-<text x="218" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">4</text>
-<text x="270" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
-<text x="322" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
-<path d="M138 135 L138 185" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
-<path d="M242 135 L242 185" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
-<path d="M348 135 L348 185" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
-<text x="62" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
-<text x="114" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
-<text x="166" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">4</text>
-<text x="218" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
-<path d="M138 250 L138 300" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
-<path d="M242 250 L242 300" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
-<path d="M348 250 L348 300" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
-<text x="257" y="225" fill="#964528" text-anchor="start" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1 = A</text>
-<text x="270" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<text x="322" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
-<rect x="248" y="245" width="96" height="58" fill="none" stroke="#964528" stroke-width="1.5"/>
-<path d="M120 95 H412 V117 H460" fill="none" stroke="#335f7b" stroke-width="1.7"/>
-<path d="M328 215 H412 V256 H460" fill="none" stroke="#964528" stroke-width="1.7"/>
-<text x="478" y="113" fill="#335f7b" text-anchor="start" font-size="26" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">D  ·  页头</text>
-<text x="478" y="151" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">从第一小节开始</text>
-<text x="478" y="252" fill="#964528" text-anchor="start" font-size="26" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">A  ·  段内换调</text>
-<text x="478" y="290" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">从第二行第三小节开始</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" width="1280" height="780" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>调名识别与生效范围</title><desc>按错页记录重构前两行，每行示意三个小节。旧版误用段内调名 A 作为全曲起始调，导致换调前的音全被赋予错误的基准。</desc>
+<rect x="0" y="0" width="640" height="390" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="28" y="47" font-size="24" text-anchor="start" fill="#22221f">作用范围重构</text>
+<text x="612" y="47" font-size="21" text-anchor="end" fill="#66655c">首轮独立测试</text>
+<path d="M28 68L612 68" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<text x="182" y="118" font-size="21" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<path d="M145 138L145 305" fill="none" stroke="#c9c6b9" stroke-width="1"/>
+<text x="258" y="118" font-size="21" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<path d="M221 138L221 305" fill="none" stroke="#c9c6b9" stroke-width="1"/>
+<text x="334" y="118" font-size="21" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<path d="M297 138L297 305" fill="none" stroke="#c9c6b9" stroke-width="1"/>
+<text x="410" y="118" font-size="21" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<path d="M373 138L373 305" fill="none" stroke="#c9c6b9" stroke-width="1"/>
+<text x="486" y="118" font-size="21" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<path d="M449 138L449 305" fill="none" stroke="#c9c6b9" stroke-width="1"/>
+<text x="562" y="118" font-size="21" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<path d="M525 138L525 305" fill="none" stroke="#c9c6b9" stroke-width="1"/>
+<text x="255" y="94" font-size="19" text-anchor="middle" fill="#66655c">第一行</text>
+<text x="487" y="94" font-size="19" text-anchor="middle" fill="#66655c">第二行</text>
+<path d="M601 138L601 305" fill="none" stroke="#c9c6b9" stroke-width="1"/>
+<path d="M373 132L373 314" fill="none" stroke="#66655c" stroke-width="1.7" stroke-dasharray="4 4"/>
+<text x="31" y="186" font-size="24" text-anchor="start" fill="#22221f">旧版</text>
+<text x="182" y="186" font-size="33" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">A</text>
+<path d="M151 203L213 203" fill="none" stroke="#bd4326" stroke-width="3"/>
+<text x="258" y="186" font-size="33" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">A</text>
+<path d="M227 203L289 203" fill="none" stroke="#bd4326" stroke-width="3"/>
+<text x="334" y="186" font-size="33" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">A</text>
+<path d="M303 203L365 203" fill="none" stroke="#bd4326" stroke-width="3"/>
+<text x="410" y="186" font-size="33" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">A</text>
+<path d="M379 203L441 203" fill="none" stroke="#bd4326" stroke-width="3"/>
+<text x="486" y="186" font-size="33" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">A</text>
+<path d="M455 203L517 203" fill="none" stroke="#bd4326" stroke-width="3"/>
+<text x="562" y="186" font-size="33" text-anchor="middle" fill="#16685f" font-family="Georgia,Times New Roman,serif">A</text>
+<path d="M531 203L593 203" fill="none" stroke="#16685f" stroke-width="3"/>
+<text x="31" y="277" font-size="24" text-anchor="start" fill="#22221f">参考</text>
+<text x="182" y="277" font-size="33" text-anchor="middle" fill="#16685f" font-family="Georgia,Times New Roman,serif">D</text>
+<path d="M151 294L213 294" fill="none" stroke="#16685f" stroke-width="3"/>
+<text x="258" y="277" font-size="33" text-anchor="middle" fill="#16685f" font-family="Georgia,Times New Roman,serif">D</text>
+<path d="M227 294L289 294" fill="none" stroke="#16685f" stroke-width="3"/>
+<text x="334" y="277" font-size="33" text-anchor="middle" fill="#16685f" font-family="Georgia,Times New Roman,serif">D</text>
+<path d="M303 294L365 294" fill="none" stroke="#16685f" stroke-width="3"/>
+<text x="410" y="277" font-size="33" text-anchor="middle" fill="#16685f" font-family="Georgia,Times New Roman,serif">D</text>
+<path d="M379 294L441 294" fill="none" stroke="#16685f" stroke-width="3"/>
+<text x="486" y="277" font-size="33" text-anchor="middle" fill="#16685f" font-family="Georgia,Times New Roman,serif">D</text>
+<path d="M455 294L517 294" fill="none" stroke="#16685f" stroke-width="3"/>
+<text x="562" y="277" font-size="33" text-anchor="middle" fill="#16685f" font-family="Georgia,Times New Roman,serif">A</text>
+<path d="M531 294L593 294" fill="none" stroke="#16685f" stroke-width="3"/>
+<path d="M28 318L612 318" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<text x="28" y="362" font-size="22" text-anchor="start" fill="#66655c">第二行 · 第三小节起</text>
+<text x="612" y="362" font-size="24" text-anchor="end" fill="#16685f">1 = D    →    1 = A</text>
 </svg>

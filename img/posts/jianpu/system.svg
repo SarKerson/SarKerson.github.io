@@ -1,54 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="968" viewBox="0 0 800 484" role="img">
-<title>识别与评测的数据边界</title>
-<desc>箭头表示数据流。识别器拿到原图与冻结资产，评测器在判定完成后才能对照参考答案。</desc>
-<rect x="0" y="0" width="800" height="484" fill="white" stroke="none" stroke-width="1.8"/>
-<defs>
-  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 0 10 5 0 10Z" fill="#585950"/>
-  </marker>
-</defs>
-<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#262824">
-<rect x="246" y="18" width="230" height="54" rx="7" fill="#f1f0eb" stroke="#8e8e85" stroke-width="1.4"/>
-<text x="361.0" y="52.0" font-size="22" font-weight="400" fill="#262824">M1  生成与验证</text>
-<path d="M246 45H158" stroke="#7397b2" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="17" y="18" width="138" height="54" rx="7" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="86.0" y="52.0" font-size="22" font-weight="400" fill="#262824">谱面图像</text>
-<path d="M476 45H599" stroke="#bb7858" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="602" y="18" width="167" height="54" rx="7" fill="#f6e2db" stroke="#bb7858" stroke-width="1.4"/>
-<text x="685.5" y="52.0" font-size="22" font-weight="400" fill="#262824">参考答案</text>
-<path d="M685 72V94Q685 106 697 106H749Q760 106 760 118V333Q760 346 747 346H697" stroke="#bb7858" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<text x="582" y="114" font-size="21" font-weight="400" fill="#8d513b">仅供评分</text>
-<path d="M86 72V171" stroke="#7397b2" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<text x="190" y="129" font-size="21" font-weight="400" fill="#55564e">在线识别</text>
-<rect x="20" y="174" width="120" height="54" rx="7" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="80.0" y="208.0" font-size="22" font-weight="400" fill="#262824">M2  定位</text>
-<text x="80" y="262" font-size="20" font-weight="400" fill="#55564e">谱行</text>
-<path d="M140 201h23" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="165" y="174" width="120" height="54" rx="7" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="225.0" y="208.0" font-size="22" font-weight="400" fill="#262824">M3  检测</text>
-<text x="225" y="262" font-size="20" font-weight="400" fill="#55564e">图元</text>
-<path d="M285 201h23" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="310" y="174" width="120" height="54" rx="7" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="370.0" y="208.0" font-size="22" font-weight="400" fill="#262824">M4  编译</text>
-<text x="370" y="262" font-size="20" font-weight="400" fill="#55564e">事件草稿</text>
-<path d="M430 201h23" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="455" y="174" width="120" height="54" rx="7" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="515.0" y="208.0" font-size="22" font-weight="400" fill="#262824">M5  复核</text>
-<text x="515" y="262" font-size="20" font-weight="400" fill="#55564e">读取分歧</text>
-<path d="M575 201h23" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="600" y="174" width="120" height="54" rx="7" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="660.0" y="208.0" font-size="22" font-weight="400" fill="#262824">M6  判定</text>
-<text x="660" y="262" font-size="20" font-weight="400" fill="#55564e">交付或待核</text>
-<path d="M720 201H730Q738 201 738 209V282Q738 292 728 292H609Q598 292 598 303V317" stroke="#7397b2" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="500" y="319" width="194" height="54" rx="7" fill="#f6e2db" stroke="#bb7858" stroke-width="1.4"/>
-<text x="597.0" y="353.0" font-size="22" font-weight="400" fill="#262824">M6  独立评分</text>
-<path d="M500 346H343" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<text x="421" y="334" font-size="20" font-weight="400" fill="#55564e">逐页差异</text>
-<rect x="156" y="319" width="185" height="54" rx="7" fill="#e3ecda" stroke="#7a9664" stroke-width="1.4"/>
-<text x="248.5" y="353.0" font-size="22" font-weight="400" fill="#262824">M7  版本选择</text>
-<path d="M248 373V407" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="156" y="410" width="185" height="54" rx="7" fill="#e3ecda" stroke="#7a9664" stroke-width="1.4"/>
-<text x="248.5" y="444.0" font-size="22" font-weight="400" fill="#262824">保留或淘汰</text>
-<text x="557" y="443" font-size="21" font-weight="400" fill="#55564e">下一轮固定评测器和开发输入</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 518" width="1280" height="1036" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>七个模块分别传递什么</title><desc>左侧实线把原图同时送到版面定位和独立复核。右侧虚线把参考答案送往离线评分，绕开识别和交付判定。</desc>
+<rect x="0" y="0" width="640" height="518" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="28" y="47" font-size="24" text-anchor="start" fill="#22221f">研究版的数据流</text>
+<text x="612" y="47" font-size="21" text-anchor="end" fill="#66655c">虚线仅用于评测</text>
+<path d="M28 68L612 68" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<path d="M65 104L65 158" fill="none" stroke="#22221f" stroke-width="2"/>
+<circle cx="65" cy="104" r="6" fill="#16685f"/>
+<text x="88" y="112" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">M1</text>
+<text x="150" y="112" font-size="24" text-anchor="start" fill="#22221f">生成与验真</text>
+<path d="M263 104L301 104" fill="none" stroke="#c9c6b9" stroke-width="1.5"/>
+<text x="318" y="112" font-size="22" text-anchor="start" fill="#22221f">谱面像素</text>
+<path d="M65 158L65 212" fill="none" stroke="#22221f" stroke-width="2"/>
+<circle cx="65" cy="158" r="6" fill="#16685f"/>
+<text x="88" y="166" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">M2</text>
+<text x="150" y="166" font-size="24" text-anchor="start" fill="#22221f">版面定位</text>
+<path d="M263 158L301 158" fill="none" stroke="#c9c6b9" stroke-width="1.5"/>
+<text x="318" y="166" font-size="22" text-anchor="start" fill="#22221f">行框、小节范围</text>
+<path d="M65 212L65 266" fill="none" stroke="#22221f" stroke-width="2"/>
+<circle cx="65" cy="212" r="6" fill="#16685f"/>
+<text x="88" y="220" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">M3</text>
+<text x="150" y="220" font-size="24" text-anchor="start" fill="#22221f">图元检测</text>
+<path d="M263 212L301 212" fill="none" stroke="#c9c6b9" stroke-width="1.5"/>
+<text x="318" y="220" font-size="22" text-anchor="start" fill="#22221f">类别、坐标</text>
+<path d="M65 266L65 320" fill="none" stroke="#22221f" stroke-width="2"/>
+<circle cx="65" cy="266" r="6" fill="#16685f"/>
+<text x="88" y="274" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">M4</text>
+<text x="150" y="274" font-size="24" text-anchor="start" fill="#22221f">结构编译</text>
+<path d="M263 266L301 266" fill="none" stroke="#c9c6b9" stroke-width="1.5"/>
+<text x="318" y="274" font-size="22" text-anchor="start" fill="#22221f">事件、连接关系</text>
+<path d="M65 320L65 374" fill="none" stroke="#22221f" stroke-width="2"/>
+<circle cx="65" cy="320" r="6" fill="#16685f"/>
+<text x="88" y="328" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">M5</text>
+<text x="150" y="328" font-size="24" text-anchor="start" fill="#22221f">独立读图</text>
+<path d="M263 320L301 320" fill="none" stroke="#c9c6b9" stroke-width="1.5"/>
+<text x="318" y="328" font-size="22" text-anchor="start" fill="#22221f">修订、剩余分歧</text>
+<path d="M65 374L65 428" fill="none" stroke="#bd4326" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="65" cy="374" r="6" fill="#16685f"/>
+<text x="88" y="382" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">M6</text>
+<text x="150" y="382" font-size="24" text-anchor="start" fill="#22221f">交付判定</text>
+<path d="M263 374L301 374" fill="none" stroke="#c9c6b9" stroke-width="1.5"/>
+<text x="318" y="382" font-size="22" text-anchor="start" fill="#22221f">交付或待核</text>
+<path d="M65 428L65 482" fill="none" stroke="#bd4326" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="65" cy="428" r="6" fill="#bd4326"/>
+<text x="88" y="436" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">M6</text>
+<text x="150" y="436" font-size="24" text-anchor="start" fill="#22221f">离线评分</text>
+<path d="M263 428L301 428" fill="none" stroke="#c9c6b9" stroke-width="1.5"/>
+<text x="318" y="436" font-size="22" text-anchor="start" fill="#bd4326">逐页差异</text>
+<circle cx="65" cy="482" r="6" fill="#bd4326"/>
+<text x="88" y="490" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">M7</text>
+<text x="150" y="490" font-size="24" text-anchor="start" fill="#22221f">版本选择</text>
+<path d="M263 482L301 482" fill="none" stroke="#c9c6b9" stroke-width="1.5"/>
+<text x="318" y="490" font-size="22" text-anchor="start" fill="#bd4326">保留或回退</text>
+<path d="M59 104 H30 V320 H58" fill="none" stroke="#16685f" stroke-width="1.8"/>
+<path d="M50 315 L58 320 L50 325" fill="none" stroke="#16685f" stroke-width="2"/>
+<path d="M437 104 H598 V428 H459" fill="none" stroke="#bd4326" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M468 423 L459 428 L468 433" fill="none" stroke="#bd4326" stroke-width="2"/>
+<rect x="535" y="229" width="77" height="90" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="573" y="260" font-size="22" text-anchor="middle" fill="#bd4326">参考</text>
+<text x="573" y="289" font-size="22" text-anchor="middle" fill="#bd4326">答案</text>
+<path d="M89 401L575 401" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
 </svg>

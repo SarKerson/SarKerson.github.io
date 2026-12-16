@@ -1,31 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="784" viewBox="0 0 800 392" role="img">
-<title>M7　候选版本的比较次序</title>
-<desc>上方是版本比较顺序，较弱组指正确交付数较少的一组。下方用选样实验说明第一项的作用。两组正确交付数相同，错误放行数相差 15 页。</desc>
-<rect x="0" y="0" width="800" height="392" fill="white" stroke="none" stroke-width="1.4"/>
-<text x="20" y="38" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">比较顺序</text>
-<text x="773" y="38" fill="#55564e" text-anchor="end" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">仅在上一项持平时继续</text>
-<text x="104" y="108" fill="#262824" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">静默错读</text>
-<text x="104" y="149" fill="#335f7b" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越少越好</text>
-<path d="M183 121 L217 121" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M208 115 L217 121 L208 127" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<text x="301" y="108" fill="#262824" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">较弱组正确数</text>
-<text x="301" y="149" fill="#335f7b" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越多越好</text>
-<path d="M380 121 L414 121" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M405 115 L414 121 L405 127" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<text x="498" y="108" fill="#262824" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">总正确数</text>
-<text x="498" y="149" fill="#335f7b" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越多越好</text>
-<path d="M577 121 L611 121" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M602 115 L611 121 L602 127" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<text x="695" y="108" fill="#262824" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">p95 延迟</text>
-<text x="695" y="149" fill="#335f7b" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越低越好</text>
-<path d="M22 188 L778 188" fill="none" stroke="#c4c4bd" stroke-width="1" stroke-dasharray="none"/>
-<text x="22" y="233" fill="#262824" text-anchor="start" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">选样对照</text>
-<text x="22" y="282" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">随机选样</text>
-<rect x="213" y="261" width="195" height="24" fill="#55564e" stroke="none" stroke-width="1.4"/>
-<text x="423" y="282" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">39 页错放</text>
-<text x="625" y="282" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确 3 / 256</text>
-<text x="22" y="343" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">按失败类型选样</text>
-<rect x="213" y="322" width="270" height="24" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
-<text x="498" y="343" fill="#964528" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">54 页错放</text>
-<text x="625" y="343" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确 3 / 256</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 372" width="1280" height="744" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>正确交付数打平，比较静默错读</title><desc>每个深色点代表一张被误放的开发页，每行容纳 30 张。训练图数和训练批次相同，按失败类型选样时，多误放了 15 页。</desc>
+<rect x="0" y="0" width="640" height="372" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="28" y="47" font-size="24" text-anchor="start" fill="#22221f">YOLO26n 选样对照</text>
+<text x="612" y="47" font-size="21" text-anchor="end" fill="#66655c">每组 256 页</text>
+<path d="M28 68L612 68" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<text x="28" y="140" font-size="23" text-anchor="start" fill="#22221f">随机</text>
+<circle cx="156" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="168" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="180" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="192" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="204" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="216" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="228" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="240" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="252" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="264" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="276" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="288" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="300" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="312" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="324" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="336" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="348" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="360" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="372" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="384" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="396" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="408" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="420" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="432" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="444" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="456" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="468" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="480" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="492" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="504" cy="120" r="4.6" fill="#22221f"/>
+<circle cx="156" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="168" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="180" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="192" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="204" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="216" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="228" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="240" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="252" cy="135" r="4.6" fill="#22221f"/>
+<circle cx="264" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="276" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="288" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="300" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="312" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="324" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="336" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="348" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="360" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="372" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="384" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="396" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="408" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="420" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="432" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="444" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="456" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="468" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="480" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="492" cy="135" r="4.6" fill="#c9c6b9"/>
+<circle cx="504" cy="135" r="4.6" fill="#c9c6b9"/>
+<text x="612" y="140" font-size="38" text-anchor="end" fill="#22221f" font-family="Georgia,Times New Roman,serif">39</text>
+<text x="28" y="240" font-size="23" text-anchor="start" fill="#22221f">按错因</text>
+<circle cx="156" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="168" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="180" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="192" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="204" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="216" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="228" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="240" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="252" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="264" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="276" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="288" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="300" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="312" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="324" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="336" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="348" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="360" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="372" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="384" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="396" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="408" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="420" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="432" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="444" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="456" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="468" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="480" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="492" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="504" cy="220" r="4.6" fill="#bd4326"/>
+<circle cx="156" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="168" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="180" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="192" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="204" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="216" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="228" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="240" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="252" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="264" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="276" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="288" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="300" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="312" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="324" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="336" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="348" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="360" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="372" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="384" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="396" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="408" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="420" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="432" cy="235" r="4.6" fill="#bd4326"/>
+<circle cx="444" cy="235" r="4.6" fill="#c9c6b9"/>
+<circle cx="456" cy="235" r="4.6" fill="#c9c6b9"/>
+<circle cx="468" cy="235" r="4.6" fill="#c9c6b9"/>
+<circle cx="480" cy="235" r="4.6" fill="#c9c6b9"/>
+<circle cx="492" cy="235" r="4.6" fill="#c9c6b9"/>
+<circle cx="504" cy="235" r="4.6" fill="#c9c6b9"/>
+<text x="612" y="240" font-size="38" text-anchor="end" fill="#bd4326" font-family="Georgia,Times New Roman,serif">54</text>
+<path d="M28 296L612 296" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<text x="28" y="340" font-size="22" text-anchor="start" fill="#66655c">两组各正确交付 3 页</text>
+<text x="612" y="340" font-size="24" text-anchor="end" fill="#bd4326">多误放 15 页</text>
 </svg>

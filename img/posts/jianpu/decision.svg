@@ -1,28 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="724" viewBox="0 0 800 362" role="img">
-<title>M6　触发待核的证据与事后发现的错误</title>
-<desc>末轮两张待核页的日志摘要。在线阶段发现读取结果存在分歧，具体错在何处由评测后的结构比对确认。</desc>
-<rect x="0" y="0" width="800" height="362" fill="white" stroke="none" stroke-width="1.4"/>
-<text x="24" y="39" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">冻结草稿</text>
-<text x="309" y="39" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">在线判定</text>
-<text x="564" y="39" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">离线核对</text>
-<text x="24" y="110" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">谱行数量不一致</text>
-<path d="M213 102 L296 102" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M287 96 L296 102 L287 108" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<rect rx="7" x="303" y="75" width="122" height="54" fill="#f6e2db" stroke="#bb7858" stroke-width="1.4"/>
-<text x="364.0" y="110.0" fill="#964528" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">待核</text>
-<path d="M425 102 L548 102" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M539 96 L548 102 L539 108" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<text x="562" y="110" fill="#262824" text-anchor="start" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">漏掉起始反复</text>
-<text x="24" y="208" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">多行读取不一致</text>
-<path d="M213 200 L296 200" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M287 194 L296 200 L287 206" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<rect rx="7" x="303" y="173" width="122" height="54" fill="#f6e2db" stroke="#bb7858" stroke-width="1.4"/>
-<text x="364.0" y="208.0" fill="#964528" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">待核</text>
-<path d="M425 200 L548 200" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M539 194 L548 200 L539 206" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<text x="562" y="208" fill="#262824" text-anchor="start" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">多出跨节弧线</text>
-<path d="M495 57 L495 255" fill="none" stroke="#c4c4bd" stroke-width="1.7" stroke-dasharray="6 5"/>
-<path d="M20 262 L780 262" fill="none" stroke="#c4c4bd" stroke-width="1" stroke-dasharray="none"/>
-<text x="247" y="310" fill="#55564e" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">看不到参考答案</text>
-<text x="644" y="310" fill="#335f7b" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">对照参考结构</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 425" width="1280" height="850" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>警告位置与最终错因</title><desc>依据末轮两页日志绘制。红色横线是复核器报告分歧的行。右侧给出离线比对才确定的漏报和多报，地址按行、小节、音符编号。</desc>
+<rect x="0" y="0" width="640" height="425" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="28" y="47" font-size="24" text-anchor="start" fill="#22221f">交付前的分歧</text>
+<text x="612" y="47" font-size="21" text-anchor="end" fill="#66655c">评分后的结构差异</text>
+<path d="M28 68L612 68" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<path d="M40 117L148 117" fill="none" stroke="#bd4326" stroke-width="5"/>
+<text x="25" y="123" font-size="16" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<path d="M40 137L148 137" fill="none" stroke="#bd4326" stroke-width="5"/>
+<text x="25" y="143" font-size="16" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<path d="M40 157L148 157" fill="none" stroke="#bd4326" stroke-width="5"/>
+<text x="25" y="163" font-size="16" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<path d="M40 177L114 177" fill="none" stroke="#bd4326" stroke-width="5"/>
+<text x="25" y="183" font-size="16" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<text x="30" y="228" font-size="21" text-anchor="start" fill="#66655c">四行分歧</text>
+<path d="M175 150L300 150" fill="none" stroke="#c9c6b9" stroke-width="1.8"/>
+<rect x="201" y="129" width="73" height="43" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="237" y="158" font-size="22" text-anchor="middle" fill="#22221f">待核</text>
+<text x="345" y="117" font-size="23" text-anchor="start" fill="#22221f">漏掉起始反复</text>
+<text x="345" y="163" font-size="22" text-anchor="start" fill="#bd4326" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">−  repeat_start</text>
+<text x="345" y="209" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">[2,1,1]</text>
+<path d="M40 289L148 289" fill="none" stroke="#bd4326" stroke-width="5"/>
+<text x="25" y="295" font-size="16" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<path d="M40 309L148 309" fill="none" stroke="#bd4326" stroke-width="5"/>
+<text x="25" y="315" font-size="16" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<path d="M40 329L114 329" fill="none" stroke="#c9c6b9" stroke-width="5"/>
+<text x="25" y="335" font-size="16" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<text x="30" y="400" font-size="21" text-anchor="start" fill="#66655c">行数分歧</text>
+<path d="M175 322L300 322" fill="none" stroke="#c9c6b9" stroke-width="1.8"/>
+<rect x="201" y="301" width="73" height="43" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="237" y="330" font-size="22" text-anchor="middle" fill="#22221f">待核</text>
+<text x="345" y="289" font-size="23" text-anchor="start" fill="#22221f">多出跨节连音线</text>
+<text x="345" y="335" font-size="22" text-anchor="start" fill="#bd4326" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+  slur</text>
+<text x="345" y="381" font-size="21" text-anchor="start" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">[1,2,5] → [1,3,1]</text>
+<path d="M28 251L612 251" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
 </svg>

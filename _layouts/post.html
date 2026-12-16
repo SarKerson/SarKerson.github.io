@@ -15,7 +15,11 @@ layout: default
     </div>
     {% if page.plate %}
     <figure class="story-plate">
+        {% if page.dot_probe %}
+        {% include jianpu-probe.html %}
+        {% else %}
         <img src="{{ page.plate | relative_url }}" alt="{{ page.plate_alt }}">
+        {% endif %}
         <figcaption>{{ page.plate_alt }}</figcaption>
     </figure>
     {% elsif page.header-img and page.header-img != site.header-img %}

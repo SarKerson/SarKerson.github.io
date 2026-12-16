@@ -6,8 +6,8 @@
  * Register service worker.
  * ========================================================== */
 
-const PRECACHE = 'precache-20261216c';
-const RUNTIME = 'runtime-20261216c';
+const PRECACHE = 'precache-20261216d';
+const RUNTIME = 'runtime-20261216d';
 const HOSTNAME_WHITELIST = [
   self.location.hostname,
   "huangxuan.me",
