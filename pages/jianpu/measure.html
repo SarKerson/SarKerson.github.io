@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《小舟》第一小节的图元归属</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:14px;background:#f6f5ef;color:#203f3b;font:15px/1.6 system-ui,sans-serif;border-radius:12px}
+nav{display:flex;gap:5px}button{flex:1;padding:7px 0;border:1px solid #9bafaa;border-radius:6px;background:#fff;color:inherit;cursor:pointer;font:inherit}
+button[aria-pressed=true]{background:#175950;color:white;border-color:#175950}
+svg{display:block;width:100%;height:145px;margin:12px auto;background:white;border-radius:6px}
+rect{stroke:#00736a;stroke-width:.75;fill:#00a394;fill-opacity:.12}
+.mark{stroke:#b64117;fill:#e98042;fill-opacity:.18}
+p{margin:8px 0 0}code{display:block;font:clamp(12px,3vw,17px)/1.6 monospace;white-space:pre;text-align:center}
+</style>
+<nav aria-label="查看图元及其归属">
+<button aria-pressed="true">数字</button><button aria-pressed="false">减时线</button><button aria-pressed="false">八度点</button><button aria-pressed="false">小节</button>
+</nav>
+<svg viewBox="56 153 123 44" role="img" aria-label="第一小节依次为休止符、1、低八度的 1。框线随所选步骤变化。">
+<clipPath id="measure"><rect x="56" y="155" width="123" height="40"/></clipPath>
+<image href="sample.png" width="900" height="900" clip-path="url(#measure)"/>
+<g id="boxes"></g>
+</svg>
+<div aria-live="polite"><code></code><p></p></div>
+<script>
+// Coordinates from the ordinary page reader, padded by one pixel for visibility.
+const bounds = [[72,166,82,183],[95,166,102,183],[129,166,135,183],
+                [72,185,105,187],[131,186,135,189],[164,161,166,188]];
+const stages = [
+  [[0,1,2],"0          1          1","从左到右有三个事件。只看数字，两个 1 还没有区别。"],
+  [[0,1,3],"0@0:1/8    1@0:1/8    ·","橙框里的一条线同时属于前两个事件。休止符和第一个 1 各占半拍。"],
+  [[2,4],"·          ·          1@-1:1/4","橙框中的点只属于最后一个 1。它低一个八度，时值仍是一拍。"],
+  [[0,1,2,3,4,5],"| 0@0:1/8 1@0:1/8 1@-1:1/4 |","右侧竖线结束这一小节。两个半拍加一个整拍，恰好填满 2/4 拍。"]
+];
+const buttons = document.querySelectorAll("button");
+function draw(i) {
+  buttons.forEach((b,n)=>b.setAttribute("aria-pressed",String(n===i)));
+  const [ids,text,detail] = stages[i];
+  document.querySelector("#boxes").replaceChildren(...ids.map(n=>{
+    const [x,y,right,bottom]=bounds[n];
+    const box=document.createElementNS("http://www.w3.org/2000/svg","rect");
+    for (const [k,v] of Object.entries({x:x-1,y:y-1,width:right-x+2,height:bottom-y+2,class:n>=3?"mark":""})) box.setAttribute(k,v);
+    return box;
+  }));
+  document.querySelector("code").textContent=text;
+  document.querySelector("p").textContent=detail;
+}
+buttons.forEach((b,i)=>b.onclick=()=>draw(i));
+draw(0);
+</script>
+</html>
