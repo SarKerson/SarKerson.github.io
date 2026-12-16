@@ -53,3 +53,8 @@
  .edited-article table{font-size:13px;min-width:560px}.edited-article th,.edited-article td{padding:11px!important;min-width:105px}.edited-article pre{padding:15px;font-size:12px}
  .figure-dialog{width:100vw;height:100dvh;margin:0;border-radius:0}.figure-toolbar{align-items:flex-start;flex-direction:column;gap:10px;padding:14px}.figure-dialog-title{width:100%;font-size:13px}.figure-actions{width:100%;justify-content:space-between;font-size:12px}.figure-viewport{height:calc(100% - 102px);padding:10px}
 }
+
+/* Technical diagrams use their full canvas for labels and axes. */
+.edited-article .score-diagram .figure-open {border:0;border-radius:0;padding:0}
+.edited-article .score-diagram .figure-open::after {content:none}
+.edited-article .score-diagram .figure-label {color:#19201f}

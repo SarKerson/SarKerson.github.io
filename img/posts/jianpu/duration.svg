@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="704" viewBox="0 0 800 352" role="img">
+<title>从五次发音还原四拍</title>
+<desc>横条宽度按拍长绘制。前四个音各占半拍，最后一个音持续两拍。数字下方的点改变音高，不改变横条宽度。</desc>
+<rect x="0" y="0" width="800" height="352" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="25" y="40" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">谱面</text>
+<text x="25" y="209" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">时值</text>
+<text x="25" y="303" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">拍序</text>
+<text x="182" y="77" fill="#19201f" text-anchor="middle" font-size="50" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
+<path d="M182 128 L182 171" fill="none" stroke="#b7bfc0" stroke-width="2" stroke-dasharray="none"/>
+<path d="M176 162 L182 171 L188 162" fill="none" stroke="#b7bfc0" stroke-width="2"/>
+<text x="262" y="77" fill="#19201f" text-anchor="middle" font-size="50" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
+<path d="M262 128 L262 171" fill="none" stroke="#b7bfc0" stroke-width="2" stroke-dasharray="none"/>
+<path d="M256 162 L262 171 L268 162" fill="none" stroke="#b7bfc0" stroke-width="2"/>
+<text x="342" y="77" fill="#19201f" text-anchor="middle" font-size="50" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<path d="M342 128 L342 171" fill="none" stroke="#b7bfc0" stroke-width="2" stroke-dasharray="none"/>
+<path d="M336 162 L342 171 L348 162" fill="none" stroke="#b7bfc0" stroke-width="2"/>
+<text x="422" y="77" fill="#19201f" text-anchor="middle" font-size="50" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<circle cx="422" cy="110" r="5" fill="#006b64"/>
+<path d="M422 128 L422 171" fill="none" stroke="#b7bfc0" stroke-width="2" stroke-dasharray="none"/>
+<path d="M416 162 L422 171 L428 162" fill="none" stroke="#b7bfc0" stroke-width="2"/>
+<text x="622" y="77" fill="#19201f" text-anchor="middle" font-size="50" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<circle cx="622" cy="110" r="5" fill="#006b64"/>
+<path d="M622 128 L622 171" fill="none" stroke="#b7bfc0" stroke-width="2" stroke-dasharray="none"/>
+<path d="M616 162 L622 171 L628 162" fill="none" stroke="#b7bfc0" stroke-width="2"/>
+<path d="M162 90 L282 90" fill="none" stroke="#006b64" stroke-width="4" stroke-dasharray="none"/>
+<path d="M322 90 L442 90" fill="none" stroke="#006b64" stroke-width="4" stroke-dasharray="none"/>
+<path d="M701 60 L747 60" fill="none" stroke="#006b64" stroke-width="4" stroke-dasharray="none"/>
+<path d="M766 26 L766 76" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
+<rect x="142" y="183" width="80" height="66" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="182.0" y="225" fill="#006b64" text-anchor="middle" font-size="28" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">½</text>
+<rect x="222" y="183" width="80" height="66" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="262.0" y="225" fill="#006b64" text-anchor="middle" font-size="28" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">½</text>
+<rect x="302" y="183" width="80" height="66" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="342.0" y="225" fill="#006b64" text-anchor="middle" font-size="28" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">½</text>
+<rect x="382" y="183" width="80" height="66" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="422.0" y="225" fill="#006b64" text-anchor="middle" font-size="28" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">½</text>
+<rect x="462" y="183" width="320" height="66" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="622.0" y="225" fill="#006b64" text-anchor="middle" font-size="28" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2 拍</text>
+<path d="M142 254 L142 279" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<text x="222" y="303" fill="#19201f" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">第1拍</text>
+<path d="M302 254 L302 279" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<text x="382" y="303" fill="#19201f" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">第2拍</text>
+<path d="M462 254 L462 279" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<text x="542" y="303" fill="#19201f" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">第3拍</text>
+<path d="M622 254 L622 279" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<text x="702" y="303" fill="#19201f" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">第4拍</text>
+<path d="M782 254 L782 279" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M142 268 L782 268" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+</svg>

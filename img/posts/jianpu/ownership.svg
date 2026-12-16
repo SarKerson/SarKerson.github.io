@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="692" viewBox="0 0 800 346" role="img">
+<title>M4　从笔画到事件的归属关系</title>
+<desc>以第一小节后三个音为例。一条减时线同时作用于 1 和 6，低音 5 右侧的延音线把它延长至两拍。</desc>
+<rect x="0" y="0" width="800" height="346" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="22" y="40" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">笔画</text>
+<text x="22" y="160" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">归属的事件</text>
+<text x="22" y="282" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">编译结果</text>
+<rect x="145" y="10" width="152" height="49" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="221.0" y="42.5" fill="#006b64" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">减时线</text>
+<rect x="309" y="10" width="152" height="49" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="385.0" y="42.5" fill="#006b64" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">低八度点 1</text>
+<rect x="473" y="10" width="152" height="49" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="549.0" y="42.5" fill="#006b64" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">低八度点 2</text>
+<rect x="637" y="10" width="152" height="49" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="713.0" y="42.5" fill="#006b64" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">延音线</text>
+<path d="M221 59 L209 120" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="209" cy="120" r="4" fill="#006b64"/>
+<path d="M221 59 L394 120" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="394" cy="120" r="4" fill="#006b64"/>
+<path d="M385 59 L394 120" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="394" cy="120" r="4" fill="#006b64"/>
+<path d="M549 59 L647 120" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="647" cy="120" r="4" fill="#006b64"/>
+<path d="M713 59 L647 120" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="647" cy="120" r="4" fill="#006b64"/>
+<text x="209" y="170" fill="#19201f" text-anchor="middle" font-size="44" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<path d="M209 190 L209 231" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M203 222 L209 231 L215 222" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="209" y="278" fill="#19201f" text-anchor="middle" font-size="25" font-weight="500" font-family="monospace, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1@0:1/8</text>
+<text x="209" y="319" fill="#525b60" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">半拍</text>
+<text x="394" y="170" fill="#19201f" text-anchor="middle" font-size="44" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<path d="M394 190 L394 231" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M388 222 L394 231 L400 222" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="394" y="278" fill="#19201f" text-anchor="middle" font-size="25" font-weight="500" font-family="monospace, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6@-1:1/8</text>
+<text x="394" y="319" fill="#525b60" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">低八度，半拍</text>
+<text x="647" y="170" fill="#19201f" text-anchor="middle" font-size="44" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<path d="M647 190 L647 231" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M641 222 L647 231 L653 222" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="647" y="278" fill="#19201f" text-anchor="middle" font-size="25" font-weight="500" font-family="monospace, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5@-1:1/2</text>
+<text x="647" y="319" fill="#525b60" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">低八度，两拍</text>
+</svg>

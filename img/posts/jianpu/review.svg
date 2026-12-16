@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="642" viewBox="0 0 800 321" role="img">
+<title>从事件差异回到原图证据</title>
+<desc>教学对照。两份读法只差一个低八度点，时值和拍长都相同。核对时应把视线引向 6 下方的局部区域。</desc>
+<rect x="0" y="0" width="800" height="321" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="20" y="38" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输入 · 两份读法</text>
+<text x="321" y="38" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">分歧</text>
+<text x="541" y="38" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">复核位置</text>
+<text x="52" y="114" fill="#19201f" text-anchor="middle" font-size="41" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<text x="113" y="114" fill="#19201f" text-anchor="middle" font-size="41" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<text x="174" y="114" fill="#19201f" text-anchor="middle" font-size="41" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<path d="M35 125 L131 125" fill="none" stroke="#19201f" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="174" cy="138" r="5" fill="#19201f"/>
+<path d="M205 102 L232 102" fill="none" stroke="#19201f" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="113" cy="138" r="5" fill="#006b64"/>
+<rect x="100" y="128" width="26" height="21" fill="none" stroke="#006b64" stroke-width="2"/>
+<path d="M245 106 L285 106" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M276 100 L285 106 L276 112" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="370" y="114" fill="#006b64" text-anchor="middle" font-size="24" font-weight="600" font-family="monospace, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6@-1:1/8</text>
+<text x="52" y="234" fill="#19201f" text-anchor="middle" font-size="41" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<text x="113" y="234" fill="#19201f" text-anchor="middle" font-size="41" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<text x="174" y="234" fill="#19201f" text-anchor="middle" font-size="41" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<path d="M35 245 L131 245" fill="none" stroke="#19201f" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="174" cy="258" r="5" fill="#19201f"/>
+<path d="M205 222 L232 222" fill="none" stroke="#19201f" stroke-width="3" stroke-dasharray="none"/>
+<rect x="100" y="248" width="26" height="21" fill="none" stroke="#aa3c21" stroke-width="2"/>
+<path d="M245 226 L285 226" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M276 220 L285 226 L276 232" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="370" y="234" fill="#aa3c21" text-anchor="middle" font-size="24" font-weight="600" font-family="monospace, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6@0:1/8</text>
+<path d="M454 103 H481 V226 H454" fill="none" stroke="#525b60" stroke-width="2"/>
+<path d="M481 166 L533 166" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M524 160 L533 166 L524 172" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="645" y="145" fill="#19201f" text-anchor="middle" font-size="82" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<path d="M570 163 L692 163" fill="none" stroke="#19201f" stroke-width="6" stroke-dasharray="none"/>
+<circle cx="645" cy="193" r="8" fill="#006b64"/>
+<rect x="623" y="174" width="44" height="38" fill="none" stroke="#006b64" stroke-width="2"/>
+<text x="645" y="264" fill="#006b64" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">检查线下的点</text>
+</svg>

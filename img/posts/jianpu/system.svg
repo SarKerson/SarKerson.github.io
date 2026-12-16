@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="968" viewBox="0 0 800 484" role="img">
+<title>识别与评测的数据边界</title>
+<desc>箭头表示数据流。识别器拿到原图与冻结资产，评测器在判定完成后才能对照参考答案。</desc>
+<rect x="0" y="0" width="800" height="484" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="22" y="35" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">离线制备</text>
+<rect x="183" y="6" width="300" height="49" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="333.0" y="38.5" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">M1   生成谱图与参考答案</text>
+<path d="M255 55 L255 91" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M255 91 L123 91" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M132 85 L123 91 L132 97" fill="none" stroke="#525b60" stroke-width="2"/>
+<path d="M123 91 L123 155" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M117 146 L123 155 L129 146" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="188" y="82" fill="#006b64" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">原图</text>
+<path d="M444 55 L444 90" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M444 90 L741 90" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M741 90 L741 334" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M735 325 L741 334 L747 325" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="591" y="79" fill="#525b60" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">参考答案仅用于评分</text>
+<text x="22" y="135" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">在线识别</text>
+<rect x="63" y="157" width="119" height="58" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="122.5" y="194.0" fill="#006b64" text-anchor="middle" font-size="21" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">M2  定位</text>
+<path d="M182 186 L198 186" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M189 180 L198 186 L189 192" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="122" y="250" fill="#19201f" text-anchor="middle" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">谱行</text>
+<rect x="198" y="157" width="119" height="58" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="257.5" y="194.0" fill="#006b64" text-anchor="middle" font-size="21" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">M3  检测</text>
+<path d="M317 186 L333 186" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M324 180 L333 186 L324 192" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="257" y="250" fill="#19201f" text-anchor="middle" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">图元</text>
+<rect x="333" y="157" width="119" height="58" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="392.5" y="194.0" fill="#006b64" text-anchor="middle" font-size="21" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">M4  编译</text>
+<path d="M452 186 L468 186" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M459 180 L468 186 L459 192" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="392" y="250" fill="#19201f" text-anchor="middle" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">草稿</text>
+<rect x="468" y="157" width="119" height="58" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="527.5" y="194.0" fill="#006b64" text-anchor="middle" font-size="21" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">M5  复核</text>
+<path d="M587 186 L603 186" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M594 180 L603 186 L594 192" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="527" y="250" fill="#19201f" text-anchor="middle" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">分歧</text>
+<rect x="603" y="157" width="119" height="58" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="662.5" y="194.0" fill="#006b64" text-anchor="middle" font-size="21" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">M6  判定</text>
+<text x="662" y="250" fill="#19201f" text-anchor="middle" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">交付或待核</text>
+<path d="M20 281 L780 281" fill="none" stroke="#b7bfc0" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="22" y="321" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">离线评测</text>
+<path d="M663 261 L663 334" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M657 325 L663 334 L669 325" fill="none" stroke="#525b60" stroke-width="2"/>
+<rect x="565" y="336" width="212" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="671.0" y="373.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">M6   独立评分</text>
+<path d="M565 365 L421 365" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M430 359 L421 365 L430 371" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="493" y="351" fill="#19201f" text-anchor="middle" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">逐页差异</text>
+<rect x="216" y="336" width="205" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="318.5" y="373.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">M7   版本选择</text>
+<path d="M216 365 L164 365" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M173 359 L164 365 L173 371" fill="none" stroke="#525b60" stroke-width="2"/>
+<rect x="22" y="336" width="142" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="93.0" y="373.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">保留或淘汰</text>
+<text x="22" y="449" fill="#525b60" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">下一轮只更换候选版本，评测器与开发输入保持固定。</text>
+</svg>

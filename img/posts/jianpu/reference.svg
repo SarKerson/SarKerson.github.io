@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="612" viewBox="0 0 800 306" role="img">
+<title>M1　同一份连接关系，两种渲染结果</title>
+<desc>示意图。源谱要求弧线跨过小节线连接 7 与 6。若成图没有留下这条弧线，直接按源谱评分会把排版问题算成识别错误。</desc>
+<rect x="0" y="0" width="800" height="306" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="24" y="37" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">源谱关系</text>
+<text x="326" y="37" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">渲染结果</text>
+<text x="587" y="37" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">验真结论</text>
+<text x="63" y="115" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
+<text x="171" y="115" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<path d="M117 78 L117 128" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M63 78 Q117 33 171 78" fill="none" stroke="#006b64" stroke-width="3"/>
+<path d="M215 103 L287 103" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M278 97 L287 103 L278 109" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="329" y="115" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
+<text x="437" y="115" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<path d="M383 78 L383 128" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M329 78 Q383 33 437 78" fill="none" stroke="#006b64" stroke-width="3"/>
+<path d="M487 103 L557 103" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M548 97 L557 103 L548 109" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="584" y="107" fill="#006b64" text-anchor="start" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">两端可见</text>
+<text x="584" y="143" fill="#19201f" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">可核对连接关系</text>
+<text x="63" y="235" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
+<text x="171" y="235" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<path d="M117 198 L117 248" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M63 198 Q117 153 171 198" fill="none" stroke="#006b64" stroke-width="3"/>
+<path d="M215 223 L287 223" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M278 217 L287 223 L278 229" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="329" y="235" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
+<text x="437" y="235" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<path d="M383 198 L383 248" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M310 189 L460 189" fill="none" stroke="#aa3c21" stroke-width="1.8" stroke-dasharray="5 6"/>
+<path d="M487 223 L557 223" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M548 217 L557 223 L548 229" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="584" y="227" fill="#aa3c21" text-anchor="start" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">弧线缺失</text>
+<text x="584" y="263" fill="#19201f" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">先检查样本</text>
+<path d="M22 161 L775 161" fill="none" stroke="#b7bfc0" stroke-width="1" stroke-dasharray="none"/>
+</svg>
