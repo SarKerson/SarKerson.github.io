@@ -1,37 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="744" viewBox="0 0 800 372" role="img">
 <title>固定预测，单独改变放行条件</title>
 <desc>同一批草稿中，598 份正确结果在两种条件下都能交付。启用检查后，两份错误草稿进入待核，自动交付的分母也变为 598。</desc>
-<rect x="0" y="0" width="800" height="372" fill="white" stroke="none" stroke-width="1.8"/>
-<rect x="194" y="12" width="412" height="54" fill="white" stroke="#19201f" stroke-width="1.8"/>
-<text x="400.0" y="47.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输入相同的 600 份冻结草稿</text>
-<path d="M400 66 L400 91" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
-<path d="M191 91 L609 91" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
-<path d="M191 91 L191 121" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
-<path d="M185 112 L191 121 L197 112" fill="none" stroke="#525b60" stroke-width="2"/>
-<text x="191" y="156" fill="#19201f" text-anchor="middle" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">全部放行</text>
-<path d="M191 171 L191 188" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
-<path d="M91 188 L291 188" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
-<path d="M91 188 L91 214" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
-<path d="M85 205 L91 214 L97 205" fill="none" stroke="#006b64" stroke-width="2"/>
-<text x="91" y="255" fill="#006b64" text-anchor="middle" font-size="30" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">598 页</text>
-<text x="91" y="293" fill="#006b64" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确交付</text>
-<path d="M291 188 L291 214" fill="none" stroke="#aa3c21" stroke-width="2" stroke-dasharray="none"/>
-<path d="M285 205 L291 214 L297 205" fill="none" stroke="#aa3c21" stroke-width="2"/>
-<text x="291" y="255" fill="#aa3c21" text-anchor="middle" font-size="30" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2 页</text>
-<text x="291" y="293" fill="#aa3c21" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">错误放行</text>
-<path d="M609 91 L609 121" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
-<path d="M603 112 L609 121 L615 112" fill="none" stroke="#525b60" stroke-width="2"/>
-<text x="609" y="156" fill="#19201f" text-anchor="middle" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">启用结构检查</text>
-<path d="M609 171 L609 188" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
-<path d="M509 188 L709 188" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
-<path d="M509 188 L509 214" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
-<path d="M503 205 L509 214 L515 205" fill="none" stroke="#006b64" stroke-width="2"/>
-<text x="509" y="255" fill="#006b64" text-anchor="middle" font-size="30" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">598 页</text>
-<text x="509" y="293" fill="#006b64" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确交付</text>
-<path d="M709 188 L709 214" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
-<path d="M703 205 L709 214 L715 205" fill="none" stroke="#525b60" stroke-width="2"/>
-<text x="709" y="255" fill="#525b60" text-anchor="middle" font-size="30" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2 页</text>
-<text x="709" y="293" fill="#525b60" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">转入待核</text>
-<path d="M400 126 L400 307" fill="none" stroke="#b7bfc0" stroke-width="1" stroke-dasharray="5 5"/>
-<text x="400" y="347" fill="#19201f" text-anchor="middle" font-size="24" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">自动交付中的错误占比      2 / 600     →     0 / 598</text>
+<rect x="0" y="0" width="800" height="372" fill="white" stroke="none" stroke-width="1.4"/>
+<rect rx="7" x="194" y="12" width="412" height="54" fill="white" stroke="#262824" stroke-width="1.4"/>
+<text x="400.0" y="47.0" fill="#262824" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输入相同的 600 份冻结草稿</text>
+<path d="M400 66 L400 91" fill="none" stroke="#262824" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M191 91 L609 91" fill="none" stroke="#262824" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M191 91 L191 121" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M185 112 L191 121 L197 112" fill="none" stroke="#55564e" stroke-width="1.7"/>
+<text x="191" y="156" fill="#262824" text-anchor="middle" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">全部放行</text>
+<path d="M191 171 L191 188" fill="none" stroke="#262824" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M91 188 L291 188" fill="none" stroke="#262824" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M91 188 L91 214" fill="none" stroke="#335f7b" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M85 205 L91 214 L97 205" fill="none" stroke="#335f7b" stroke-width="1.7"/>
+<text x="91" y="255" fill="#335f7b" text-anchor="middle" font-size="30" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">598 页</text>
+<text x="91" y="293" fill="#335f7b" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确交付</text>
+<path d="M291 188 L291 214" fill="none" stroke="#bb7858" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M285 205 L291 214 L297 205" fill="none" stroke="#bb7858" stroke-width="1.7"/>
+<text x="291" y="255" fill="#964528" text-anchor="middle" font-size="30" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2 页</text>
+<text x="291" y="293" fill="#964528" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">错误放行</text>
+<path d="M609 91 L609 121" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M603 112 L609 121 L615 112" fill="none" stroke="#55564e" stroke-width="1.7"/>
+<text x="609" y="156" fill="#262824" text-anchor="middle" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">启用结构检查</text>
+<path d="M609 171 L609 188" fill="none" stroke="#262824" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M509 188 L709 188" fill="none" stroke="#262824" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M509 188 L509 214" fill="none" stroke="#335f7b" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M503 205 L509 214 L515 205" fill="none" stroke="#335f7b" stroke-width="1.7"/>
+<text x="509" y="255" fill="#335f7b" text-anchor="middle" font-size="30" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">598 页</text>
+<text x="509" y="293" fill="#335f7b" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确交付</text>
+<path d="M709 188 L709 214" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M703 205 L709 214 L715 205" fill="none" stroke="#55564e" stroke-width="1.7"/>
+<text x="709" y="255" fill="#55564e" text-anchor="middle" font-size="30" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2 页</text>
+<text x="709" y="293" fill="#55564e" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">转入待核</text>
+<path d="M400 126 L400 307" fill="none" stroke="#c4c4bd" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="400" y="347" fill="#262824" text-anchor="middle" font-size="24" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">自动交付中的错误占比      2 / 600     →     0 / 598</text>
 </svg>

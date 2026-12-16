@@ -1,6 +1,6 @@
-# 谱笺网页版
+# 简谱识别
 
-Tools 中的「谱笺 · 简谱识别」指向 `/pages/jianpu/`。Jekyll 直接复制此目录，部署无需执行 Python。首次识别时 Web Worker 从 jsDelivr 加载 Pyodide 0.29.3、NumPy、Pillow 和 OpenCV，再用本站的 `engine.zip` 在浏览器中处理图片。运行时需要能访问 CDN，关闭页面会释放识别引擎。
+Tools 中的「简谱识别」指向 `/pages/jianpu/`。Jekyll 直接复制此目录，部署无需执行 Python。首次识别时 Web Worker 从 jsDelivr 加载 Pyodide 0.29.3、NumPy、Pillow 和 OpenCV，再用本站的 `engine.zip` 在浏览器中处理图片。运行时需要能访问 CDN，关闭页面会释放识别引擎。
 
 识别逻辑来自 私有仓库 `jianpu-eval` 版本 `48614b3` 的 `web_app.py` 普通模式。支持单声部简谱、逐行核对与 JPT 导出。问号表示无法确定的字段。Windows Dolce、冻结版算法轨迹和 Ollama 均未打包。
 
@@ -13,6 +13,6 @@ python -B docs/jianpu/build.py
 python -m http.server 8091 --bind 127.0.0.1
 ```
 
-构建脚本从训练分区生成模板，打包识别模块，并适配上游的 HTML、CSS 和 JavaScript。修改浏览器接口时编辑本目录的 client.js、engine.py 或站点目录的 worker.js。重新生成后一起提交 pages/jianpu 和 docs/jianpu。
+构建脚本从训练分区生成模板，打包识别模块，并适配上游 JavaScript。网页布局与样式独立维护在 pages/jianpu/index.html 和 styles.css。修改浏览器接口时编辑本目录的 client.js、engine.py 或站点目录的 worker.js。重新生成后一起提交 pages/jianpu 和 docs/jianpu。
 
 另开终端，使用装有 Playwright 和系统 Chromium（/usr/bin/chromium）的同一 Python 环境运行 `python -B docs/jianpu/smoke.py`。测试比较两张样谱的网页结果、下载文件和本机 Python 输出，并检查无效文件恢复、窄屏布局和页面 POST 请求。

@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="784" viewBox="0 0 800 392" role="img">
 <title>M7　候选版本的比较次序</title>
 <desc>上方是版本比较顺序，较弱组指正确交付数较少的一组。下方用选样实验说明第一项的作用。两组正确交付数相同，错误放行数相差 15 页。</desc>
-<rect x="0" y="0" width="800" height="392" fill="white" stroke="none" stroke-width="1.8"/>
-<text x="20" y="38" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">比较顺序</text>
-<text x="773" y="38" fill="#525b60" text-anchor="end" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">仅在上一项持平时继续</text>
-<text x="104" y="108" fill="#19201f" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">静默错读</text>
-<text x="104" y="149" fill="#006b64" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越少越好</text>
-<path d="M183 121 L217 121" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
-<path d="M208 115 L217 121 L208 127" fill="none" stroke="#525b60" stroke-width="2"/>
-<text x="301" y="108" fill="#19201f" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">较弱组正确数</text>
-<text x="301" y="149" fill="#006b64" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越多越好</text>
-<path d="M380 121 L414 121" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
-<path d="M405 115 L414 121 L405 127" fill="none" stroke="#525b60" stroke-width="2"/>
-<text x="498" y="108" fill="#19201f" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">总正确数</text>
-<text x="498" y="149" fill="#006b64" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越多越好</text>
-<path d="M577 121 L611 121" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
-<path d="M602 115 L611 121 L602 127" fill="none" stroke="#525b60" stroke-width="2"/>
-<text x="695" y="108" fill="#19201f" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">p95 延迟</text>
-<text x="695" y="149" fill="#006b64" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越低越好</text>
-<path d="M22 188 L778 188" fill="none" stroke="#b7bfc0" stroke-width="1" stroke-dasharray="none"/>
-<text x="22" y="233" fill="#19201f" text-anchor="start" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">选样对照</text>
-<text x="22" y="282" fill="#19201f" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">随机选样</text>
-<rect x="213" y="261" width="195" height="24" fill="#525b60" stroke="none" stroke-width="1.8"/>
-<text x="423" y="282" fill="#19201f" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">39 页错放</text>
-<text x="625" y="282" fill="#19201f" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确 3 / 256</text>
-<text x="22" y="343" fill="#19201f" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">按失败类型选样</text>
-<rect x="213" y="322" width="270" height="24" fill="#aa3c21" stroke="none" stroke-width="1.8"/>
-<text x="498" y="343" fill="#aa3c21" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">54 页错放</text>
-<text x="625" y="343" fill="#19201f" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确 3 / 256</text>
+<rect x="0" y="0" width="800" height="392" fill="white" stroke="none" stroke-width="1.4"/>
+<text x="20" y="38" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">比较顺序</text>
+<text x="773" y="38" fill="#55564e" text-anchor="end" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">仅在上一项持平时继续</text>
+<text x="104" y="108" fill="#262824" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">静默错读</text>
+<text x="104" y="149" fill="#335f7b" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越少越好</text>
+<path d="M183 121 L217 121" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M208 115 L217 121 L208 127" fill="none" stroke="#55564e" stroke-width="1.7"/>
+<text x="301" y="108" fill="#262824" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">较弱组正确数</text>
+<text x="301" y="149" fill="#335f7b" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越多越好</text>
+<path d="M380 121 L414 121" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M405 115 L414 121 L405 127" fill="none" stroke="#55564e" stroke-width="1.7"/>
+<text x="498" y="108" fill="#262824" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">总正确数</text>
+<text x="498" y="149" fill="#335f7b" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越多越好</text>
+<path d="M577 121 L611 121" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M602 115 L611 121 L602 127" fill="none" stroke="#55564e" stroke-width="1.7"/>
+<text x="695" y="108" fill="#262824" text-anchor="middle" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">p95 延迟</text>
+<text x="695" y="149" fill="#335f7b" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">越低越好</text>
+<path d="M22 188 L778 188" fill="none" stroke="#c4c4bd" stroke-width="1" stroke-dasharray="none"/>
+<text x="22" y="233" fill="#262824" text-anchor="start" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">选样对照</text>
+<text x="22" y="282" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">随机选样</text>
+<rect x="213" y="261" width="195" height="24" fill="#55564e" stroke="none" stroke-width="1.4"/>
+<text x="423" y="282" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">39 页错放</text>
+<text x="625" y="282" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确 3 / 256</text>
+<text x="22" y="343" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">按失败类型选样</text>
+<rect x="213" y="322" width="270" height="24" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
+<text x="498" y="343" fill="#964528" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">54 页错放</text>
+<text x="625" y="343" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确 3 / 256</text>
 </svg>

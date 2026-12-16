@@ -3,45 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f6f0">
-  <title>谱笺 · 简谱识别工作台</title>
+  <meta name="theme-color" content="#faf9f5">
+  <title>简谱识别</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="styles.css?v=autumn">
+  <link rel="stylesheet" href="/css/journal.css">
+  <link rel="stylesheet" href="styles.css?v=journal">
   <script src="app.js?v=autumn" defer></script>
 </head>
 <body>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="brand" href="/tools/" aria-label="返回工具箱"><span class="brand-mark" aria-hidden="true">♪</span> 谱笺</a>
-      <div class="trace-tools"><a class="quiet-button" href="/tools/">返回工具箱</a>
-        <span class="local"><span aria-hidden="true"></span>本机识别</span>
-        <button id="trace-toggle" role="switch" aria-checked="false" aria-controls="trace-view" hidden>识别轨迹</button>
-      </div>
+  <nav class="journal-nav" aria-label="主导航">
+    <a class="signature" href="/">Eric.Yao</a>
+    <div class="site-links">
+      <a href="/">文章</a>
+      <a href="/about/">关于</a>
+      <a href="/skills/">Skills</a>
+      <a href="/tags/">标签</a>
+      <a href="/tools/" aria-current="true">工具</a>
     </div>
-  </header>
-  <main class="shell">
+  </nav>
+  <main class="shell" id="drop-area">
     <section class="intro" aria-labelledby="page-title">
       <div class="intro-copy">
-        <h1 id="page-title">简谱识别<span>工作台</span></h1>
-        <p>上传单声部简谱，逐行核对并导出 JPT。首次使用需联网加载识别引擎，图片留在浏览器内。</p>
+        <h1 id="page-title">简谱识别</h1>
+        <p>将单声部数字简谱转成可编辑的 JPT 谱文。逐行对照原图，核对音高和时值后下载。</p>
         <div class="intro-actions">
-          <button type="button" id="upload-button" class="button primary">
-            <span class="upload-icon" aria-hidden="true">↑</span> 上传谱图
-          </button>
-          <span>PNG / JPEG · 最大 15 MB</span>
+          <button type="button" id="upload-button" class="button primary">选择谱图</button>
+          <span>或拖入 PNG / JPEG 图片，最大 15 MB</span>
+          <button id="trace-toggle" role="switch" aria-checked="false" aria-controls="trace-view" hidden>识别轨迹</button>
           <button id="model-example" class="quiet-button" hidden>试用模型样谱 ↗</button>
         </div>
         <div id="trace-hint" role="status" hidden></div>
         <input type="file" id="upload-input" accept="image/png,image/jpeg,.png,.jpg,.jpeg" hidden>
       </div>
-      <button type="button" class="sample-card" id="sample-button" aria-label="试用样谱">
-        <span class="sample-art" aria-hidden="true">
-          <span class="sample-paper"><span class="sample-crop"></span></span>
-        </span>
+      <button type="button" id="sample-button" aria-label="试用样谱 Autumn in New York 前两小节">
+        <img src="/img/posts/jianpu/melody.svg" alt="第一小节的五个音及其时值">
         <span class="sample-meta">
-          <span class="sample-title">试用样谱</span>
-          <span class="sample-subtitle">Autumn in New York · 前两小节</span>
-          <span class="sample-arrow" aria-hidden="true">↗</span>
+          <span>Autumn in New York · 前两小节</span>
+          <span class="sample-action">试用样谱 ↗</span>
         </span>
       </button>
     </section>
@@ -59,7 +57,7 @@
             <button id="zoom-in" type="button" title="放大" aria-label="放大" disabled>+</button>
           </div>
         </div>
-        <div class="preview-area" id="drop-area">
+        <div class="preview-area">
           <div id="preview-empty" class="preview-empty">
             <button type="button" class="drop-zone" id="drop-button">
               <span class="empty-icon drop-icon" aria-hidden="true"><span class="upload-icon">↑</span></span>
@@ -119,9 +117,9 @@
       </section>
     </div>
   </main>
-  <footer class="shell site-footer"><a href="/2026/12/16/jianpu-in-browser/">阅读技术报告 ↗</a><span>图片仅在本机处理</span></footer>
+  <footer class="shell site-footer"><a href="/2026/12/16/jianpu-in-browser/">阅读技术报告 ↗</a><span>首次识别需联网加载引擎，图片仅在本机处理。</span></footer>
   <dialog id="trace-view" aria-label="识别轨迹">
-    <iframe title="识别轨迹与模型计算" id="trace-frame" ></iframe>
+    <iframe title="识别轨迹与模型计算" id="trace-frame"></iframe>
   </dialog>
 </body>
 </html>

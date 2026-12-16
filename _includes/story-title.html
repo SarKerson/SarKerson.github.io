@@ -1,0 +1,6 @@
+{%- assign title_parts = include.title | split: '：' -%}
+{%- if title_parts.size == 2 -%}
+  {{ title_parts.first }}：<span class="title-rest">{{ title_parts.last }}</span>
+{%- else -%}
+  {{ include.title }}
+{%- endif -%}

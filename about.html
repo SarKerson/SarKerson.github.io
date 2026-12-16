@@ -5,13 +5,6 @@ description: "About Eric Yao"
 header-img: "img/home_header.jpg"
 ---
 
-<!-- Language Selector -->
-<!-- <select class="sel-lang" onchange= "onLanChange(this.options[this.options.selectedIndex].value)">
-    <option value="0" selected> 中文 Chinese </option>
-    <option value="1"> 英文 English </option>
-</select> -->
-
-<!-- Chinese Version -->
 <div class="zh post-container">
 
     <!--copied from markdown -->
@@ -24,10 +17,8 @@ header-img: "img/home_header.jpg"
 
     <p>工作、学习之余，喜欢摄影、户外。</p>
     <p>正在追梦路上。</p>
-    <p>如果有什么问题或者建议，可以通过邮箱联系我～</p>
+    <p>如果有什么问题或者建议，可以通过<a href="mailto:{{ site.email }}">邮箱</a>联系我～</p>
 
-    <p></p>
-    
     <h5>Talks</h5>
 
     <ul>
@@ -37,47 +28,6 @@ header-img: "img/home_header.jpg"
         <li><a href="https://analytics.google.com/analytics">Google Analytics</a></li>
     </ul>
 </div>
-
-<!-- Handle Language Change -->
-<script type="text/javascript">
-    // get nodes
-    var $zh = document.querySelector(".zh");
-    var $en = document.querySelector(".en");
-    var $select = document.querySelector("select");
-
-    // bind hashchange event
-    window.addEventListener('hashchange', _render);
-
-    // handle render
-    function _render(){
-        var _hash = window.location.hash;
-        // en
-        if(_hash == "#en"){
-            $select.selectedIndex = 1;
-            $en.style.display = "block";
-            $zh.style.display = "none";
-        // zh by default
-        }else{
-            // not trigger onChange, otherwise cause a loop call.
-            $select.selectedIndex = 0;
-            $zh.style.display = "block";
-            $en.style.display = "none";
-        }
-    }
-
-    // handle select change
-    function onLanChange(index){
-        if(index == 0){
-            window.location.hash = "#zh"
-        }else{
-            window.location.hash = "#en"
-        }
-    }
-
-    // init
-    _render();
-</script>
-
 
 <!-- Gitalk 评论 start  -->
 {% if site.gitalk.enable %}
