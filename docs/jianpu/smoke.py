@@ -36,7 +36,7 @@ with sync_playwright() as playwright:
             assert expected == (
                 'JPT/0.1; key=F; meter=4/4; tonic_octave=?\n'
                 '| 3@0:1/8 2@0:1/8 1@0:1/8 6@-1:1/8 5@-1:1/2 | '
-                '0@0:1/8 6@-1:1/8 1@0:1/8 4@0:1/8 5@0:1/8 5@0:1/4 4@0:1/8 |'
+                '0@0:1/8 6@-1:1/8 1@0:1/8 4@0:1/8 6@0:1/8 6@0:1/4 5@0:1/8 |'
             )
         page.click('#view-toggle')
         assert page.inner_text('#jpt-text') == expected

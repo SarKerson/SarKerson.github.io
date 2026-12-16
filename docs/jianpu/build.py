@@ -51,6 +51,6 @@ end = js.index('    trace = reading.trace;', start)
 js = js[:start] + """    const reading = await recognizeLocally(file, signal);
     if (operation !== current) return;
 """ + js[end:]
-js = js.replace('/sample.png', 'sample.png?v=autumn').replace('无法连接本机识别服务，请确认服务已启动后重试。', '加载失败，请检查网络后重试。')
+js = js.replace('/sample.png', 'sample.png?v=autumn2').replace('无法连接本机识别服务，请确认服务已启动后重试。', '加载失败，请检查网络后重试。')
 js = js.replace('小舟.png', 'Autumn in New York.png')
 (out / 'app.js').write_text(js + '\n' + Path(__file__).with_name('client.js').read_text())

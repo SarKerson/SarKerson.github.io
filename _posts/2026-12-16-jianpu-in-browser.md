@@ -26,7 +26,7 @@ tags: [光学乐谱识别, 计算机视觉, AutoResearch, WebAssembly]
 
 第一小节的五个音依次是 A、G、F、D、C。以 F 为 1，前三个音写作 3、2、1，接下来两个音继续下行，写成下方带点的 6 和 5。漏掉这两个点，旋律就会在 1 之后突然向上跳。即使识别器把五个数字都读对了，唱出来仍然不对。
 
-<iframe src="/pages/jianpu/measure.html?v=trace2" title="交互图一，查看 Autumn in New York 第一小节的数字、减时线、八度点与延音线" width="100%" height="350" style="display:block;border:0;margin:24px 0 8px"></iframe>
+<iframe src="/pages/jianpu/measure.html?v=trace3" title="交互图一，查看 Autumn in New York 第一小节的数字、减时线、八度点与延音线" width="100%" height="350" style="display:block;border:0;margin:24px 0 8px"></iframe>
 
 *图 1　第一小节的识别轨迹。点击上方四个选项切换证据。后文所有原理图均可点击放大。框线取自普通模式的实际输出，为便于阅读向外扩展了一个像素。[单独打开图例](/pages/jianpu/measure.html)*
 
@@ -50,7 +50,7 @@ JPT/0.1; key=F; meter=4/4; tonic_octave=?
 | 3@0:1/8 2@0:1/8 1@0:1/8 6@-1:1/8 5@-1:1/2 |
 ```
 
-第二小节用八分休止符 0 起拍。把两小节合在一起，得到 11 个音符和 1 个休止符。谱头的 `key=F` 给出了调名，`tonic_octave=?` 表示简谱没有指定主音的绝对八度。它不影响 6 和 5 下方两个点表达的相对音高。
+第二小节用八分休止符 0 起拍。末尾的三个音是 D、D、C，在 F 调简谱里写作 6、6、5。把两小节合在一起，得到 11 个音符和 1 个休止符。谱头的 `key=F` 给出了调名，`tonic_octave=?` 表示简谱没有指定主音的绝对八度。它不影响 6 和 5 下方两个点表达的相对音高。
 
 ## 二、七个模块如何分工
 

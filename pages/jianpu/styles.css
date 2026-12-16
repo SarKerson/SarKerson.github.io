@@ -206,3 +206,12 @@ p, h1, h2, h3, dl, dd, pre { margin: 0; }
   *, *::before, *::after { animation-duration: 0s !important; transition-duration: 0s !important; }
 }
 .pitch[title]:hover { color: #a1472c; background: #f4e7da; cursor: crosshair; }
+
+/* Keep long scores and their export controls in reach during row review. */
+@media (min-width: 641px) {
+  .workspace:has(.row-item:nth-child(5)) .panel { height: clamp(462px, 66vh, 780px); }
+}
+@media (max-width: 640px) {
+  .result-panel:has(.row-item:nth-child(5)) .result-body { flex: auto; max-height: 40vh; overflow: auto; }
+  .result-panel:has(.row-item:nth-child(5)) .result-view-header { position: sticky; top: 0; z-index: 2; background: var(--paper); }
+}
