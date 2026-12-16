@@ -485,10 +485,10 @@ fileInput.addEventListener("change", () => {
 });
 byId("sample-button").addEventListener("click", () => {
   void readImage(async (signal) => {
-    const response = await fetch("sample.png", { signal });
+    const response = await fetch("sample.png?v=autumn", { signal });
     if (!response.ok) throw new Error("样谱加载失败，请重试或上传谱图。");
     return response.blob();
-  }, "小舟.png");
+  }, "Autumn in New York.png");
 });
 
 dropArea.addEventListener("dragenter", (event) => {

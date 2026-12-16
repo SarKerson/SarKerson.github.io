@@ -44,14 +44,16 @@ with ZipFile(out / 'engine.zip', 'w') as archive:
     put('engine.py', Path(__file__).with_name('engine.py').read_bytes())
 
 web = src / 'web'
-(out / 'sample.png').write_bytes((web / 'sample.png').read_bytes())
-(out / 'styles.css').write_text((web / 'styles.css').read_text().replace('/sample.png', 'sample.png'))
-html = (web / 'index.html').read_text().replace('/styles.css', 'styles.css').replace('/app.js', 'app.js')
+# The public two-bar example is typeset separately from the desktop sample.
+(out / 'styles.css').write_text((web / 'styles.css').read_text().replace(
+    'url("/sample.png") -22px -49px / 430px', 'url("sample.png?v=autumn") -8px -17px / 300px'))
+html = (web / 'index.html').read_text().replace('/styles.css', 'styles.css?v=autumn').replace('/app.js', 'app.js?v=autumn')
 html = html.replace('src="/trace.html"', '').replace('href="/" aria-label="谱笺首页"', 'href="/tools/" aria-label="返回工具箱"')
 html = html.replace('<div class="trace-tools">', '<div class="trace-tools"><a class="quiet-button" href="/tools/">返回工具箱</a>')
 html = html.replace('上传一页简谱，逐行核对音符和演奏记号，导出可编辑的乐谱。',
                     '上传单声部简谱，逐行核对并导出 JPT。首次使用需联网加载识别引擎，图片留在浏览器内。')
 html = html.replace('<span>单声部简谱</span>', '<a href="/2026/12/16/jianpu-in-browser/">阅读技术报告 ↗</a>')
+html = html.replace('《小舟》 · 原创四行简谱', 'Autumn in New York · 前两小节')
 (out / 'index.html').write_text(html)
 js = (web / 'app.js').read_text()
 start = js.index('    const response = await fetch("/api/recognize"')
@@ -59,5 +61,6 @@ end = js.index('    trace = reading.trace;', start)
 js = js[:start] + """    const reading = await recognizeLocally(file, signal);
     if (operation !== current) return;
 """ + js[end:]
-js = js.replace('/sample.png', 'sample.png').replace('无法连接本机识别服务，请确认服务已启动后重试。', '加载失败，请检查网络后重试。')
+js = js.replace('/sample.png', 'sample.png?v=autumn').replace('无法连接本机识别服务，请确认服务已启动后重试。', '加载失败，请检查网络后重试。')
+js = js.replace('小舟.png', 'Autumn in New York.png')
 (out / 'app.js').write_text(js + '\n' + Path(__file__).with_name('client.js').read_text())

@@ -90,7 +90,7 @@ body:has(#trace-view[open]) { overflow: hidden; }
 }
 .sample-card:hover .sample-paper { transform: translateY(-3px) rotate(-5deg); }
 .sample-crop {
-  position: absolute; inset: 13px 14px 5px; background: url("sample.png") -22px -49px / 430px auto no-repeat;
+  position: absolute; inset: 13px 14px 5px; background: url("sample.png?v=autumn") -8px -17px / 300px auto no-repeat;
   filter: grayscale(1); opacity: .82; mix-blend-mode: multiply;
 }
 .sample-meta {

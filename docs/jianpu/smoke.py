@@ -20,7 +20,7 @@ with sync_playwright() as playwright:
     page.goto(base + '/pages/jianpu/')
     page.click('#sample-button')
     for example in ('sample.png', 'model-sample.png'):
-        path = src / 'web' / example
+        path = root / 'pages/jianpu' / example if example == 'sample.png' else src / 'web' / example
         if example == 'model-sample.png':
             page.set_viewport_size({'width': 375, 'height': 812})
             page.set_input_files('#upload-input', dict(name='bad.png', mimeType='image/png', buffer=b'bad'))
@@ -29,6 +29,12 @@ with sync_playwright() as playwright:
         page.wait_for_selector('#result-content', timeout=120000)
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         expected = read_page(Image.open(path).convert('RGB'), templates)['body_jpt']
+        if example == 'sample.png':
+            assert expected == (
+                'JPT/0.1; key=F; meter=4/4; tonic_octave=?\n'
+                '| 3@0:1/8 2@0:1/8 1@0:1/8 6@-1:1/8 5@-1:1/2 | '
+                '0@0:1/8 6@-1:1/8 1@0:1/8 4@0:1/8 5@0:1/8 5@0:1/4 4@0:1/8 |'
+            )
         page.click('#view-toggle')
         assert page.inner_text('#jpt-text') == expected
         with page.expect_download() as event:
