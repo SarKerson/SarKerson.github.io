@@ -6,6 +6,7 @@
   --soft:#f2f1eb;
   --reading:Georgia,"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,serif;
   --ui:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --heading-weight:500;
   --frame:min(1180px,88%);
 }
 body,body.research-page {background:var(--page);color:var(--text);font-family:var(--ui)}
@@ -16,7 +17,7 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
 .journal-nav,.journal-footer {justify-content:space-between;gap:16px}
 .journal-nav {min-height:87px;font:15px/1.35 var(--ui)}
 .journal-nav a,.journal-footer a,.journal-home a,.tool-line {color:inherit;text-decoration:none}
-.journal-nav .signature {font-size:28px;font-weight:750;letter-spacing:-1.4px}
+.journal-nav .signature {font-size:28px;font-weight:var(--heading-weight);letter-spacing:-.035em}
 .site-links {gap:6px}
 .site-links a {padding:7px 16px;background:#f4f3ed;border:1px solid #ebeae4;border-radius:30px;font-size:14px}
 .site-links a:hover,.site-links a[aria-current] {background:#e9e8e1;border-color:#dfded7;color:var(--text)}
@@ -28,13 +29,13 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
 .home-lead h1 {font:normal clamp(38px,4.15vw,64px)/1.04 var(--reading);letter-spacing:-.05em;margin:0 0 24px;text-wrap:balance}
 .home-lead p {font:17px/1.7 var(--ui);color:var(--dim);margin:0;text-wrap:pretty}
 .journal-home .index-title {display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:18px}
-.index-title h2 {font-size:23px;letter-spacing:-.025em;margin:0}
+.index-title h2 {font-weight:var(--heading-weight);font-size:23px;letter-spacing:-.025em;margin:0}
 .index-title a {color:var(--dim);font-size:14px}
 .story {display:grid;grid-template-columns:17% 1fr auto;gap:30px;border-bottom:1px solid var(--rule);padding:33px 0;align-items:start}
 .story time,.story em {color:var(--dim);font:14px/1.7 var(--ui)}
 .story time {display:block;padding-top:5px}
 .story em {display:block;margin-top:6px}
-.story h2 {font:600 clamp(21px,2vw,29px)/1.4 var(--ui);letter-spacing:-.02em;margin:0;text-wrap:pretty}
+.story h2 {font:var(--heading-weight) clamp(21px,2vw,29px)/1.4 var(--ui);letter-spacing:-.02em;margin:0;text-wrap:pretty}
 .story p {font:17px/1.8 var(--reading);color:#474843;margin:12px 0 0;max-width:40em}
 .story .next-mark {font-size:23px;line-height:1.5}
 .story img {display:block;width:clamp(250px,26vw,360px);border-radius:4px}
@@ -45,8 +46,9 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
 .profile p {margin:5px 0}
 .profile a {text-decoration:underline;text-underline-offset:3px}
 .journal-heading {padding:54px 0 45px;max-width:940px}
-.journal-heading h1 {font:600 clamp(36px,5vw,64px)/1.16 var(--ui);letter-spacing:-.045em;margin:0}
+.journal-heading h1 {font:var(--heading-weight) clamp(36px,5vw,64px)/1.16 var(--ui);letter-spacing:-.03em;margin:0}
 .journal-heading p {font:clamp(19px,2.2vw,28px)/1.55 var(--reading);margin:18px 0 0;color:#44443d}
+.journal-page :is(h2,h3,h4,h5,h6),.skills-index strong {font-weight:var(--heading-weight)}
 .journal-page .skills-index,.journal-page .zh {max-width:780px}
 .skills-index li {padding:20px 0;border-top:1px solid var(--rule);margin:0}
 .skills-index ol {list-style:decimal-leading-zero;padding-left:2.1em}
@@ -93,7 +95,7 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
 @media(max-width:365px){.site-links{gap:7px}.site-links a{font-size:12px}}
 
 .story-heading {width:var(--frame);margin:64px auto 60px;text-align:center}
-.story-heading h1 {font:650 clamp(33px,3.8vw,54px)/1.29 var(--ui);letter-spacing:-.04em;max-width:20em;margin:20px auto;text-wrap:balance}
+.story-heading h1 {font:var(--heading-weight) clamp(33px,3.8vw,54px)/1.29 var(--ui);letter-spacing:-.025em;max-width:20em;margin:20px auto;text-wrap:balance}
 .story-meta,.story-topics {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 20px;color:var(--dim);font-size:14px}
 .story-heading p {font:normal clamp(18px,1.6vw,23px)/1.65 var(--reading);color:#464642;max-width:34em;margin:24px auto;text-wrap:balance}
 .story-topics a {color:var(--dim);text-decoration:underline;text-decoration-color:#c1c1b9;text-underline-offset:4px}
@@ -104,6 +106,7 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
 .story-plate figcaption {font:14px/1.65 var(--ui);color:var(--dim);margin:12px 0;text-align:left}
 article .post-container {font:18px/1.88 var(--reading);color:var(--text);letter-spacing:0;overflow-wrap:anywhere}
 article .post-container :is(h1,h2,h3,h4,h5,h6,table,figcaption,.pager,.series-note,.figure-label){font-family:var(--ui);color:var(--text)}
+article .post-container :is(h1,h2,h3,h4,h5,h6,th,.figure-label) {font-weight:var(--heading-weight)}
 article .post-container :is(h2,h3){letter-spacing:-.02em;line-height:1.42;text-wrap:pretty}
 article .post-container strong {color:inherit}
 article .post-container :is(a,a:hover) {color:inherit;text-underline-offset:4px;text-decoration-color:#aaa99e}
@@ -118,7 +121,7 @@ article .edited-article th {background:#eeede6;color:var(--text)}
 article .edited-article tr:nth-child(even) td {background:#f5f4ee}
 article .edited-article :not(pre)>code,article .edited-article pre {background:#efeee7;color:#35342f}
 article .side-catalog .catalog-body li a {color:var(--dim)!important;font-weight:400;height:auto}
-article .side-catalog .catalog-body li.active a {color:var(--text)!important;font-weight:600}
+article .side-catalog .catalog-body li.active a {color:var(--text)!important;font-weight:var(--heading-weight)}
 article .side-catalog .catalog-body li.active {background:var(--soft)}
 article .side-catalog .catalog-body li.h3_nav {margin-left:10px}
 article .side-catalog .catalog-body li a:hover {text-decoration:underline}
