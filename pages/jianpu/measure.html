@@ -4,10 +4,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>《Autumn in New York》第一小节的图元归属</title>
 <style>
-*{box-sizing:border-box}body{margin:0;padding:14px;background:#f6f5ef;color:#203f3b;font:15px/1.6 system-ui,sans-serif;border-radius:12px}
-nav{display:flex;gap:5px}button{flex:1;padding:7px 0;border:1px solid #9bafaa;border-radius:6px;background:#fff;color:inherit;cursor:pointer;font:inherit}
-button[aria-pressed=true]{background:#175950;color:white;border-color:#175950}
-svg{display:block;width:100%;height:145px;margin:12px auto;background:white;border-radius:6px}
+*{box-sizing:border-box}body{margin:0;padding:14px;background:white;color:#19201f;font:15px/1.6 system-ui,sans-serif;border:1px solid #ccd1d0}
+nav{display:flex;gap:5px}button{flex:1;padding:7px 0;border:1px solid #9bafaa;border-radius:0;background:#fff;color:inherit;cursor:pointer;font:inherit}
+button[aria-pressed=true]{background:#006b64;color:white;border-color:#175950}
+svg{display:block;width:100%;height:145px;margin:12px auto;background:white;border-radius:0}
 rect{stroke:#00736a;stroke-width:3;fill:#00a394;fill-opacity:.12}
 .mark{stroke:#b64117;fill:#e98042;fill-opacity:.18}
 p{margin:8px 0 0}code{display:block;font:clamp(12px,3vw,17px)/1.6 monospace;white-space:pre;text-align:center}
@@ -29,7 +29,7 @@ const bounds = [[85,337,119,388],[80,396,233,402],[194,337,228,387],
                 [646,358,695,364],[759,314,763,409]];
 const stages = [
   [[0,2,3,5,7],"3    2    1    6    5","五个数字对应五次发音。只看数字，无法区分最后两个音的八度和时值。"],
-  [[0,1,2,3,4,5],"3 + 2     1 + 6","每条减时线覆盖两个音，前四个音各占半拍，合计两拍。"],
+  [[0,1,2,3,4,5],"［3  2］    ［1  6］","每条减时线覆盖两个音，前四个音各占半拍，合计两拍。"],
   [[5,6,7,8],"6@-1:1/8     5@-1:1/2","6 和 5 下方各有一个低八度点。6 的点在减时线下方，5 的点直接位于数字下方。"],
   [[7,8,9,10],"½ + ½ + ½ + ½ + 2 = 4","5 右侧的延音线为它增加一拍。前四个音占两拍，低音 5 占两拍，合计四拍。"]
 ];

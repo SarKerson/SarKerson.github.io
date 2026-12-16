@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="666" viewBox="0 0 800 333" role="img">
+<title>M5　用独立读取发现关系冲突</title>
+<desc>示意图。两份草稿都读到了 7、6、5，只有一份保留了首尾之间的连接。单独比较数字序列，差异为零。</desc>
+<rect x="0" y="0" width="800" height="333" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="112" y="40" fill="#525b60" text-anchor="middle" font-size="23" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">原图</text>
+<text x="44" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
+<text x="112" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<text x="180" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<path d="M44 94 Q112 38 180 94" fill="none" stroke="#006b64" stroke-width="3"/>
+<text x="391" y="40" fill="#525b60" text-anchor="middle" font-size="23" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">初读草稿</text>
+<text x="323" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
+<text x="391" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<text x="459" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<text x="391" y="89" fill="#aa3c21" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">缺少弧线</text>
+<text x="675" y="40" fill="#525b60" text-anchor="middle" font-size="23" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">独立重读</text>
+<text x="607" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
+<text x="675" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<text x="743" y="136" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<path d="M607 94 Q675 38 743 94" fill="none" stroke="#006b64" stroke-width="3"/>
+<text x="112" y="191" fill="#006b64" text-anchor="middle" font-size="25" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7 → 5</text>
+<text x="391" y="191" fill="#aa3c21" text-anchor="middle" font-size="25" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">无连接</text>
+<text x="675" y="191" fill="#006b64" text-anchor="middle" font-size="25" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7 → 5</text>
+<path d="M219 122 L278 122" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M269 116 L278 122 L269 128" fill="none" stroke="#525b60" stroke-width="2"/>
+<path d="M112 210 L112 245" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M112 245 L675 245" fill="none" stroke="#19201f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M675 245 L675 210" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M669 219 L675 210 L681 219" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="399" y="235" fill="#19201f" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">回到原图，另行检查端点</text>
+<text x="400" y="304" fill="#19201f" text-anchor="middle" font-size="24" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">音符序列一致，连接关系冲突，需核对弧线。</text>
+</svg>

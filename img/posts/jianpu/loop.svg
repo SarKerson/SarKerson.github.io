@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="784" viewBox="0 0 800 392" role="img">
+<title>AutoResearch 的开发循环与独立验收</title>
+<desc>已看过的失败页可以进入回归测试。正式验收另取新作品，候选冻结之后才开封。</desc>
+<rect x="0" y="0" width="800" height="392" fill="white" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="33" width="181" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="110.5" y="70.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">开发错页</text>
+<rect x="300" y="33" width="196" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="398.0" y="70.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">单项假设</text>
+<rect x="595" y="33" width="183" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="686.5" y="70.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">候选快照</text>
+<rect x="595" y="170" width="183" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="686.5" y="207.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">同图复跑</text>
+<rect x="301" y="170" width="195" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="398.5" y="207.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">按指标比较</text>
+<rect x="20" y="170" width="181" height="58" fill="white" stroke="#19201f" stroke-width="1.8"/>
+<text x="110.5" y="207.0" fill="#19201f" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">保留或回退</text>
+<path d="M201 62 L300 62" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M291 56 L300 62 L291 68" fill="none" stroke="#525b60" stroke-width="2"/>
+<path d="M496 62 L595 62" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M586 56 L595 62 L586 68" fill="none" stroke="#525b60" stroke-width="2"/>
+<path d="M687 91 L687 170" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M681 161 L687 170 L693 161" fill="none" stroke="#525b60" stroke-width="2"/>
+<path d="M595 199 L496 199" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M505 193 L496 199 L505 205" fill="none" stroke="#525b60" stroke-width="2"/>
+<path d="M301 199 L201 199" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M210 193 L201 199 L210 205" fill="none" stroke="#525b60" stroke-width="2"/>
+<path d="M110 170 L110 91" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M104 100 L110 91 L116 100" fill="none" stroke="#525b60" stroke-width="2"/>
+<text x="398" y="138" fill="#525b60" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">固定评测器、训练资产和输入</text>
+<path d="M20 273 L780 273" fill="none" stroke="#b7bfc0" stroke-width="1.8" stroke-dasharray="6 6"/>
+<path d="M110 228 L110 306" fill="none" stroke="#525b60" stroke-width="2" stroke-dasharray="none"/>
+<path d="M104 297 L110 306 L116 297" fill="none" stroke="#525b60" stroke-width="2"/>
+<rect x="20" y="307" width="181" height="55" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="110.5" y="342.5" fill="#006b64" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">冻结候选</text>
+<path d="M201 335 L340 335" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
+<path d="M331 329 L340 335 L331 341" fill="none" stroke="#006b64" stroke-width="2"/>
+<rect x="340" y="307" width="214" height="55" fill="#e5f2ef" stroke="#006b64" stroke-width="1.8"/>
+<text x="447.0" y="342.5" fill="#006b64" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">全新作品验收</text>
+<path d="M554 335 L646 335" fill="none" stroke="#006b64" stroke-width="2" stroke-dasharray="none"/>
+<path d="M637 329 L646 335 L637 341" fill="none" stroke="#006b64" stroke-width="2"/>
+<text x="714" y="343" fill="#006b64" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">记录结果</text>
+<text x="128" y="260" fill="#006b64" text-anchor="start" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">通过开发门槛</text>
+</svg>
