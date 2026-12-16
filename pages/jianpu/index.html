@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>谱笺 · 简谱识别工作台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="/tools/" aria-label="返回工具箱"><span class="brand-mark" aria-hidden="true">♪</span> 谱笺</a>
+      <div class="trace-tools"><a class="quiet-button" href="/tools/">返回工具箱</a>
+        <span class="local"><span aria-hidden="true"></span>本机识别</span>
+        <button id="trace-toggle" role="switch" aria-checked="false" aria-controls="trace-view" hidden>识别轨迹</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <h1 id="page-title">简谱识别<span>工作台</span></h1>
+        <p>上传单声部简谱，逐行核对并导出 JPT。首次使用需联网加载识别引擎，图片留在浏览器内。</p>
+        <div class="intro-actions">
+          <button type="button" id="upload-button" class="button primary">
+            <span class="upload-icon" aria-hidden="true">↑</span> 上传谱图
+          </button>
+          <span>PNG / JPEG · 最大 15 MB</span>
+          <button id="model-example" class="quiet-button" hidden>试用模型样谱 ↗</button>
+        </div>
+        <div id="trace-hint" role="status" hidden></div>
+        <input type="file" id="upload-input" accept="image/png,image/jpeg,.png,.jpg,.jpeg" hidden>
+      </div>
+      <button type="button" class="sample-card" id="sample-button" aria-label="试用样谱">
+        <span class="sample-art" aria-hidden="true">
+          <span class="sample-paper"><span class="sample-crop"></span></span>
+        </span>
+        <span class="sample-meta">
+          <span class="sample-title">试用样谱</span>
+          <span class="sample-subtitle">《小舟》 · 原创四行简谱</span>
+          <span class="sample-arrow" aria-hidden="true">↗</span>
+        </span>
+      </button>
+    </section>
+
+    <div class="workspace">
+      <section class="panel" id="preview-panel" aria-labelledby="preview-title">
+        <div class="panel-header">
+          <div class="panel-title">
+            <h2 id="preview-title">原始谱图</h2>
+            <p id="file-name" hidden></p>
+          </div>
+          <div class="zoom" role="group" aria-label="预览缩放">
+            <button id="zoom-out" type="button" title="缩小" aria-label="缩小" disabled>−</button>
+            <button id="zoom-reset" type="button" title="适应窗口" aria-label="适应窗口" disabled>适应</button>
+            <button id="zoom-in" type="button" title="放大" aria-label="放大" disabled>+</button>
+          </div>
+        </div>
+        <div class="preview-area" id="drop-area">
+          <div id="preview-empty" class="preview-empty">
+            <button type="button" class="drop-zone" id="drop-button">
+              <span class="empty-icon drop-icon" aria-hidden="true"><span class="upload-icon">↑</span></span>
+              <span class="empty-title">拖放谱图到这里</span>
+              <span class="empty-detail"><span class="text-link">或选择文件</span></span>
+            </button>
+          </div>
+          <div id="preview-viewport" class="preview-viewport" aria-label="谱图预览" tabindex="0" hidden>
+            <div class="preview-surface">
+              <div class="page-image">
+                <img id="preview-image" alt="当前上传的简谱原图">
+                <div id="selection-box" class="selection-box" hidden aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel result-panel" aria-labelledby="result-title">
+        <div class="panel-header">
+          <div class="panel-title"><h2 id="result-title">识别结果</h2></div>
+          <span id="result-status" class="result-status" role="status" hidden></span>
+        </div>
+        <div class="result-body">
+          <div id="result-placeholder" class="result-placeholder" role="status">
+            <span class="empty-icon result-icon" id="result-icon" aria-hidden="true"><i></i></span>
+            <p class="empty-title" id="placeholder-title">等待识别</p>
+            <p class="empty-detail" id="placeholder-detail">上传谱图或试用样谱，开始读取正文。</p>
+          </div>
+          <div id="result-content" class="result-content" hidden>
+            <dl class="score-meta">
+              <div><dt>调号</dt><dd id="score-key">?</dd></div>
+              <div><dt>拍号</dt><dd id="score-meter">?</dd></div>
+              <div><dt>谱行</dt><dd id="score-rows">0</dd></div>
+            </dl>
+            <p id="review-summary" class="review-summary" hidden></p>
+            <div id="issue-section" class="issue-section" hidden>
+              <h3>待核区域</h3>
+              <div id="issue-list" class="issue-list"></div>
+            </div>
+            <div id="result-view" class="result-view">
+              <div class="result-view-header">
+                <h3 id="view-title">简谱预览</h3>
+                <button type="button" id="view-toggle" class="quiet-button" aria-controls="jpt-text" aria-expanded="false" hidden>查看 JPT</button>
+              </div>
+              <div id="row-list" class="row-list"></div>
+              <pre id="jpt-text" aria-label="整页 JPT" tabindex="0" hidden></pre>
+            </div>
+          </div>
+        </div>
+        <div class="result-footer" id="result-footer" hidden>
+          <span class="copy-feedback" id="copy-feedback" role="status"></span>
+          <button type="button" id="copy-button" class="button secondary">复制 JPT</button>
+          <button type="button" id="download-button" class="button secondary">下载 .jpt <span aria-hidden="true">↓</span></button>
+          <button type="button" id="download-score-button" class="button primary" hidden>下载乐谱 JSON <span aria-hidden="true">↓</span></button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="shell site-footer"><a href="/2026/12/16/jianpu-in-browser/">阅读技术报告 ↗</a><span>图片仅在本机处理</span></footer>
+  <dialog id="trace-view" aria-label="识别轨迹">
+    <iframe title="识别轨迹与模型计算" id="trace-frame" ></iframe>
+  </dialog>
+</body>
+</html>
