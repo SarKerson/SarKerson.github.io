@@ -1,45 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 800 490" role="img">
-<title>同一批开发页上的组件消融</title>
-<desc>每行共 240 页，右侧依次为正确交付、待核、静默错读的页数。移除独立正文读取和移除 Dolce 都减少了正确交付，但风险构成不同。</desc>
-<rect x="0" y="0" width="800" height="490" fill="white" stroke="none" stroke-width="1.4"/>
-<rect x="315" y="19" width="18" height="18" fill="#779ab3" stroke="none" stroke-width="1.4"/>
-<text x="342" y="36" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">正确交付</text>
-<rect x="476" y="19" width="18" height="18" fill="#bdbab2" stroke="none" stroke-width="1.4"/>
-<text x="503" y="36" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">待核</text>
-<rect x="637" y="19" width="18" height="18" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
-<text x="664" y="36" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">静默错读</text>
-<text x="18" y="93" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">完整系统</text>
-<rect x="218" y="70" width="403.2" height="28" fill="#779ab3" stroke="none" stroke-width="1.4"/>
-<rect x="621.2" y="70" width="0.0" height="28" fill="#bdbab2" stroke="none" stroke-width="1.4"/>
-<rect x="621.2" y="70" width="0.0" height="28" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
-<text x="777" y="92" fill="#262824" text-anchor="end" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">240 / 0 / 0</text>
-<text x="18" y="158" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">去掉独立正文读取</text>
-<rect x="218" y="135" width="238.56" height="28" fill="#779ab3" stroke="none" stroke-width="1.4"/>
-<rect x="456.56" y="135" width="48.72" height="28" fill="#bdbab2" stroke="none" stroke-width="1.4"/>
-<rect x="505.28" y="135" width="115.92" height="28" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
-<text x="777" y="157" fill="#262824" text-anchor="end" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">142 / 29 / 69</text>
-<text x="18" y="223" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">去掉 Dolce</text>
-<rect x="218" y="200" width="294.0" height="28" fill="#779ab3" stroke="none" stroke-width="1.4"/>
-<rect x="512.0" y="200" width="109.2" height="28" fill="#bdbab2" stroke="none" stroke-width="1.4"/>
-<rect x="621.2" y="200" width="0.0" height="28" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
-<text x="777" y="222" fill="#262824" text-anchor="end" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">175 / 65 / 0</text>
-<text x="18" y="288" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">去掉末轮四项复核</text>
-<rect x="218" y="265" width="359.52" height="28" fill="#779ab3" stroke="none" stroke-width="1.4"/>
-<rect x="577.52" y="265" width="8.4" height="28" fill="#bdbab2" stroke="none" stroke-width="1.4"/>
-<rect x="585.92" y="265" width="35.28" height="28" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
-<text x="777" y="287" fill="#262824" text-anchor="end" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">214 / 5 / 21</text>
-<text x="18" y="353" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">去掉弧线恢复</text>
-<rect x="218" y="330" width="398.15999999999997" height="28" fill="#779ab3" stroke="none" stroke-width="1.4"/>
-<rect x="616.16" y="330" width="0.0" height="28" fill="#bdbab2" stroke="none" stroke-width="1.4"/>
-<rect x="616.16" y="330" width="5.04" height="28" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
-<text x="777" y="352" fill="#262824" text-anchor="end" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">237 / 0 / 3</text>
-<text x="18" y="418" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">去掉调名重读</text>
-<rect x="218" y="395" width="403.2" height="28" fill="#779ab3" stroke="none" stroke-width="1.4"/>
-<rect x="621.2" y="395" width="0.0" height="28" fill="#bdbab2" stroke="none" stroke-width="1.4"/>
-<rect x="621.2" y="395" width="0.0" height="28" fill="#d27e5e" stroke="none" stroke-width="1.4"/>
-<text x="777" y="417" fill="#262824" text-anchor="end" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">240 / 0 / 0</text>
-<path d="M218 443 L621 443" fill="none" stroke="#c4c4bd" stroke-width="1.7" stroke-dasharray="none"/>
-<text x="218.0" y="473" fill="#55564e" text-anchor="middle" font-size="19" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">0</text>
-<text x="419.6" y="473" fill="#55564e" text-anchor="middle" font-size="19" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">120</text>
-<text x="621.2" y="473" fill="#55564e" text-anchor="middle" font-size="19" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">240</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 501" width="1280" height="1002" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>消融后，待核与静默错读各增加多少</title><desc>基准是全部正确交付的 240 页。同一批开发页上，每条的总长是损失页数。移除 Dolce 后，65 页全部转为待核。移除独立正文重读后，98 页中有 69 页被误放。</desc>
+<rect x="0" y="0" width="640" height="501" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="28" y="47" font-size="24" text-anchor="start" fill="#22221f">少交付的页去了哪里</text>
+<text x="612" y="47" font-size="21" text-anchor="end" fill="#66655c">每次移除一项</text>
+<path d="M28 68L612 68" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<circle cx="219" cy="107" r="6" fill="#66655c"/>
+<text x="233" y="115" font-size="21" text-anchor="start" fill="#66655c">待核</text>
+<circle cx="389" cy="107" r="6" fill="#bd4326"/>
+<text x="403" y="115" font-size="21" text-anchor="start" fill="#bd4326">静默错读</text>
+<text x="28" y="175" font-size="23" text-anchor="start" fill="#22221f">正文重读</text>
+<rect x="169" y="159" width="97.15" height="18" fill="#66655c" stroke="none" stroke-width="1"/>
+<rect x="266.15" y="159" width="231.15" height="18" fill="#bd4326" stroke="none" stroke-width="1"/>
+<text x="611" y="175" font-size="22" text-anchor="end" fill="#22221f" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">29 / 69</text>
+<text x="28" y="233" font-size="23" text-anchor="start" fill="#22221f">Dolce</text>
+<rect x="169" y="217" width="217.75" height="18" fill="#66655c" stroke="none" stroke-width="1"/>
+<text x="611" y="233" font-size="22" text-anchor="end" fill="#22221f" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">65 / 0</text>
+<text x="28" y="291" font-size="23" text-anchor="start" fill="#22221f">四项复核</text>
+<rect x="169" y="275" width="16.75" height="18" fill="#66655c" stroke="none" stroke-width="1"/>
+<rect x="185.75" y="275" width="70.35000000000001" height="18" fill="#bd4326" stroke="none" stroke-width="1"/>
+<text x="611" y="291" font-size="22" text-anchor="end" fill="#22221f" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">5 / 21</text>
+<text x="28" y="349" font-size="23" text-anchor="start" fill="#22221f">弧线恢复</text>
+<rect x="169.0" y="333" width="10.05" height="18" fill="#bd4326" stroke="none" stroke-width="1"/>
+<text x="611" y="349" font-size="22" text-anchor="end" fill="#22221f" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0 / 3</text>
+<text x="28" y="407" font-size="23" text-anchor="start" fill="#22221f">调名重读</text>
+<text x="611" y="407" font-size="22" text-anchor="end" fill="#22221f" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0 / 0</text>
+<path d="M169 136L169 433" fill="none" stroke="#22221f" stroke-width="1.3"/>
+<path d="M169.0 432L169.0 441" fill="none" stroke="#22221f" stroke-width="1.3"/>
+<text x="169.0" y="473" font-size="20" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
+<path d="M252.75 432L252.75 441" fill="none" stroke="#22221f" stroke-width="1.3"/>
+<text x="252.75" y="473" font-size="20" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">25</text>
+<path d="M336.5 432L336.5 441" fill="none" stroke="#22221f" stroke-width="1.3"/>
+<text x="336.5" y="473" font-size="20" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">50</text>
+<path d="M420.25 432L420.25 441" fill="none" stroke="#22221f" stroke-width="1.3"/>
+<text x="420.25" y="473" font-size="20" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">75</text>
+<path d="M504.0 432L504.0 441" fill="none" stroke="#22221f" stroke-width="1.3"/>
+<text x="504.0" y="473" font-size="20" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">100</text>
 </svg>

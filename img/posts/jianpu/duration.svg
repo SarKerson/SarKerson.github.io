@@ -1,51 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="704" viewBox="0 0 800 352" role="img">
-<title>从五次发音还原四拍</title>
-<desc>横条宽度按拍长绘制。前四个音各占半拍，最后一个音持续两拍。数字下方的点改变音高，不改变横条宽度。</desc>
-<rect x="0" y="0" width="800" height="352" fill="white" stroke="none" stroke-width="1.8"/>
-<defs>
-  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 0 10 5 0 10Z" fill="#585950"/>
-  </marker>
-</defs>
-<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#262824">
-<text x="61" y="62" font-size="22" font-weight="600" fill="#55564e">谱面</text>
-<text x="61" y="219" font-size="22" font-weight="600" fill="#55564e">时值</text>
-<text x="61" y="306" font-size="22" font-weight="600" fill="#55564e">拍序</text>
-<text x="176" y="68" font-size="46" font-weight="600" fill="#262824">3</text>
-<path d="M176 121V171" stroke="#8e8e85" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="136.0" y="179" width="80" height="66" rx="0" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="176" y="220" font-size="27" font-weight="400" fill="#262824">½</text>
-<text x="256" y="68" font-size="46" font-weight="600" fill="#262824">2</text>
-<path d="M256 121V171" stroke="#8e8e85" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="216.0" y="179" width="80" height="66" rx="0" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="256" y="220" font-size="27" font-weight="400" fill="#262824">½</text>
-<text x="336" y="68" font-size="46" font-weight="600" fill="#262824">1</text>
-<path d="M336 121V171" stroke="#8e8e85" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="296.0" y="179" width="80" height="66" rx="0" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="336" y="220" font-size="27" font-weight="400" fill="#262824">½</text>
-<text x="416" y="68" font-size="46" font-weight="600" fill="#262824">6</text>
-<circle cx="416" cy="98" r="5" fill="#262824"/>
-<path d="M416 121V171" stroke="#8e8e85" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="376.0" y="179" width="80" height="66" rx="0" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="416" y="220" font-size="27" font-weight="400" fill="#262824">½</text>
-<text x="616" y="68" font-size="46" font-weight="600" fill="#262824">5</text>
-<circle cx="616" cy="98" r="5" fill="#262824"/>
-<path d="M616 121V171" stroke="#8e8e85" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="456.0" y="179" width="320" height="66" rx="0" fill="#f6e2db" stroke="#bb7858" stroke-width="1.4"/>
-<text x="616" y="220" font-size="27" font-weight="400" fill="#262824">2 拍</text>
-<path d="M144 81H288" stroke="#262824" stroke-width="4"/>
-<path d="M304 81H448" stroke="#262824" stroke-width="4"/>
-<path d="M691 51H737" stroke="#262824" stroke-width="4"/>
-<path d="M760 20V72" stroke="#262824" stroke-width="4"/>
-<path d="M136 265H776" stroke="#8e8e85" stroke-width="1.75" fill="none"/>
-<path d="M136 254v22" stroke="#8e8e85" stroke-width="1.75" fill="none"/>
-<text x="216" y="308" font-size="22" font-weight="400" fill="#262824">第 1 拍</text>
-<path d="M296 254v22" stroke="#8e8e85" stroke-width="1.75" fill="none"/>
-<text x="376" y="308" font-size="22" font-weight="400" fill="#262824">第 2 拍</text>
-<path d="M456 254v22" stroke="#8e8e85" stroke-width="1.75" fill="none"/>
-<text x="536" y="308" font-size="22" font-weight="400" fill="#262824">第 3 拍</text>
-<path d="M616 254v22" stroke="#8e8e85" stroke-width="1.75" fill="none"/>
-<text x="696" y="308" font-size="22" font-weight="400" fill="#262824">第 4 拍</text>
-<path d="M776 254v22" stroke="#8e8e85" stroke-width="1.75" fill="none"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 402" width="1280" height="804" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>同一小节里的两种横线</title><desc>上排按原谱顺序排列，下排按时间等分。两条减时线让前四个音各占半拍。低音 5 加上右侧延音线，持续两拍。</desc>
+<rect x="0" y="0" width="640" height="402" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="28" y="47" font-size="24" text-anchor="start" fill="#22221f">第一小节</text>
+<text x="612" y="47" font-size="21" text-anchor="end" fill="#66655c">4/4 拍</text>
+<path d="M28 68L612 68" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<text x="75" y="150" font-size="47" text-anchor="middle" fill="#22221f">3</text>
+<text x="75" y="243" font-size="37" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">½</text>
+<path d="M75 183L75 203" fill="none" stroke="#c9c6b9" stroke-width="1.6"/>
+<text x="145" y="150" font-size="47" text-anchor="middle" fill="#22221f">2</text>
+<text x="145" y="243" font-size="37" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">½</text>
+<path d="M145 183L145 203" fill="none" stroke="#c9c6b9" stroke-width="1.6"/>
+<text x="215" y="150" font-size="47" text-anchor="middle" fill="#22221f">1</text>
+<text x="215" y="243" font-size="37" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">½</text>
+<path d="M215 183L215 203" fill="none" stroke="#c9c6b9" stroke-width="1.6"/>
+<text x="285" y="150" font-size="47" text-anchor="middle" fill="#22221f">6</text>
+<circle cx="285" cy="169.74" r="3.055" fill="#22221f"/>
+<text x="285" y="243" font-size="37" text-anchor="middle" fill="#bd4326" font-family="Georgia,Times New Roman,serif">½</text>
+<path d="M285 183L285 203" fill="none" stroke="#c9c6b9" stroke-width="1.6"/>
+<text x="460" y="150" font-size="47" text-anchor="middle" fill="#22221f">5</text>
+<circle cx="460" cy="169.74" r="3.055" fill="#22221f"/>
+<text x="460" y="243" font-size="37" text-anchor="middle" fill="#16685f" font-family="Georgia,Times New Roman,serif">2</text>
+<path d="M460 183L460 203" fill="none" stroke="#c9c6b9" stroke-width="1.6"/>
+<path d="M54 161L166 161" fill="none" stroke="#bd4326" stroke-width="5"/>
+<path d="M194 161L306 161" fill="none" stroke="#bd4326" stroke-width="5"/>
+<path d="M511 133L569 133" fill="none" stroke="#16685f" stroke-width="5"/>
+<path d="M601 98L601 176" fill="none" stroke="#22221f" stroke-width="2"/>
+<path d="M40 274L40 317" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M44 287L106 287" fill="none" stroke="#bd4326" stroke-width="10"/>
+<text x="110" y="365" font-size="21" text-anchor="middle" fill="#66655c">第 1 拍</text>
+<path d="M110 274L110 300" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M114 287L176 287" fill="none" stroke="#bd4326" stroke-width="10"/>
+<path d="M180 274L180 317" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M184 287L246 287" fill="none" stroke="#bd4326" stroke-width="10"/>
+<text x="250" y="365" font-size="21" text-anchor="middle" fill="#66655c">第 2 拍</text>
+<path d="M250 274L250 300" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M254 287L316 287" fill="none" stroke="#bd4326" stroke-width="10"/>
+<path d="M320 274L320 317" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M324 287L386 287" fill="none" stroke="#16685f" stroke-width="10"/>
+<text x="390" y="365" font-size="21" text-anchor="middle" fill="#66655c">第 3 拍</text>
+<path d="M390 274L390 300" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M394 287L456 287" fill="none" stroke="#16685f" stroke-width="10"/>
+<path d="M460 274L460 317" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M464 287L526 287" fill="none" stroke="#16685f" stroke-width="10"/>
+<text x="530" y="365" font-size="21" text-anchor="middle" fill="#66655c">第 4 拍</text>
+<path d="M530 274L530 300" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M534 287L596 287" fill="none" stroke="#16685f" stroke-width="10"/>
+<path d="M600 274L600 317" fill="none" stroke="#66655c" stroke-width="1.6"/>
+<path d="M110 270L110 302" fill="none" stroke="#22221f" stroke-width="3"/>
+<path d="M180 270L180 302" fill="none" stroke="#22221f" stroke-width="3"/>
+<path d="M250 270L250 302" fill="none" stroke="#22221f" stroke-width="3"/>
+<path d="M320 270L320 302" fill="none" stroke="#22221f" stroke-width="3"/>
+<path d="M324 287L596 287" fill="none" stroke="#16685f" stroke-width="10"/>
 </svg>

@@ -1,31 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="856" viewBox="0 0 800 428" role="img">
-<title>识别引擎如何进入浏览器</title>
-<desc>网络传输的是程序与模板。用户选图后，页面把文件交给本地 Worker，拿回可定位的结果和可下载的谱文。</desc>
-<rect x="0" y="0" width="800" height="428" fill="white" stroke="none" stroke-width="1.4"/>
-<text x="25" y="38" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">首次联网加载</text>
-<text x="274" y="38" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">浏览器内计算</text>
-<text x="609" y="38" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">本地输出</text>
-<path d="M230 10 L230 393" fill="none" stroke="#c4c4bd" stroke-width="1.6" stroke-dasharray="6 5"/>
-<text x="23" y="103" fill="#262824" text-anchor="start" font-size="24" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">本站</text>
-<text x="23" y="135" fill="#55564e" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">代码与模板</text>
-<path d="M181 110 L280 110" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M271 104 L280 110 L271 116" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<text x="23" y="202" fill="#262824" text-anchor="start" font-size="24" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">jsDelivr</text>
-<text x="23" y="234" fill="#55564e" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">Python 与依赖</text>
-<path d="M181 209 L280 209" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M271 203 L280 209 L271 215" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<rect rx="7" x="281" y="78" width="245" height="175" fill="none" stroke="#335f7b" stroke-width="1.7"/>
-<text x="404" y="119" fill="#335f7b" text-anchor="middle" font-size="26" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">Web Worker</text>
-<text x="404" y="165" fill="#262824" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">解码 → 定位 → 识别</text>
-<text x="404" y="217" fill="#55564e" text-anchor="middle" font-size="20" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">复用已加载的模板</text>
-<path d="M526 167 L586 167" fill="none" stroke="#335f7b" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M577 161 L586 167 L577 173" fill="none" stroke="#335f7b" stroke-width="1.7"/>
-<text x="605" y="131" fill="#335f7b" text-anchor="start" font-size="23" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">谱行与坐标</text>
-<text x="605" y="177" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">预览与核对</text>
-<text x="605" y="223" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">下载 JPT</text>
-<path d="M405 302 L405 253" fill="none" stroke="#335f7b" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M399 262 L405 253 L411 262" fill="none" stroke="#335f7b" stroke-width="1.7"/>
-<rect rx="7" x="282" y="303" width="243" height="57" fill="#e1edf5" stroke="#335f7b" stroke-width="1.4"/>
-<text x="403.5" y="339.5" fill="#335f7b" text-anchor="middle" font-size="23" font-weight="500" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">用户选择的谱图</text>
-<text x="252" y="398" fill="#55564e" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">图片在本机读取，不随依赖请求发出。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 478" width="1280" height="956" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>首次加载与重复识别</title><desc>按时间从上到下阅读。网络负责提供程序、运行环境和模板。图片和识别结果只在主线程与本机 Worker 之间传递。箭头间距不代表耗时。</desc>
+<rect x="0" y="0" width="640" height="478" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="108" y="51" font-size="22" text-anchor="middle" fill="#22221f">浏览器主线程</text>
+<path d="M108 72L108 443" fill="none" stroke="#c9c6b9" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="322" y="51" font-size="22" text-anchor="middle" fill="#22221f">本机 Worker</text>
+<path d="M322 72L322 443" fill="none" stroke="#c9c6b9" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="541" y="51" font-size="22" text-anchor="middle" fill="#22221f">网络</text>
+<path d="M541 72L541 443" fill="none" stroke="#c9c6b9" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="215.0" y="103" font-size="21" text-anchor="middle" fill="#16685f">选择 PNG</text>
+<path d="M108 115 H322 m-10 -6 l10 6 -10 6" fill="none" stroke="#16685f" stroke-width="2"/>
+<circle cx="108" cy="115" r="3.8" fill="#16685f"/>
+<text x="431.5" y="148" font-size="21" text-anchor="middle" fill="#22221f">加载依赖</text>
+<path d="M322 160 H541 m-10 -6 l10 6 -10 6" fill="none" stroke="#22221f" stroke-width="2"/>
+<circle cx="322" cy="160" r="3.8" fill="#22221f"/>
+<text x="431.5" y="205" font-size="21" text-anchor="middle" fill="#22221f">运行环境与模板</text>
+<path d="M541 217 H322 m10 -6 l-10 6 10 6" fill="none" stroke="#22221f" stroke-width="2"/>
+<circle cx="541" cy="217" r="3.8" fill="#22221f"/>
+<text x="215.0" y="263" font-size="21" text-anchor="middle" fill="#16685f">谱文与坐标</text>
+<path d="M322 275 H108 m10 -6 l-10 6 10 6" fill="none" stroke="#16685f" stroke-width="2"/>
+<circle cx="322" cy="275" r="3.8" fill="#16685f"/>
+<path d="M26 312L614 312" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<text x="215.0" y="346" font-size="21" text-anchor="middle" fill="#16685f">再次选图</text>
+<path d="M108 358 H322 m-10 -6 l10 6 -10 6" fill="none" stroke="#16685f" stroke-width="2"/>
+<circle cx="108" cy="358" r="3.8" fill="#16685f"/>
+<text x="215.0" y="415" font-size="21" text-anchor="middle" fill="#16685f">谱文与坐标</text>
+<path d="M322 427 H108 m10 -6 l-10 6 10 6" fill="none" stroke="#16685f" stroke-width="2"/>
+<circle cx="322" cy="427" r="3.8" fill="#16685f"/>
+<text x="478" y="387" font-size="23" text-anchor="middle" fill="#66655c">复用引擎</text>
 </svg>

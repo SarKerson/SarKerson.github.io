@@ -1,43 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="692" viewBox="0 0 800 346" role="img">
-<title>M4　从笔画到事件的归属关系</title>
-<desc>以第一小节后三个音为例。一条减时线同时作用于 1 和 6，低音 5 右侧的延音线把它延长至两拍。</desc>
-<rect x="0" y="0" width="800" height="346" fill="white" stroke="none" stroke-width="1.8"/>
-<defs>
-  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M0 0 10 5 0 10Z" fill="#585950"/>
-  </marker>
-</defs>
-<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#262824">
-<text x="61" y="50" font-size="22" font-weight="600" fill="#55564e">笔画</text>
-<text x="61" y="166" font-size="22" font-weight="600" fill="#55564e">音符</text>
-<text x="61" y="273" font-size="22" font-weight="600" fill="#55564e">事件</text>
-<rect x="126" y="16" width="130" height="53" rx="7" fill="#e1edf5" stroke="#7397b2" stroke-width="1.4"/>
-<text x="191.0" y="49.5" font-size="21" font-weight="400" fill="#262824">减时线</text>
-<rect x="304" y="16" width="130" height="53" rx="7" fill="#f6e2db" stroke="#bb7858" stroke-width="1.4"/>
-<text x="369.0" y="49.5" font-size="21" font-weight="400" fill="#262824">低八度点 1</text>
-<rect x="482" y="16" width="130" height="53" rx="7" fill="#f6e2db" stroke="#bb7858" stroke-width="1.4"/>
-<text x="547.0" y="49.5" font-size="21" font-weight="400" fill="#262824">低八度点 2</text>
-<rect x="660" y="16" width="130" height="53" rx="7" fill="#e3ecda" stroke="#7a9664" stroke-width="1.4"/>
-<text x="725.0" y="49.5" font-size="21" font-weight="400" fill="#262824">延音线</text>
-<path d="M191 69V91Q191 101 194.5 101H195.66666666666666Q198 101 198 111V129" stroke="#7397b2" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<path d="M191 69V92Q191 102 278.0 102H307.0Q365 102 365 112V129" stroke="#7397b2" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<path d="M369 69V78Q369 88 382.0 88H386.3333333333333Q395 88 395 98V129" stroke="#bb7858" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<path d="M547 69V91Q547 101 581.0 101H592.3333333333334Q615 101 615 111V129" stroke="#bb7858" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<path d="M725 69V80Q725 90 690.0 90H678.3333333333334Q655 90 655 100V129" stroke="#7a9664" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<text x="198" y="173" font-size="43" font-weight="600" fill="#262824">1</text>
-<path d="M198 189V229" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="115" y="232" width="166" height="55" rx="7" fill="#f1f0eb" stroke="#8e8e85" stroke-width="1.4"/>
-<text x="198.0" y="266.5" font-size="24" font-weight="400" fill="#262824">1@0:1/8</text>
-<text x="198" y="326" font-size="21" font-weight="400" fill="#55564e">半拍</text>
-<text x="380" y="173" font-size="43" font-weight="600" fill="#262824">6</text>
-<path d="M380 189V229" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="297" y="232" width="166" height="55" rx="7" fill="#f1f0eb" stroke="#8e8e85" stroke-width="1.4"/>
-<text x="380.0" y="266.5" font-size="24" font-weight="400" fill="#262824">6@-1:1/8</text>
-<text x="380" y="326" font-size="21" font-weight="400" fill="#55564e">低八度，半拍</text>
-<text x="635" y="173" font-size="43" font-weight="600" fill="#262824">5</text>
-<path d="M635 189V229" stroke="#55564e" stroke-width="1.75" fill="none" marker-end="url(#arrow)"/>
-<rect x="552" y="232" width="166" height="55" rx="7" fill="#f1f0eb" stroke="#8e8e85" stroke-width="1.4"/>
-<text x="635.0" y="266.5" font-size="24" font-weight="400" fill="#262824">5@-1:1/2</text>
-<text x="635" y="326" font-size="21" font-weight="400" fill="#55564e">低八度，两拍</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 405" width="1280" height="810" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>从归属关系生成 JPT</title><desc>连线落在同一个数字上时，修饰共同生效。1 与 6 共用一条减时线，6 与 5 各有自己的低音点，5 另有一条延音线。</desc>
+<rect x="0" y="0" width="640" height="405" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="28" y="47" font-size="24" text-anchor="start" fill="#22221f">一个音符可以有多个来源</text>
+<text x="612" y="47" font-size="21" text-anchor="end" fill="#66655c">事件 3 至 5</text>
+<path d="M28 68L612 68" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<text x="147" y="122" font-size="23" text-anchor="middle" fill="#66655c">减时线</text>
+<text x="292" y="122" font-size="23" text-anchor="middle" fill="#66655c">低音点 A</text>
+<text x="425" y="122" font-size="23" text-anchor="middle" fill="#66655c">低音点 B</text>
+<text x="553" y="122" font-size="23" text-anchor="middle" fill="#66655c">延音线</text>
+<circle cx="147" cy="144" r="5" fill="#bd4326"/>
+<circle cx="292" cy="144" r="5" fill="#16685f"/>
+<circle cx="425" cy="144" r="5" fill="#16685f"/>
+<circle cx="553" cy="144" r="5" fill="#22221f"/>
+<path d="M147 144 C147 198 112 173 112 223" fill="none" stroke="#bd4326" stroke-width="2.2"/>
+<circle cx="112" cy="223" r="4" fill="#bd4326"/>
+<path d="M147 144 C147 198 296 173 296 223" fill="none" stroke="#bd4326" stroke-width="2.2"/>
+<circle cx="296" cy="223" r="4" fill="#bd4326"/>
+<path d="M292 144 C292 198 322 173 322 223" fill="none" stroke="#16685f" stroke-width="2.2"/>
+<circle cx="322" cy="223" r="4" fill="#16685f"/>
+<path d="M425 144 C425 198 492 173 492 223" fill="none" stroke="#16685f" stroke-width="2.2"/>
+<circle cx="492" cy="223" r="4" fill="#16685f"/>
+<path d="M553 144 C553 198 524 173 524 223" fill="none" stroke="#22221f" stroke-width="2.2"/>
+<circle cx="524" cy="223" r="4" fill="#22221f"/>
+<text x="112" y="275" font-size="43" text-anchor="middle" fill="#22221f">1</text>
+<path d="M89 284L332 284" fill="none" stroke="#bd4326" stroke-width="3.5"/>
+<text x="112" y="370" font-size="24" text-anchor="middle" fill="#22221f" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1@0:1/8</text>
+<text x="309" y="275" font-size="43" text-anchor="middle" fill="#22221f">6</text>
+<circle cx="309" cy="293.06" r="2.795" fill="#22221f"/>
+<path d="M89 284L332 284" fill="none" stroke="#bd4326" stroke-width="3.5"/>
+<circle cx="309" cy="293" r="3.8" fill="#16685f"/>
+<text x="309" y="370" font-size="24" text-anchor="middle" fill="#22221f" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6@-1:1/8</text>
+<text x="508" y="275" font-size="43" text-anchor="middle" fill="#22221f">5</text>
+<circle cx="508" cy="293.06" r="2.795" fill="#22221f"/>
+<path d="M545 259L586 259" fill="none" stroke="#22221f" stroke-width="3.5"/>
+<circle cx="508" cy="293" r="3.8" fill="#16685f"/>
+<text x="508" y="370" font-size="24" text-anchor="middle" fill="#22221f" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">5@-1:1/2</text>
+<path d="M28 319L612 319" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
 </svg>

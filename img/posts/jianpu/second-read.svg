@@ -1,31 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="666" viewBox="0 0 800 333" role="img">
-<title>M5　用独立读取发现关系冲突</title>
-<desc>示意图。两份草稿都读到了 7、6、5，只有一份保留了首尾之间的连接。单独比较数字序列，差异为零。</desc>
-<rect x="0" y="0" width="800" height="333" fill="white" stroke="none" stroke-width="1.4"/>
-<text x="112" y="40" fill="#55564e" text-anchor="middle" font-size="23" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">原图</text>
-<text x="44" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
-<text x="112" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
-<text x="180" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<path d="M44 94 Q112 38 180 94" fill="none" stroke="#335f7b" stroke-width="3"/>
-<text x="391" y="40" fill="#55564e" text-anchor="middle" font-size="23" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">初读草稿</text>
-<text x="323" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
-<text x="391" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
-<text x="459" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<text x="391" y="89" fill="#964528" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">缺少弧线</text>
-<text x="675" y="40" fill="#55564e" text-anchor="middle" font-size="23" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">独立重读</text>
-<text x="607" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7</text>
-<text x="675" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
-<text x="743" y="136" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<path d="M607 94 Q675 38 743 94" fill="none" stroke="#335f7b" stroke-width="3"/>
-<text x="112" y="191" fill="#335f7b" text-anchor="middle" font-size="25" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7 → 5</text>
-<text x="391" y="191" fill="#964528" text-anchor="middle" font-size="25" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">无连接</text>
-<text x="675" y="191" fill="#335f7b" text-anchor="middle" font-size="25" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">7 → 5</text>
-<path d="M219 122 L278 122" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M269 116 L278 122 L269 128" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<path d="M112 210 L112 245" fill="none" stroke="#262824" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M112 245 L675 245" fill="none" stroke="#262824" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M675 245 L675 210" fill="none" stroke="#55564e" stroke-width="1.7" stroke-dasharray="none"/>
-<path d="M669 219 L675 210 L681 219" fill="none" stroke="#55564e" stroke-width="1.7"/>
-<text x="399" y="235" fill="#262824" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">回到原图，另行检查端点</text>
-<text x="400" y="304" fill="#262824" text-anchor="middle" font-size="24" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">音符序列一致，连接关系冲突，需核对弧线。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 422" width="1280" height="844" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<title>去掉弧线，连接也应消失</title><desc>按成对重排实验重绘，虚线标出被撤去的笔画。两版都保留 7、小节线和 6。20 对连音线与 20 对延音线样本中，保留与撤去记号的两版均正确交付。</desc>
+<rect x="0" y="0" width="640" height="422" fill="#f3f1e9" stroke="none" stroke-width="1"/>
+<text x="166" y="54" font-size="24" text-anchor="middle" fill="#22221f">保留弧线</text>
+<text x="98" y="219" font-size="66" text-anchor="middle" fill="#22221f">7</text>
+<text x="234" y="219" font-size="66" text-anchor="middle" fill="#22221f">6</text>
+<path d="M166 126L166 248" fill="none" stroke="#22221f" stroke-width="5"/>
+<path d="M42 231L124 231" fill="none" stroke="#22221f" stroke-width="4"/>
+<path d="M97 148 Q166 92 235 148" fill="none" stroke="#bd4326" stroke-width="5"/>
+<text x="166" y="306" font-size="25" text-anchor="middle" fill="#bd4326" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">slur (7 → 6)</text>
+<text x="474" y="54" font-size="24" text-anchor="middle" fill="#22221f">撤去弧线</text>
+<text x="406" y="219" font-size="66" text-anchor="middle" fill="#22221f">7</text>
+<text x="542" y="219" font-size="66" text-anchor="middle" fill="#22221f">6</text>
+<path d="M474 126L474 248" fill="none" stroke="#22221f" stroke-width="5"/>
+<path d="M350 231L432 231" fill="none" stroke="#22221f" stroke-width="4"/>
+<path d="M405 148 Q474 92 543 148" fill="none" stroke="#c9c6b9" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="474" y="306" font-size="25" text-anchor="middle" fill="#66655c" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">∅</text>
+<path d="M320 30L320 322" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<path d="M28 348L612 348" fill="none" stroke="#c9c6b9" stroke-width="1.3"/>
+<text x="28" y="392" font-size="22" text-anchor="start" fill="#66655c">成对重排，两版均正确交付</text>
+<text x="612" y="392" font-size="24" text-anchor="end" fill="#16685f">40 / 40 对</text>
 </svg>

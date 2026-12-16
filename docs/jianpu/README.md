@@ -16,3 +16,9 @@ python -m http.server 8091 --bind 127.0.0.1
 构建脚本从训练分区生成模板，打包识别模块，并适配上游 JavaScript。网页布局与样式独立维护在 pages/jianpu/index.html 和 styles.css。修改浏览器接口时编辑本目录的 client.js、engine.py 或站点目录的 worker.js。重新生成后一起提交 pages/jianpu 和 docs/jianpu。
 
 另开终端，使用装有 Playwright 和系统 Chromium（/usr/bin/chromium）的同一 Python 环境运行 `python -B docs/jianpu/smoke.py`。测试比较两张样谱的网页结果、下载文件和本机 Python 输出，并检查无效文件恢复、窄屏布局和页面 POST 请求。
+
+## 文章中的位置扫描和遮挡实验
+
+在仓库根目录使用安装了 NumPy、Pillow 和 OpenCV 的 Python 运行 `python -B docs/jianpu/probe.py > probe.json`。脚本读取公开的 `pages/jianpu/engine.zip` 和样谱，无需训练数据。对照 `img/posts/jianpu/probe.json` 时，按解析后的 JSON 对象比较。更换样谱或模板后应重新核对点的坐标、字形分数和封面网格。
+
+网格首格中心为 (354, 296)，向右和向下每格 4 像素。空格表示跳过与已有笔画重叠的窗口。H、D、L 分别是第四个音的高八度、附点和低八度，句点表示该音仍为普通八分音符 6。x 表示其他输出。每个位置都单独执行整页识别。图 16 的遮挡实验独立从原图开始。

@@ -115,7 +115,7 @@ article .post-container h3 {margin:2em 0 .8em;font-size:23px}
 article .edited-article .research-figure {margin-block:38px}
 article .edited-article .research-figure figcaption {color:var(--dim);line-height:1.65;font-size:14px;margin:13px 0}
 article .edited-article .research-figure .figure-label {margin-bottom:4px}
-article .edited-article .score-diagram .figure-open {padding:clamp(8px,2vw,24px);border-radius:5px}
+article .edited-article .score-diagram .figure-open {padding:0;background:transparent;border-radius:0}
 article .edited-article .table-responsive {border:0;border-radius:0}
 article .edited-article th {background:#eeede6;color:var(--text)}
 article .edited-article tr:nth-child(even) td {background:#f5f4ee}
@@ -175,4 +175,21 @@ article .side-catalog .catalog-body li a:hover {text-decoration:underline}
   .topic-index {gap:7px;margin-bottom:32px}
   .topic-index a {padding:5px 10px;font-size:14px}
   .topic-list h3 {font-size:18px}
+}
+
+/* The left grid centres span (44,38) to (395.5,399) in the 800 × 438 SVG. */
+.probe-map {position:relative}
+.probe-map img {display:block;height:auto}
+.probe-input {position:absolute;inset:0}
+.probe-input button {position:absolute;background:none;border:0;padding:0;cursor:pointer}
+.probe-input button:focus-visible {outline:2px solid #16685f;outline-offset:1px}
+.probe-input .probe-field {left:4.90625%;top:7.5913%;width:45.125%;height:84.589%;cursor:crosshair}
+.probe-field span {position:absolute;transform:translate(-50%,-50%);width:clamp(12px,2.3vw,21px);aspect-ratio:1;border-radius:50%;border:2px solid #171816;box-shadow:0 0 0 2px white;pointer-events:none}
+.probe-input [data-location] {left:63%;width:35%;height:30%;top:5%}
+.probe-input [data-location]:nth-of-type(3) {top:35%}
+.probe-input [data-location]:nth-of-type(4) {top:65%}
+.probe-reading:not([hidden]) {display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--rule);font:14px/1.6 var(--ui);color:var(--dim)}
+.probe-reading output {padding:0;color:var(--text);white-space:pre;font:15px/1.5 SFMono-Regular,Consolas,monospace}
+@media(max-width:620px) {
+  .probe-reading:not([hidden]),.probe-reading output {font-size:12px}
 }

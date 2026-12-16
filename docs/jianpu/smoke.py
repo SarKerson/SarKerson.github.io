@@ -45,4 +45,18 @@ with sync_playwright() as playwright:
         assert event.value.path().read_text() == expected
         print(example, 'JPT matches native output')
     assert not posts, posts
+    # The article replays measurements. Exercise both ways to explore the grid.
+    page.goto(base + '/2026/12/16/jianpu-in-browser/', wait_until='domcontentloaded')
+    field = page.locator('.probe-field')
+    field.wait_for(timeout=10000)
+    output = page.locator('.probe-reading output')
+    for index, token in enumerate(('6@1:1/8', '6@0:3/16', '6@-1:1/8')):
+        page.locator('[data-location]').nth(index).click()
+        assert output.inner_text().endswith(token)
+    field.press('ArrowRight')
+    assert output.inner_text().startswith('(430, 420)')
+    field.click(position={'x': 1, 'y': 1})
+    assert output.inner_text().endswith('6@0:1/8')
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    print('Article dot probe matches measured outputs')
     browser.close()
