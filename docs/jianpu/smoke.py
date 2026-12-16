@@ -18,6 +18,9 @@ with sync_playwright() as playwright:
     page.on('request', lambda req: posts.append(req.url) if req.method == 'POST' else None)
     base = sys.argv[1] if len(sys.argv) > 1 else 'http://127.0.0.1:8091'
     page.goto(base + '/pages/jianpu/')
+    assert page.title() == page.inner_text('h1') == '简谱识别'
+    assert page.locator('#sample-button img').evaluate('img => img.naturalWidth > 0')
+    assert page.locator('.workspace').is_hidden()
     page.click('#sample-button')
     for example in ('sample.png', 'model-sample.png'):
         path = root / 'pages/jianpu' / example if example == 'sample.png' else src / 'web' / example

@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="762" viewBox="0 0 800 381" role="img">
 <title>一次错页如何转化为可检验的假设</title>
 <desc>按记录重构位置，数字仅示意。旧版把段内的 A 当成全曲调号。候选方案需要恢复两个起点，并在无换调的页面上检查是否引入新错。</desc>
-<rect x="0" y="0" width="800" height="381" fill="white" stroke="none" stroke-width="1.8"/>
-<text x="24" y="35" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输入 · 两处调号</text>
-<text x="476" y="35" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输出 · 作用范围</text>
-<rect x="23" y="57" width="370" height="292" fill="none" stroke="#b7bfc0" stroke-width="1.8"/>
-<text x="46" y="102" fill="#006b64" text-anchor="start" font-size="27" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1 = D</text>
-<text x="62" y="170" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
-<text x="114" y="170" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<text x="166" y="170" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
-<text x="218" y="170" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">4</text>
-<text x="270" y="170" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
-<text x="322" y="170" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
-<path d="M138 135 L138 185" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<path d="M242 135 L242 185" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<path d="M348 135 L348 185" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<text x="62" y="286" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
-<text x="114" y="286" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
-<text x="166" y="286" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">4</text>
-<text x="218" y="286" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
-<path d="M138 250 L138 300" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<path d="M242 250 L242 300" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<path d="M348 250 L348 300" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<text x="257" y="225" fill="#aa3c21" text-anchor="start" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1 = A</text>
-<text x="270" y="286" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<text x="322" y="286" fill="#19201f" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
-<rect x="248" y="245" width="96" height="58" fill="none" stroke="#aa3c21" stroke-width="1.5"/>
-<path d="M120 95 H412 V117 H460" fill="none" stroke="#006b64" stroke-width="2"/>
-<path d="M328 215 H412 V256 H460" fill="none" stroke="#aa3c21" stroke-width="2"/>
-<text x="478" y="113" fill="#006b64" text-anchor="start" font-size="26" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">D  ·  页头</text>
-<text x="478" y="151" fill="#19201f" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">从第一小节开始</text>
-<text x="478" y="252" fill="#aa3c21" text-anchor="start" font-size="26" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">A  ·  段内换调</text>
-<text x="478" y="290" fill="#19201f" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">从第二行第三小节开始</text>
+<rect x="0" y="0" width="800" height="381" fill="white" stroke="none" stroke-width="1.4"/>
+<text x="24" y="35" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输入 · 两处调号</text>
+<text x="476" y="35" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">输出 · 作用范围</text>
+<rect x="23" y="57" width="370" height="292" fill="none" stroke="#c4c4bd" stroke-width="1.4"/>
+<text x="46" y="102" fill="#335f7b" text-anchor="start" font-size="27" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1 = D</text>
+<text x="62" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
+<text x="114" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<text x="166" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
+<text x="218" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">4</text>
+<text x="270" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<text x="322" y="170" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<path d="M138 135 L138 185" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M242 135 L242 185" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M348 135 L348 185" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="62" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<text x="114" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
+<text x="166" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">4</text>
+<text x="218" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
+<path d="M138 250 L138 300" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M242 250 L242 300" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M348 250 L348 300" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="257" y="225" fill="#964528" text-anchor="start" font-size="25" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1 = A</text>
+<text x="270" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<text x="322" y="286" fill="#262824" text-anchor="middle" font-size="29" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">6</text>
+<rect x="248" y="245" width="96" height="58" fill="none" stroke="#964528" stroke-width="1.5"/>
+<path d="M120 95 H412 V117 H460" fill="none" stroke="#335f7b" stroke-width="1.7"/>
+<path d="M328 215 H412 V256 H460" fill="none" stroke="#964528" stroke-width="1.7"/>
+<text x="478" y="113" fill="#335f7b" text-anchor="start" font-size="26" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">D  ·  页头</text>
+<text x="478" y="151" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">从第一小节开始</text>
+<text x="478" y="252" fill="#964528" text-anchor="start" font-size="26" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">A  ·  段内换调</text>
+<text x="478" y="290" fill="#262824" text-anchor="start" font-size="21" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">从第二行第三小节开始</text>
 </svg>

@@ -1,42 +1,52 @@
 ---
-layout: page
+layout: default
 description: "Thinking will not overcome fear but action will."
 ---
+<main class="journal-home">
+  {% if paginator.page == 1 %}
+  <header class="home-lead">
+    <div>
+      <h1>{{ page.description }}</h1>
+      <p>记录后端工程、分布式系统与 AI Agent 的研究和实践。</p>
+    </div>
+    <img src="{{ site.header-img | prepend: '/' | relative_url }}" alt="{{ site.title }} 的博客封面" fetchpriority="high">
+  </header>
+  {% endif %}
+  <div class="index-title">
+    <h2>{% if paginator.page == 1 %}最新文章{% else %}文章 · 第 {{ paginator.page }} 页{% endif %}</h2>
+    <a href="{{ '/tags/' | relative_url }}">按标签浏览 ↗</a>
+  </div>
+  {% for post in paginator.posts %}
+  <a class="story" href="{{ post.url | relative_url }}">
+    <time datetime="{{ post.date | date: '%F' }}">{{ post.date | date: '%Y / %m / %d' }}<em>{{ post.tags.first }}</em></time>
+    <div>
+      <h2>{% if post.plate %}{% include story-title.html title=post.title %}{% else %}{{ post.title }}{% endif %}</h2>
+      <p>{{ post.description | default: post.subtitle | default: post.excerpt | strip_html | strip | truncate: 110 | escape }}</p>
+    </div>
+    {% if post.plate %}<img src="{{ post.plate | relative_url }}" alt="">{% else %}<span class="next-mark" aria-hidden="true">↗</span>{% endif %}
+  </a>
+  {% endfor %}
 
-{% for post in paginator.posts %}
-<div class="post-preview">
-    <a href="{{ post.url | prepend: site.baseurl }}">
-        <h2 class="post-title">
-            {{ post.title }}
-        </h2>
-        {% if post.subtitle %}
-        <h3 class="post-subtitle">
-            {{ post.subtitle }}
-        </h3>
-        {% endif %}
-        <div class="post-content-preview">
-            {% if post.description %}{{ post.description | escape }}{% else %}{{ post.content | strip_html | truncate:200 }}{% endif %}
-        </div>
-    </a>
-    <p class="post-meta">
-        Posted by {% if post.author %}{{ post.author }}{% else %}{{ site.title }}{% endif %} on {{ post.date | date: "%B %-d, %Y" }}
-    </p>
-</div>
-<hr>
-{% endfor %}
-
-<!-- Pager -->
 {% if paginator.total_pages > 1 %}
 <ul class="pager">
     {% if paginator.previous_page %}
     <li class="previous">
-        <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}">&larr; Newer Posts</a>
+        <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}">&larr; 较新文章</a>
     </li>
     {% endif %}
     {% if paginator.next_page %}
     <li class="next">
-        <a href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}">Older Posts &rarr;</a>
+        <a href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}">较早文章 &rarr;</a>
     </li>
     {% endif %}
 </ul>
 {% endif %}
+
+  <aside class="profile">
+    <img src="{{ site.sidebar-avatar | relative_url }}" alt="{{ site.title }}" loading="lazy">
+    <div><a href="{{ '/about/' | relative_url }}">{{ site.title }}</a>
+      <p>{{ site.sidebar-about-description }}</p>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+  </aside>
+</main>

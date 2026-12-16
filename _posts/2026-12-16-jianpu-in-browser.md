@@ -6,6 +6,9 @@ date: 2026-12-16 22:00:00 +0800
 author: Eric.Y
 catalog: true
 edited_article: true
+plate: /img/posts/jianpu/melody.svg
+plate_alt: "首小节五个音的时值与相对高低。横轴为四拍，前四个音各半拍，低音 C 占两拍。"
+demo: /pages/jianpu/
 tags: [光学乐谱识别, 计算机视觉, AutoResearch, WebAssembly]
 ---
 
@@ -15,11 +18,11 @@ tags: [光学乐谱识别, 计算机视觉, AutoResearch, WebAssembly]
 
 这给光学乐谱识别（Optical Music Recognition，OMR）提出了两个可以分别检验的问题。第一，怎样从像素恢复音符之间的关系？第二，在看不到标准答案时，系统凭什么把一份草稿交给使用者？
 
-本文以谱笺的单声部识别实验为例，说明七个模块如何协作，以及如何用 AutoResearch 组织候选版本的比较。读者可以在[浏览器工作台](/pages/jianpu/)复现基础正文的例子。后半篇的独立复核、整谱交付和封存评测来自完整研究系统，网页版尚未接入这些能力。
+本文以单声部数字简谱识别实验为例，说明七个模块如何协作，以及如何用 AutoResearch 组织候选版本的比较。读者可以在[简谱识别](/pages/jianpu/)复现基础正文的例子。后半篇的独立复核、整谱交付和封存评测来自完整研究系统，网页版尚未接入这些能力。
 
 ## 一、从一个小节观察识别过程
 
-[工作台](/pages/jianpu/)的样谱取自 Vernon Duke 创作的《Autumn in New York》。我依据 [John Fries 编配版的公开预览](https://www.sheetmusicplus.com/en/product/autumn-in-new-york-22120017.html)，把开头两个小节的主旋律转写成首调数字简谱，保留原调与节奏，省略上方的和弦标记。这里只用这段短谱例分析图像识别。
+[简谱识别](/pages/jianpu/)的样谱取自 Vernon Duke 创作的《Autumn in New York》。我依据 [John Fries 编配版的公开预览](https://www.sheetmusicplus.com/en/product/autumn-in-new-york-22120017.html)，把开头两个小节的主旋律转写成首调数字简谱，保留原调与节奏，省略上方的和弦标记。这里只用这段短谱例分析图像识别。
 
 第一小节的五个音依次是 A、G、F、D、C。以 F 为 1，前三个音写作 3、2、1，接下来两个音继续下行，写成下方带点的 6 和 5。漏掉这两个点，旋律就会在 1 之后突然向上跳。即使识别器把五个数字都读对了，唱出来仍然不对。
 
@@ -40,7 +43,7 @@ tags: [光学乐谱识别, 计算机视觉, AutoResearch, WebAssembly]
 | 6 的点在减时线下方，5 的点紧挨数字下方 | 两个点分别归属第 4、5 个事件 | D 和 C 都比基准音区低一个八度 |
 | 5 右侧的短横线位于数字中部高度 | 给第 5 个事件增加一拍 | 低音 5 持续两拍，第一小节共四拍 |
 
-工作台用 JPT 文本记录事件。以 `6@-1:1/8` 为例，6 表示音级，−1 表示相对八度，1/8 表示八分音符时值。下方是第一小节的输出。
+系统用 JPT 文本记录事件。以 `6@-1:1/8` 为例，6 表示音级，−1 表示相对八度，1/8 表示八分音符时值。下方是第一小节的输出。
 
 ```text
 JPT/0.1; key=F; meter=4/4; tonic_octave=?
@@ -135,7 +138,7 @@ JPT/0.1; key=F; meter=4/4; tonic_octave=?
 
 ## 三、AutoResearch 如何把错页变成实验
 
-[Karpathy 的 autoresearch](https://github.com/karpathy/autoresearch/blob/master/program.md) 把修改程序、运行实验、读取指标和保留结果组织成循环。谱笺借鉴了这个工作方式。研究代理负责提出假设和修改候选代码，固定程序负责从原始 PNG 复跑、计分和记录结果。
+[Karpathy 的 autoresearch](https://github.com/karpathy/autoresearch/blob/master/program.md) 把修改程序、运行实验、读取指标和保留结果组织成循环。本项目借鉴了这个工作方式。研究代理负责提出假设和修改候选代码，固定程序负责从原始 PNG 复跑、计分和记录结果。
 
 ### 一次迭代如何开始
 
@@ -211,7 +214,7 @@ JPT/0.1; key=F; meter=4/4; tonic_octave=?
 
 ## 五、浏览器里可以复现什么
 
-[谱笺工作台](/pages/jianpu/)提供普通模式的读谱、逐行核对和正文导出。发布前先生成字形模板，用户选图后，由 Web Worker 加载 [Pyodide](https://pyodide.org/en/stable/usage/webworker.html)、NumPy、Pillow 和 OpenCV。图片在浏览器内处理，首次使用需要联网下载运行环境。
+[简谱识别](/pages/jianpu/)提供普通模式的读谱、逐行核对和正文导出。发布前先生成字形模板，用户选图后，由 Web Worker 加载 [Pyodide](https://pyodide.org/en/stable/usage/webworker.html)、NumPy、Pillow 和 OpenCV。图片在浏览器内处理，首次使用需要联网下载运行环境。
 
 <figure class="research-figure score-diagram" id="figure-15">
 <a class="figure-open" href="/img/posts/jianpu/browser.svg" target="_blank" rel="noopener" aria-label="放大查看识别引擎如何进入浏览器"><img src="/img/posts/jianpu/browser.svg" alt="识别引擎如何进入浏览器。网络传输的是程序与模板。用户选图后，页面把文件交给本地 Worker，拿回可定位的结果和可下载的谱文。" width="1600" height="856" loading="lazy" decoding="async"></a>

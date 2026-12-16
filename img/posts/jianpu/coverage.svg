@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="636" viewBox="0 0 800 318" role="img">
 <title>M2　为什么拍长检查会漏掉一整节</title>
 <desc>构造示例。第一节两个八分音符加一个四分休止符恰好两拍。只有把原图中的小节边界和已读范围对齐，才能发现右侧未覆盖的区域。</desc>
-<rect x="0" y="0" width="800" height="318" fill="white" stroke="none" stroke-width="1.8"/>
-<text x="20" y="40" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">原图 · 2/4</text>
-<text x="20" y="163" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">初读结果</text>
-<text x="20" y="263" fill="#525b60" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">独立复核</text>
-<text x="240" y="57" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
-<text x="302" y="57" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
-<text x="364" y="57" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">0</text>
-<path d="M228 68 L314 68" fill="none" stroke="#19201f" stroke-width="4" stroke-dasharray="none"/>
-<path d="M405 20 L405 70" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<text x="460" y="57" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
-<text x="536" y="57" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<path d="M581 20 L581 70" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<text x="626" y="51" fill="#19201f" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">两个小节</text>
-<text x="240" y="173" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
-<text x="302" y="173" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
-<text x="364" y="173" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">0</text>
-<path d="M228 184 L314 184" fill="none" stroke="#19201f" stroke-width="4" stroke-dasharray="none"/>
-<path d="M405 136 L405 186" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<rect x="423" y="131" width="169" height="63" fill="none" stroke="#aa3c21" stroke-width="2" stroke-dasharray="7 6"/>
-<text x="508" y="172" fill="#aa3c21" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">漏掉整节</text>
-<text x="626" y="167" fill="#aa3c21" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">拍长通过</text>
-<text x="240" y="275" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
-<text x="302" y="275" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
-<text x="364" y="275" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">0</text>
-<path d="M228 286 L314 286" fill="none" stroke="#19201f" stroke-width="4" stroke-dasharray="none"/>
-<path d="M405 238 L405 288" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<text x="460" y="275" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
-<text x="536" y="275" fill="#19201f" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
-<path d="M581 238 L581 288" fill="none" stroke="#19201f" stroke-width="2.5" stroke-dasharray="none"/>
-<rect x="423" y="232" width="169" height="63" fill="none" stroke="#006b64" stroke-width="2.5"/>
-<text x="626" y="269" fill="#006b64" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">找回第二节</text>
-<path d="M20 100 L780 100" fill="none" stroke="#b7bfc0" stroke-width="1" stroke-dasharray="none"/>
+<rect x="0" y="0" width="800" height="318" fill="white" stroke="none" stroke-width="1.4"/>
+<text x="20" y="40" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">原图 · 2/4</text>
+<text x="20" y="163" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">初读结果</text>
+<text x="20" y="263" fill="#55564e" text-anchor="start" font-size="22" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">独立复核</text>
+<text x="240" y="57" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<text x="302" y="57" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
+<text x="364" y="57" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">0</text>
+<path d="M228 68 L314 68" fill="none" stroke="#262824" stroke-width="4" stroke-dasharray="none"/>
+<path d="M405 20 L405 70" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="460" y="57" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
+<text x="536" y="57" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<path d="M581 20 L581 70" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="626" y="51" fill="#262824" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">两个小节</text>
+<text x="240" y="173" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<text x="302" y="173" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
+<text x="364" y="173" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">0</text>
+<path d="M228 184 L314 184" fill="none" stroke="#262824" stroke-width="4" stroke-dasharray="none"/>
+<path d="M405 136 L405 186" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<rect x="423" y="131" width="169" height="63" fill="none" stroke="#964528" stroke-width="1.7" stroke-dasharray="7 6"/>
+<text x="508" y="172" fill="#964528" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">漏掉整节</text>
+<text x="626" y="167" fill="#964528" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">拍长通过</text>
+<text x="240" y="275" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">1</text>
+<text x="302" y="275" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">2</text>
+<text x="364" y="275" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">0</text>
+<path d="M228 286 L314 286" fill="none" stroke="#262824" stroke-width="4" stroke-dasharray="none"/>
+<path d="M405 238 L405 288" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="460" y="275" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">3</text>
+<text x="536" y="275" fill="#262824" text-anchor="middle" font-size="39" font-weight="600" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">5</text>
+<path d="M581 238 L581 288" fill="none" stroke="#262824" stroke-width="2.5" stroke-dasharray="none"/>
+<rect x="423" y="232" width="169" height="63" fill="none" stroke="#335f7b" stroke-width="2.5"/>
+<text x="626" y="269" fill="#335f7b" text-anchor="start" font-size="22" font-weight="400" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">找回第二节</text>
+<path d="M20 100 L780 100" fill="none" stroke="#c4c4bd" stroke-width="1" stroke-dasharray="none"/>
 </svg>

@@ -1,98 +1,17 @@
 ---
 layout: page
-title: "Tools"
-description: "Collection of some useful tools"
-header-style: text
+title: Tools
+description: "简谱识别、音调转换和定投计算。"
 ---
-
-<!-- Custom CSS for tools page -->
-<style>
-.tools-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-}
-
-.tools-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
-    margin-top: 40px;
-}
-
-.tool-card {
-    background: rgba(255, 255, 255, 0.8);
-    backdrop-filter: blur(10px);
-    border-radius: 20px;
-    padding: 30px;
-    transition: all 0.3s ease;
-    border: 1px solid rgba(0, 0, 0, 0.1);
-    text-decoration: none;
-    color: inherit;
-    display: block;
-}
-
-.tool-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-    text-decoration: none;
-}
-
-.tool-icon {
-    width: 60px;
-    height: 60px;
-    background: #f5f5f7;
-    border-radius: 15px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
-    font-size: 24px;
-}
-
-.tool-title {
-    font-size: 24px;
-    font-weight: 600;
-    margin-bottom: 10px;
-    color: #1d1d1f;
-}
-
-.tool-description {
-    font-size: 16px;
-    line-height: 1.5;
-    color: #86868b;
-    margin: 0;
-}
-
-</style>
-
-<div class="tools-container">
-    <div class="tools-grid">
-        <a href="/pages/investment-calculator" class="tool-card">
-            <div class="tool-icon">💰</div>
-            <h2 class="tool-title">定投计算器</h2>
-            <p class="tool-description">轻松计算定期投资收益，支持自定义投资周期、金额和预期收益率。</p>
-        </a>
-
-        <a href="{{ '/pages/jianpu/' | relative_url }}" class="tool-card">
-            <div class="tool-icon" aria-hidden="true">🎼</div>
-            <h2 class="tool-title">谱笺 · 简谱识别</h2>
-            <p class="tool-description">在浏览器中识别单声部简谱，逐行对照原图，导出 JPT 谱文。图片留在本机。</p>
-        </a>
-
-        <a href="/pages/note-transposer" class="tool-card">
-            <div class="tool-icon">🎵</div>
-            <h2 class="tool-title">音调转换器</h2>
-            <p class="tool-description">上传简谱图片，自动识别并转换音调。</p>
-        </a>
-
-        <!-- 示例：更多工具卡片模板 -->
-        <!--
-        <a href="/pages/other-tool" class="tool-card">
-            <div class="tool-icon">⚡</div>
-            <h2 class="tool-title">其他工具</h2>
-            <p class="tool-description">工具描述...</p>
-        </a>
-        -->
-    </div>
-</div> 
+<a class="tool-line" href="{{ '/pages/jianpu/' | relative_url }}">
+  <h2>简谱识别</h2>
+  <p>上传单声部数字简谱，逐行对照原图，导出可编辑的 JPT 谱文。</p><span aria-hidden="true">↗</span>
+</a>
+<a class="tool-line" href="{{ '/pages/note-transposer/' | relative_url }}">
+  <h2>音调转换器</h2>
+  <p>上传简谱图片，识别谱面并转换音调。</p><span aria-hidden="true">↗</span>
+</a>
+<a class="tool-line" href="{{ '/pages/investment-calculator/' | relative_url }}">
+  <h2>定投计算器</h2>
+  <p>根据投资金额、周期和预期收益率，计算定投收益。</p><span aria-hidden="true">↗</span>
+</a>
