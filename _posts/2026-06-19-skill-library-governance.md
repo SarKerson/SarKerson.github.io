@@ -9,6 +9,8 @@ edited_article: true
 tags: ["Agent", "Skills"]
 series: "skills"
 series_order: 4
+plate: /img/posts/covers/release-snapshot.svg
+plate_alt: "从底层源技能包到适配运行环境的目标产物，发布时还要固定技能集合、索引与选择策略。一次请求始终使用同一份快照。"
 ---
 
 技能库刚上线时，维护很简单：上传文件，更新版本，让 Agent 读到新内容。几个月后，库里出现了多个名字相近的技能，脚本与正文不同步，实验组还在使用旧规则，依赖却已经被热更新。此时一次失败，很难说清用户究竟执行了哪一套能力。

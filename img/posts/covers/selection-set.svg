@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>GraphQL 查询的字段选择</title>
+<desc>实线沿查询指定的路径到达用户名和文章标题。两处 id 都不在选择集中，响应无需返回这两个字段。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#e4ebe5"/>
+<text x="61" y="86" fill="#62675f" text-anchor="start" font-size="29">字段选择</text>
+<text x="63" y="148" fill="#212522" text-anchor="start" font-size="34" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">user {</text>
+<text x="101" y="192" fill="#146c60" text-anchor="start" font-size="34" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">name</text>
+<text x="101" y="236" fill="#212522" text-anchor="start" font-size="34" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">posts {</text>
+<text x="139" y="280" fill="#146c60" text-anchor="start" font-size="34" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">title</text>
+<text x="101" y="324" fill="#212522" text-anchor="start" font-size="34" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">}</text>
+<text x="63" y="368" fill="#212522" text-anchor="start" font-size="34" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">}</text>
+<path d="M450 224 C510.5 224 510.5 102 571 102" fill="none" stroke="#146c60" stroke-width="2.5"/>
+<path d="M450 224 C510.5 224 510.5 189 571 189" fill="none" stroke="#62675f" stroke-width="2.5" stroke-dasharray="6 6"/>
+<path d="M450 224 C510.5 224 510.5 294 571 294" fill="none" stroke="#146c60" stroke-width="2.5"/>
+<path d="M571 294 C613.5 294 613.5 267 656 267" fill="none" stroke="#146c60" stroke-width="2.5"/>
+<path d="M571 294 C613.5 294 613.5 364 656 364" fill="none" stroke="#62675f" stroke-width="2.5" stroke-dasharray="6 6"/>
+<circle cx="450" cy="224" r="10" fill="#212522" stroke="#212522" stroke-width="2"/>
+<text x="393" y="266" fill="#212522" text-anchor="start" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">user</text>
+<circle cx="571" cy="102" r="10" fill="#146c60" stroke="#146c60" stroke-width="2"/>
+<text x="591" y="111" fill="#146c60" text-anchor="start" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">name</text>
+<circle cx="571" cy="189" r="10" fill="#e4ebe5" stroke="#62675f" stroke-width="2"/>
+<text x="591" y="198" fill="#62675f" text-anchor="start" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">id</text>
+<circle cx="571" cy="294" r="10" fill="#212522" stroke="#212522" stroke-width="2"/>
+<text x="514" y="336" fill="#212522" text-anchor="start" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">posts</text>
+<circle cx="656" cy="267" r="10" fill="#146c60" stroke="#146c60" stroke-width="2"/>
+<text x="676" y="276" fill="#146c60" text-anchor="start" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">title</text>
+<circle cx="656" cy="364" r="10" fill="#e4ebe5" stroke="#62675f" stroke-width="2"/>
+<text x="676" y="373" fill="#62675f" text-anchor="start" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">id</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>把一次纠错写成可执行的规则</title>
+<desc>方格中保留原始行号。先删除第 5 行，再删除第 2 行，其余记录按原顺序留下。执行后还要核对内容和公式。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#f2e8df"/>
+<text x="103" y="63" fill="#212522" text-anchor="middle" font-size="28">原始行号</text>
+<text x="397" y="63" fill="#212522" text-anchor="middle" font-size="28">先删第 5 行</text>
+<text x="691" y="63" fill="#212522" text-anchor="middle" font-size="28">再删第 2 行</text>
+<path d="M135 106 C250 106 250 106 365 106" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M429 106 C544 106 544 106 659 106" fill="none" stroke="#146c60" stroke-width="3"/>
+<rect x="659" y="84" width="64" height="44" fill="#146c60"/>
+<text x="691" y="116" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<rect x="365" y="84" width="64" height="44" fill="#faf9f4" stroke="#146c60" stroke-width="2"/>
+<text x="397" y="116" fill="#146c60" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<rect x="71" y="84" width="64" height="44" fill="#faf9f4" stroke="#146c60" stroke-width="2"/>
+<text x="103" y="116" fill="#146c60" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<path d="M135 159 C250 159 250 159 365 159" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M429 159L553 159" fill="none" stroke="#bc4829" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M549 149L569 169" fill="none" stroke="#bc4829" stroke-width="4"/>
+<path d="M549 169L569 149" fill="none" stroke="#bc4829" stroke-width="4"/>
+<rect x="365" y="137" width="64" height="44" fill="#faf9f4" stroke="#bc4829" stroke-width="2"/>
+<text x="397" y="169" fill="#bc4829" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<rect x="71" y="137" width="64" height="44" fill="#faf9f4" stroke="#bc4829" stroke-width="2"/>
+<text x="103" y="169" fill="#bc4829" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<path d="M135 212 C250 212 250 212 365 212" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M429 212 C544 212 544 159 659 159" fill="none" stroke="#146c60" stroke-width="3"/>
+<rect x="659" y="137" width="64" height="44" fill="#146c60"/>
+<text x="691" y="169" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<rect x="365" y="190" width="64" height="44" fill="#faf9f4" stroke="#146c60" stroke-width="2"/>
+<text x="397" y="222" fill="#146c60" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<rect x="71" y="190" width="64" height="44" fill="#faf9f4" stroke="#146c60" stroke-width="2"/>
+<text x="103" y="222" fill="#146c60" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<path d="M135 265 C250 265 250 265 365 265" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M429 265 C544 265 544 212 659 212" fill="none" stroke="#146c60" stroke-width="3"/>
+<rect x="659" y="190" width="64" height="44" fill="#146c60"/>
+<text x="691" y="222" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<rect x="365" y="243" width="64" height="44" fill="#faf9f4" stroke="#146c60" stroke-width="2"/>
+<text x="397" y="275" fill="#146c60" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<rect x="71" y="243" width="64" height="44" fill="#faf9f4" stroke="#146c60" stroke-width="2"/>
+<text x="103" y="275" fill="#146c60" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<path d="M135 318L258 318" fill="none" stroke="#bc4829" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M254 308L274 328" fill="none" stroke="#bc4829" stroke-width="4"/>
+<path d="M254 328L274 308" fill="none" stroke="#bc4829" stroke-width="4"/>
+<rect x="71" y="296" width="64" height="44" fill="#faf9f4" stroke="#bc4829" stroke-width="2"/>
+<text x="103" y="328" fill="#bc4829" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">5</text>
+<path d="M135 371 C250 371 250 318 365 318" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M429 318 C544 318 544 265 659 265" fill="none" stroke="#146c60" stroke-width="3"/>
+<rect x="659" y="243" width="64" height="44" fill="#146c60"/>
+<text x="691" y="275" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
+<rect x="365" y="296" width="64" height="44" fill="#faf9f4" stroke="#146c60" stroke-width="2"/>
+<text x="397" y="328" fill="#146c60" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
+<rect x="71" y="349" width="64" height="44" fill="#faf9f4" stroke="#146c60" stroke-width="2"/>
+<text x="103" y="381" fill="#146c60" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
+</svg>

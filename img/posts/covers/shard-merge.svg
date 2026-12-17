@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>查询阶段的分片归并</title>
+<desc>示例按分数从高到低排序。协调节点合并三个分片的局部前三名，选出 96、93 和 91 对应的文档，随后只取回入选文档。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#e7eaeb"/>
+<text x="64" y="66" fill="#212522" text-anchor="start" font-size="28">分片候选</text>
+<text x="730" y="66" fill="#212522" text-anchor="end" font-size="28">全局 Top 3</text>
+<text x="70" y="142" fill="#212522" text-anchor="middle" font-size="39" font-family="Georgia,Times New Roman,serif" font-style="italic">A</text>
+<circle cx="146" cy="128" r="32" fill="#146c60" stroke="#146c60" stroke-width="2"/>
+<text x="146" y="138" fill="#faf9f4" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">96</text>
+<path d="M146 160 v13 H369 C485 173 494 128 578 128" fill="none" stroke="#146c60" stroke-width="2.7"/>
+<path d="M565.58 134.46 565.58 121.54 578 128Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<rect x="588" y="98" width="140" height="60" fill="#146c60"/>
+<text x="658" y="139" fill="#faf9f4" text-anchor="middle" font-size="31" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">A 96</text>
+<circle cx="232" cy="128" r="32" fill="#e7eaeb" stroke="#b6b7a8" stroke-width="2"/>
+<text x="232" y="138" fill="#62675f" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">85</text>
+<circle cx="318" cy="128" r="32" fill="#e7eaeb" stroke="#b6b7a8" stroke-width="2"/>
+<text x="318" y="138" fill="#62675f" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">68</text>
+<text x="70" y="244" fill="#212522" text-anchor="middle" font-size="39" font-family="Georgia,Times New Roman,serif" font-style="italic">B</text>
+<circle cx="146" cy="230" r="32" fill="#bc4829" stroke="#bc4829" stroke-width="2"/>
+<text x="146" y="240" fill="#faf9f4" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">91</text>
+<path d="M146 262 v13 H369 C485 275 494 332 578 332" fill="none" stroke="#bc4829" stroke-width="2.7"/>
+<path d="M565.58 338.46 565.58 325.54 578 332Z" fill="#bc4829" stroke="none" stroke-width="0"/>
+<rect x="588" y="302" width="140" height="60" fill="#bc4829"/>
+<text x="658" y="343" fill="#faf9f4" text-anchor="middle" font-size="31" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">B 91</text>
+<circle cx="232" cy="230" r="32" fill="#e7eaeb" stroke="#b6b7a8" stroke-width="2"/>
+<text x="232" y="240" fill="#62675f" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">79</text>
+<circle cx="318" cy="230" r="32" fill="#e7eaeb" stroke="#b6b7a8" stroke-width="2"/>
+<text x="318" y="240" fill="#62675f" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">64</text>
+<text x="70" y="346" fill="#212522" text-anchor="middle" font-size="39" font-family="Georgia,Times New Roman,serif" font-style="italic">C</text>
+<circle cx="146" cy="332" r="32" fill="#212522" stroke="#212522" stroke-width="2"/>
+<text x="146" y="342" fill="#faf9f4" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
+<path d="M146 364 v13 H369 C485 377 494 230 578 230" fill="none" stroke="#212522" stroke-width="2.7"/>
+<path d="M565.58 236.46 565.58 223.54 578 230Z" fill="#212522" stroke="none" stroke-width="0"/>
+<rect x="588" y="200" width="140" height="60" fill="#212522"/>
+<text x="658" y="241" fill="#faf9f4" text-anchor="middle" font-size="31" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">C 93</text>
+<circle cx="232" cy="332" r="32" fill="#e7eaeb" stroke="#b6b7a8" stroke-width="2"/>
+<text x="232" y="342" fill="#62675f" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">80</text>
+<circle cx="318" cy="332" r="32" fill="#e7eaeb" stroke="#b6b7a8" stroke-width="2"/>
+<text x="318" y="342" fill="#62675f" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">62</text>
+</svg>

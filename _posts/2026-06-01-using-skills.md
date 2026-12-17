@@ -9,6 +9,8 @@ edited_article: true
 tags: ["Agent", "Skills"]
 series: "skills"
 series_order: 1
+plate: /img/posts/covers/skill-handoff.svg
+plate_alt: "清洗后的表格是图表与汇总的共同输入。四条记录分别生成四根条形，保留的公式给出总额 20，便于核对两个下游结果。"
 ---
 
 用户上传一份销售表，要求清洗重复记录、保留公式，再生成汇报用的演示文稿。Agent 找到了表格技能和演示文稿技能，也按顺序调用了它们。最后交付的文件却丢了公式，幻灯片中的数字还是清洗前的版本。

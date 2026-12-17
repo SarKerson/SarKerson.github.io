@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>一次发布的三层记录</title>
+<desc>从底层源技能包到适配运行环境的目标产物，发布时还要固定技能集合、索引与选择策略。一次请求始终使用同一份快照。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#e4ebe5"/>
+<path d="M70 119L70 343" fill="none" stroke="#62675f" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M266 44L266 416" fill="none" stroke="#62675f" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M462 119L462 343" fill="none" stroke="#62675f" stroke-width="1.6" stroke-dasharray="5 6"/>
+<g transform="matrix(1 0.38 -1 0.38 266 260)">
+<rect x="0" y="0" width="196" height="196" fill="#faf9f4" stroke="#212522" stroke-width="2.6"/>
+<rect x="19" y="151" width="19" height="25" fill="#212522"/>
+<rect x="45" y="151" width="19" height="25" fill="#212522"/>
+<rect x="71" y="151" width="19" height="25" fill="#212522"/>
+<rect x="97" y="151" width="19" height="25" fill="#212522"/>
+<rect x="123" y="151" width="19" height="25" fill="#212522"/>
+<rect x="149" y="151" width="19" height="25" fill="#212522"/>
+<rect x="158" y="20" width="17" height="17" fill="#62675f"/>
+<rect x="158" y="44" width="17" height="17" fill="#62675f"/>
+<rect x="158" y="68" width="17" height="17" fill="#62675f"/>
+<rect x="158" y="92" width="17" height="17" fill="#bc4829"/>
+<rect x="158" y="116" width="17" height="17" fill="#62675f"/>
+</g>
+<path d="M462 334L535 334" fill="none" stroke="#212522" stroke-width="1.8"/>
+<circle cx="462" cy="334" r="5" fill="#212522"/>
+<text x="552" y="344" fill="#212522" text-anchor="start" font-size="33">源技能包</text>
+<g transform="matrix(1 0.38 -1 0.38 266 152)">
+<rect x="0" y="0" width="196" height="196" fill="#bad3c7" stroke="#212522" stroke-width="2.6"/>
+<rect x="18" y="152" width="13" height="28" fill="#212522"/>
+<rect x="39" y="152" width="13" height="28" fill="#146c60"/>
+<rect x="60" y="152" width="13" height="28" fill="#146c60"/>
+<rect x="81" y="152" width="13" height="28" fill="#212522"/>
+<rect x="102" y="152" width="13" height="28" fill="#146c60"/>
+<rect x="123" y="152" width="13" height="28" fill="#146c60"/>
+<rect x="144" y="152" width="13" height="28" fill="#212522"/>
+<rect x="165" y="152" width="13" height="28" fill="#146c60"/>
+<rect x="162" y="18" width="16" height="14" fill="#146c60"/>
+<rect x="162" y="40" width="16" height="14" fill="#146c60"/>
+<rect x="162" y="62" width="16" height="14" fill="#146c60"/>
+<rect x="162" y="84" width="16" height="14" fill="#146c60"/>
+<rect x="162" y="106" width="16" height="14" fill="#146c60"/>
+<rect x="162" y="128" width="16" height="14" fill="#146c60"/>
+</g>
+<path d="M462 226L535 226" fill="none" stroke="#212522" stroke-width="1.8"/>
+<circle cx="462" cy="226" r="5" fill="#212522"/>
+<text x="552" y="236" fill="#212522" text-anchor="start" font-size="33">目标产物</text>
+<g transform="matrix(1 0.38 -1 0.38 266 44)">
+<rect x="0" y="0" width="196" height="196" fill="#146c60" stroke="#212522" stroke-width="2.6"/>
+<rect x="20" y="20" width="11" height="11" fill="#faf9f4"/>
+<circle cx="50" cy="25" r="2.4" fill="#a6c6b9"/>
+<rect x="70" y="20" width="11" height="11" fill="#faf9f4"/>
+<circle cx="100" cy="25" r="2.4" fill="#a6c6b9"/>
+<rect x="120" y="20" width="11" height="11" fill="#faf9f4"/>
+<circle cx="150" cy="25" r="2.4" fill="#a6c6b9"/>
+<circle cx="175" cy="25" r="2.4" fill="#a6c6b9"/>
+<circle cx="25" cy="50" r="2.4" fill="#a6c6b9"/>
+<rect x="45" y="45" width="11" height="11" fill="#faf9f4"/>
+<circle cx="75" cy="50" r="2.4" fill="#a6c6b9"/>
+<circle cx="100" cy="50" r="2.4" fill="#a6c6b9"/>
+<rect x="120" y="45" width="11" height="11" fill="#faf9f4"/>
+<rect x="145" y="45" width="11" height="11" fill="#faf9f4"/>
+<circle cx="175" cy="50" r="2.4" fill="#a6c6b9"/>
+<circle cx="25" cy="75" r="2.4" fill="#a6c6b9"/>
+<circle cx="50" cy="75" r="2.4" fill="#a6c6b9"/>
+<circle cx="75" cy="75" r="2.4" fill="#a6c6b9"/>
+<circle cx="100" cy="75" r="2.4" fill="#a6c6b9"/>
+<rect x="120" y="70" width="11" height="11" fill="#faf9f4"/>
+<rect x="145" y="70" width="11" height="11" fill="#faf9f4"/>
+<rect x="170" y="70" width="11" height="11" fill="#faf9f4"/>
+<rect x="20" y="95" width="11" height="11" fill="#faf9f4"/>
+<rect x="45" y="95" width="11" height="11" fill="#faf9f4"/>
+<rect x="70" y="95" width="11" height="11" fill="#faf9f4"/>
+<rect x="95" y="95" width="11" height="11" fill="#faf9f4"/>
+<rect x="120" y="95" width="11" height="11" fill="#faf9f4"/>
+<rect x="145" y="95" width="11" height="11" fill="#faf9f4"/>
+<rect x="170" y="95" width="11" height="11" fill="#faf9f4"/>
+<circle cx="25" cy="125" r="2.4" fill="#a6c6b9"/>
+<circle cx="50" cy="125" r="2.4" fill="#a6c6b9"/>
+<rect x="70" y="120" width="11" height="11" fill="#faf9f4"/>
+<rect x="95" y="120" width="11" height="11" fill="#faf9f4"/>
+<rect x="120" y="120" width="11" height="11" fill="#faf9f4"/>
+<circle cx="150" cy="125" r="2.4" fill="#a6c6b9"/>
+<circle cx="175" cy="125" r="2.4" fill="#a6c6b9"/>
+<rect x="20" y="145" width="11" height="11" fill="#faf9f4"/>
+<circle cx="50" cy="150" r="2.4" fill="#a6c6b9"/>
+<circle cx="75" cy="150" r="2.4" fill="#a6c6b9"/>
+<rect x="95" y="145" width="11" height="11" fill="#faf9f4"/>
+<rect x="120" y="145" width="11" height="11" fill="#faf9f4"/>
+<circle cx="150" cy="150" r="2.4" fill="#a6c6b9"/>
+<circle cx="175" cy="150" r="2.4" fill="#a6c6b9"/>
+<circle cx="25" cy="175" r="2.4" fill="#a6c6b9"/>
+<rect x="45" y="170" width="11" height="11" fill="#faf9f4"/>
+<circle cx="75" cy="175" r="2.4" fill="#a6c6b9"/>
+<circle cx="100" cy="175" r="2.4" fill="#a6c6b9"/>
+<rect x="120" y="170" width="11" height="11" fill="#faf9f4"/>
+<circle cx="150" cy="175" r="2.4" fill="#a6c6b9"/>
+<rect x="170" y="170" width="11" height="11" fill="#faf9f4"/>
+</g>
+<path d="M462 118L535 118" fill="none" stroke="#212522" stroke-width="1.8"/>
+<circle cx="462" cy="118" r="5" fill="#212522"/>
+<text x="552" y="128" fill="#212522" text-anchor="start" font-size="33">发布快照</text>
+</svg>

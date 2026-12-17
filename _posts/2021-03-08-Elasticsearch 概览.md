@@ -7,9 +7,10 @@ author:     Eric.Y
 catalog: true
 tags:
     - database
+title_anchor: 搜索系统elasticsearch-的架构与读写机制
+plate: /img/posts/covers/shard-merge.svg
+plate_alt: "示例按分数从高到低排序。协调节点合并三个分片的局部前三名，选出 96、93 和 91 对应的文档，随后只取回入选文档。"
 ---
-
-# 搜索系统：Elasticsearch 的架构与读写机制
 
 > TL;DR; 本文从分布式架构、数据读写、应用场景对 Elasticsearch 做一个概括性介绍，让读者了解 ES 是什么，能在哪些场景应用，为什么 ES 这么快。
 

@@ -1,5 +1,6 @@
 {%- assign title_parts = include.title | split: '：' -%}
-{%- if title_parts.size == 2 -%}
+{%- assign prefix_length = title_parts.first | size -%}
+{%- if title_parts.size == 2 and prefix_length >= 10 -%}
   {{ title_parts.first }}：<span class="title-rest">{{ title_parts.last }}</span>
 {%- else -%}
   {{ include.title }}

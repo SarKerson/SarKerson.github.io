@@ -10,7 +10,12 @@ skills_index: true
 <ol>
 {% assign articles = site.posts | where: "series", "skills" | sort: "series_order" %}
 {% for post in articles %}
-<li><a href="{{ post.url | prepend: site.baseurl }}"><strong>{{ post.title }}</strong></a><br>{{ post.description }}</li>
+<li>
+  <a class="series-post" href="{{ post.url | relative_url }}">
+    <span><strong>{{ post.title }}</strong><br>{{ post.description }}</span>
+    {% if post.plate %}{% include story-thumbnail.html post=post %}{% endif %}
+  </a>
+</li>
 {% endfor %}
 </ol>
 <p class="reading-note">这五篇对应 2026 年 6 月的调研主题，按主题归档。研究事实、教学案例与工程建议分别标明；资料范围以每篇列出的版本为准。</p>

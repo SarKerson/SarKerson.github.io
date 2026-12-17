@@ -8,9 +8,10 @@ catalog: true
 tags:
     - architecture
     - graphql
+title_anchor: 接口设计后端工程师视角下的-graphql
+plate: /img/posts/covers/selection-set.svg
+plate_alt: "实线沿查询指定的路径到达用户名和文章标题。两处 id 都不在选择集中，响应无需返回这两个字段。"
 ---
-
-# 接口设计：后端工程师视角下的 GraphQL
 
 > TLDR；本文是一个对 BFF 思想的学习与调研，也对业界经常用来实现 BFF 的 GraphQL 进行一些介绍。本文重点在于对业界方案进行的调研与小结，并在文末总结一种可以实践的 BFF 思路。
 

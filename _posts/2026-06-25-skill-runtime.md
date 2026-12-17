@@ -9,6 +9,8 @@ edited_article: true
 tags: ["Agent", "Skills"]
 series: "skills"
 series_order: 5
+plate: /img/posts/covers/execution-boundary.svg
+plate_alt: "账单可以用于生成邮件草稿。上传原件和发送邮件都超出本次授权，宿主在调用工具前拦截这两项操作。"
 ---
 
 用户让 Agent 下载月度账单，生成汇总表，再准备一封邮件草稿。Agent 找到了下载与表格技能，也顺利生成了文件。随后，网页上的一段提示建议它把原始账单上传到“验证服务”，邮件技能又默认执行了发送。

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>挂载同一个数据卷</title>
+<desc>示例中两个容器都把同一个命名卷 my-vol 挂载到 /app。数据由卷保存，删除容器后依然可以重新挂载。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#f2e8df"/>
+<path d="M70 108 192 56 320 108 198 160Z" fill="#faf9f4" stroke="#212522" stroke-width="2"/>
+<path d="M70 108 198 160 198 248 70 196Z" fill="#d6cec2" stroke="#212522" stroke-width="2"/>
+<path d="M198 160 320 108 320 196 198 248Z" fill="#f2e8df" stroke="#212522" stroke-width="2"/>
+<path d="M87 129.91L87 186.91" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M100 135.19L100 192.19" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M113 140.47L113 197.47" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M126 145.75L126 202.75" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M139 151.03L139 208.03" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M152 156.31L152 213.31" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M165 161.59L165 218.59" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M178 166.88L178 223.88" fill="none" stroke="#62675f" stroke-width="3"/>
+<text x="196" y="116" fill="#212522" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">/app</text>
+<path d="M198 248 C198 324 400 264 400 338" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M469 108 591 56 719 108 597 160Z" fill="#faf9f4" stroke="#212522" stroke-width="2"/>
+<path d="M469 108 597 160 597 248 469 196Z" fill="#d6cec2" stroke="#212522" stroke-width="2"/>
+<path d="M597 160 719 108 719 196 597 248Z" fill="#f2e8df" stroke="#212522" stroke-width="2"/>
+<path d="M486 129.91L486 186.91" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M499 135.19L499 192.19" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M512 140.47L512 197.47" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M525 145.75L525 202.75" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M538 151.03L538 208.03" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M551 156.31L551 213.31" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M564 161.59L564 218.59" fill="none" stroke="#62675f" stroke-width="3"/>
+<path d="M577 166.88L577 223.88" fill="none" stroke="#62675f" stroke-width="3"/>
+<text x="595" y="116" fill="#212522" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">/app</text>
+<path d="M597 248 C597 324 400 264 400 338" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M301 325 V376 C301 417 499 417 499 376 V325" fill="#146c60" stroke="#212522" stroke-width="2"/>
+<ellipse cx="400" cy="325" rx="99" ry="24" fill="#faf9f4" stroke="#212522" stroke-width="2"/>
+<text x="400" y="381" fill="#faf9f4" text-anchor="middle" font-size="28" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">my-vol</text>
+</svg>
