@@ -21,10 +21,14 @@ with sync_playwright() as playwright:
     assert page.title() == page.inner_text('h1') == '简谱识别'
     assert page.locator('#sample-button img').evaluate('img => img.naturalWidth > 0')
     assert page.locator('.workspace').is_hidden()
+    assert '32 小节' in page.inner_text('#sample-button')
+    assert page.locator('#sample-button img').get_attribute('src') == 'autumn.png'
     page.click('#sample-button')
-    for example in ('sample.png', 'model-sample.png'):
-        path = root / 'pages/jianpu' / example if example == 'sample.png' else src / 'web' / example
-        if example == 'model-sample.png':
+    for example in ('autumn.png', 'sample.png', 'model-sample.png'):
+        path = root / 'pages/jianpu' / example if example != 'model-sample.png' else src / 'web' / example
+        if example == 'sample.png':
+            page.set_input_files('#upload-input', path)
+        elif example == 'model-sample.png':
             page.set_viewport_size({'width': 375, 'height': 812})
             page.set_input_files('#upload-input', dict(name='bad.png', mimeType='image/png', buffer=b'bad'))
             page.get_by_text('暂时无法识别').wait_for(timeout=10000)
@@ -32,7 +36,12 @@ with sync_playwright() as playwright:
         page.wait_for_selector('#result-content', timeout=120000)
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         expected = read_page(Image.open(path).convert('RGB'), templates)['body_jpt']
-        if example == 'sample.png':
+        if example == 'autumn.png':
+            assert expected == Path(__file__).with_name('autumn.jpt').read_text()
+            assert page.inner_text('#score-rows') == '8'
+            assert page.locator('.measure').count() == 32
+            assert page.locator('.pitch').count() == 117
+        elif example == 'sample.png':
             assert expected == (
                 'JPT/0.1; key=F; meter=4/4; tonic_octave=?\n'
                 '| 3@0:1/8 2@0:1/8 1@0:1/8 6@-1:1/8 5@-1:1/2 | '
