@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>同一事件会进入几个窗口</title>
+<desc>横轴为事件时间，窗口宽度相同。上方滚动窗口互不重叠。下方滑动步长为窗口宽度的一半，橙色事件同时属于两个窗口。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#e4ebe5"/>
+<text x="60" y="62" fill="#212522" text-anchor="start" font-size="29">滚动窗口</text>
+<text x="60" y="246" fill="#212522" text-anchor="start" font-size="29">滑动窗口</text>
+<path d="M64 85L64 380" fill="none" stroke="#b6b7a8" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M176 85L176 380" fill="none" stroke="#b6b7a8" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M288 85L288 380" fill="none" stroke="#b6b7a8" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M400 85L400 380" fill="none" stroke="#b6b7a8" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M512 85L512 380" fill="none" stroke="#b6b7a8" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M624 85L624 380" fill="none" stroke="#b6b7a8" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M736 85L736 380" fill="none" stroke="#b6b7a8" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M45 143L755 143" fill="none" stroke="#62675f" stroke-width="1.5"/>
+<path d="M741.7 149.93 741.7 136.07 755 143Z" fill="#62675f" stroke="none" stroke-width="0"/>
+<circle cx="78" cy="143" r="8" fill="#212522"/>
+<circle cx="106" cy="143" r="8" fill="#212522"/>
+<circle cx="162" cy="143" r="8" fill="#212522"/>
+<circle cx="246" cy="143" r="8" fill="#bc4829"/>
+<circle cx="274" cy="143" r="8" fill="#212522"/>
+<circle cx="302" cy="143" r="8" fill="#212522"/>
+<circle cx="330" cy="143" r="8" fill="#212522"/>
+<circle cx="386" cy="143" r="8" fill="#212522"/>
+<circle cx="414" cy="143" r="8" fill="#212522"/>
+<circle cx="470" cy="143" r="8" fill="#212522"/>
+<circle cx="526" cy="143" r="8" fill="#212522"/>
+<circle cx="554" cy="143" r="8" fill="#212522"/>
+<circle cx="638" cy="143" r="8" fill="#212522"/>
+<circle cx="694" cy="143" r="8" fill="#212522"/>
+<circle cx="722" cy="143" r="8" fill="#212522"/>
+<path d="M45 274L755 274" fill="none" stroke="#62675f" stroke-width="1.5"/>
+<path d="M741.7 280.93 741.7 267.07 755 274Z" fill="#62675f" stroke="none" stroke-width="0"/>
+<circle cx="78" cy="274" r="8" fill="#212522"/>
+<circle cx="106" cy="274" r="8" fill="#212522"/>
+<circle cx="162" cy="274" r="8" fill="#212522"/>
+<circle cx="246" cy="274" r="8" fill="#bc4829"/>
+<circle cx="274" cy="274" r="8" fill="#212522"/>
+<circle cx="302" cy="274" r="8" fill="#212522"/>
+<circle cx="330" cy="274" r="8" fill="#212522"/>
+<circle cx="386" cy="274" r="8" fill="#212522"/>
+<circle cx="414" cy="274" r="8" fill="#212522"/>
+<circle cx="470" cy="274" r="8" fill="#212522"/>
+<circle cx="526" cy="274" r="8" fill="#212522"/>
+<circle cx="554" cy="274" r="8" fill="#212522"/>
+<circle cx="638" cy="274" r="8" fill="#212522"/>
+<circle cx="694" cy="274" r="8" fill="#212522"/>
+<circle cx="722" cy="274" r="8" fill="#212522"/>
+<path d="M66 123 V96 H286 V123" fill="none" stroke="#146c60" stroke-width="4"/>
+<path d="M290 123 V96 H510 V123" fill="none" stroke="#146c60" stroke-width="4"/>
+<path d="M514 123 V96 H734 V123" fill="none" stroke="#146c60" stroke-width="4"/>
+<path d="M64 309L288 309" fill="none" stroke="#bc4829" stroke-width="5"/>
+<path d="M64 300L64 318" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M288 300L288 318" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M176 330L400 330" fill="none" stroke="#bc4829" stroke-width="5"/>
+<path d="M176 321L176 339" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M400 321L400 339" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M288 351L512 351" fill="none" stroke="#146c60" stroke-width="5"/>
+<path d="M288 342L288 360" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M512 342L512 360" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M400 372L624 372" fill="none" stroke="#146c60" stroke-width="5"/>
+<path d="M400 363L400 381" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M624 363L624 381" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M512 393L736 393" fill="none" stroke="#146c60" stroke-width="5"/>
+<path d="M512 384L512 402" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M736 384L736 402" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M246 285L246 330" fill="none" stroke="#bc4829" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

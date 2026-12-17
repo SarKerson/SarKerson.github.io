@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>执行前检查操作权限</title>
+<desc>账单可以用于生成邮件草稿。上传原件和发送邮件都超出本次授权，宿主在调用工具前拦截这两项操作。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#eeeadd"/>
+<path d="M68 108 H219 V307 l-15 -11 -15 11 -15 -11 -15 11 -15 -11 -15 11 -15 -11 -15 11 -15 -11 -16 11Z" fill="#faf9f4" stroke="#212522" stroke-width="3"/>
+<path d="M89 152L159 152" fill="none" stroke="#62675f" stroke-width="4"/>
+<path d="M168 152L198 152" fill="none" stroke="#212522" stroke-width="4"/>
+<path d="M89 177L131 177" fill="none" stroke="#62675f" stroke-width="4"/>
+<path d="M168 177L198 177" fill="none" stroke="#212522" stroke-width="4"/>
+<path d="M89 202L142 202" fill="none" stroke="#62675f" stroke-width="4"/>
+<path d="M168 202L198 202" fill="none" stroke="#212522" stroke-width="4"/>
+<path d="M89 227L152 227" fill="none" stroke="#62675f" stroke-width="4"/>
+<path d="M168 227L198 227" fill="none" stroke="#212522" stroke-width="4"/>
+<path d="M89 248L198 248" fill="none" stroke="#212522" stroke-width="2"/>
+<path d="M157 266L198 266" fill="none" stroke="#146c60" stroke-width="7"/>
+<text x="144" y="359" fill="#212522" text-anchor="middle" font-size="29">月度账单</text>
+<path d="M443 52L450 45" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 59L457 45" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 66L464 45" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 73L471 45" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 80L471 52" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 87L471 59" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 94L471 66" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 101L471 73" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 108L471 80" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 115L471 87" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 122L471 94" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 129L471 101" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 136L471 108" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 143L471 115" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 150L471 122" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 157L471 129" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 164L471 136" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 171L471 143" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 178L471 150" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 185L471 157" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 192L471 164" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 199L471 171" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 206L471 178" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 213L471 185" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 220L471 192" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 227L471 199" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 234L471 206" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 241L471 213" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 248L471 220" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 255L471 227" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 262L471 234" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 269L471 241" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 276L471 248" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 283L471 255" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 290L471 262" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 297L471 269" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 304L471 276" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 311L471 283" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 318L471 290" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 325L471 297" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 332L471 304" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 339L471 311" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 346L471 318" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 353L471 325" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 360L471 332" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M450 360L471 339" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M457 360L471 346" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M464 360L471 353" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M443 45L443 360" fill="none" stroke="#62675f" stroke-width="1.6"/>
+<path d="M471 45L471 360" fill="none" stroke="#62675f" stroke-width="1.6"/>
+<text x="458" y="399" fill="#62675f" text-anchor="middle" font-size="26">权限边界</text>
+<path d="M219 203 C319.5 203 319.5 80 420 80" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M413 70L433 90" fill="none" stroke="#bc4829" stroke-width="4"/>
+<path d="M413 90L433 70" fill="none" stroke="#bc4829" stroke-width="4"/>
+<path d="M481 80L550 80" fill="none" stroke="#b6b7a8" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M219 203 C319.5 203 319.5 203 420 203" fill="none" stroke="#146c60" stroke-width="3"/>
+<rect x="435" y="183" width="44" height="40" fill="#eeeadd"/>
+<path d="M418 203L544 203" fill="none" stroke="#146c60" stroke-width="4"/>
+<path d="M528.03 211.31 528.03 194.69 544 203Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<path d="M219 203 C319.5 203 319.5 338 420 338" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M413 328L433 348" fill="none" stroke="#bc4829" stroke-width="4"/>
+<path d="M413 348L433 328" fill="none" stroke="#bc4829" stroke-width="4"/>
+<path d="M481 338L550 338" fill="none" stroke="#b6b7a8" stroke-width="2" stroke-dasharray="7 7"/>
+<circle cx="219" cy="203" r="7" fill="#212522"/>
+<text x="628" y="89" fill="#62675f" text-anchor="middle" font-size="30">上传原件</text>
+<text x="628" y="347" fill="#62675f" text-anchor="middle" font-size="30">发送邮件</text>
+<rect x="565" y="149" width="126" height="102" fill="#faf9f4" stroke="#146c60" stroke-width="3"/>
+<path d="M566 150 L628 205 690 150 M566 250 L615 194 M690 250 L641 194" fill="none" stroke="#146c60" stroke-width="3"/>
+<text x="628" y="283" fill="#146c60" text-anchor="middle" font-size="26">保存草稿</text>
+</svg>

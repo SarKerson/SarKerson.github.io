@@ -38,7 +38,7 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
 .story h2 {font:var(--heading-weight) clamp(21px,2vw,29px)/1.4 var(--ui);letter-spacing:-.02em;margin:0;text-wrap:pretty}
 .story p {font:17px/1.8 var(--reading);color:#474843;margin:12px 0 0;max-width:40em}
 .story .next-mark {font-size:23px;line-height:1.5}
-.story img {display:block;width:clamp(250px,26vw,360px);border-radius:4px}
+.story img,.series-post img {display:block;width:clamp(250px,26vw,360px);height:auto;border-radius:4px}
 .story:has(img) {align-items:center}
 .story:has(img) h2 {font-size:clamp(24px,2.15vw,32px);text-wrap:balance}
 .profile {border-top:1px solid var(--rule);padding-top:32px;margin-top:70px;display:flex;gap:24px;align-items:center;color:var(--dim);font-size:15px}
@@ -54,6 +54,11 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
 .skills-index ol {list-style:decimal-leading-zero;padding-left:2.1em}
 .skills-index li::marker {font:14px monospace;color:var(--dim)}
 .skills-index a {color:var(--text)}
+.journal-page .skills-index {max-width:none}
+.skills-index :is(p,.series-post span) {max-width:48em}
+.skills-index .series-post {display:flex;align-items:center;justify-content:space-between;gap:24px;text-decoration:none}
+.series-post:hover strong {text-decoration:underline;text-underline-offset:.2em}
+.series-post img {width:clamp(220px,24vw,310px);flex:none}
 .skills-index strong {font-size:21px}
 .tool-line {display:grid;grid-template-columns:1.3fr 2fr 28px;gap:28px;align-items:baseline;padding:36px 0;border-top:1px solid var(--rule)}
 .tool-line h2,.tool-line span {margin:0;font-size:26px;letter-spacing:-.02em}
@@ -78,7 +83,11 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
   .site-links a[aria-current],.site-links a:hover {background:none;text-decoration:underline;text-underline-offset:5px}
   .story {display:flex;flex-direction:column;gap:10px;padding:24px 0}
   .story .next-mark {display:none}
-  .story img {order:-1;width:100%}
+  .story img,.series-post img {order:-1;width:100%}
+  .skills-index .series-post {flex-direction:column;align-items:start;gap:12px}
+  .skills-index ol {padding-left:0;list-style:none;counter-reset:series}
+  .skills-index li {counter-increment:series}
+  .series-post strong::before {content:counter(series,decimal-leading-zero) "  ";font:14px monospace;color:var(--dim)}
   .story:has(img) {align-items:flex-start}
   .story:has(img) h2 {font-size:clamp(19px,6.35vw,26px)}
   .story p {font-size:16px}
@@ -102,7 +111,7 @@ body,body.research-page {background:var(--page);color:var(--text);font-family:va
 .story-topics .try-tool {padding:9px 18px;color:white;background:var(--text);border-radius:7px;text-decoration:none}
 .story-topics .try-tool:hover {background:#454540}
 .story-plate,.story-photo {display:block;width:min(100%,880px);margin:54px auto 0}
-.story-plate img,.story-photo {width:100%;max-width:880px;border-radius:5px}
+.story-plate img,.story-photo {width:100%;height:auto;max-width:880px;border-radius:5px}
 .story-plate figcaption {font:14px/1.65 var(--ui);color:var(--dim);margin:12px 0;text-align:left}
 article .post-container {font:18px/1.88 var(--reading);color:var(--text);letter-spacing:0;overflow-wrap:anywhere}
 article .post-container :is(h1,h2,h3,h4,h5,h6,table,figcaption,.pager,.series-note,.figure-label){font-family:var(--ui);color:var(--text)}

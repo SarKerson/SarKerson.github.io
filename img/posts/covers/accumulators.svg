@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>用两个累加器缩短依赖链</title>
+<desc>以八次整数累加为例。单个累加器让每次加法等待上一次结果。两个独立累加器可并行计算，最后再合并，不代表运行时间必然减半。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#eeeadd"/>
+<text x="55" y="80" fill="#212522" text-anchor="start" font-size="28">单条依赖链</text>
+<path d="M108 140L142 140" fill="none" stroke="#212522" stroke-width="2.1"/>
+<path d="M131.36 145.54 131.36 134.46 142 140Z" fill="#212522" stroke="none" stroke-width="0"/>
+<circle cx="80" cy="140" r="24" fill="#212522"/>
+<text x="80" y="150" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M198 140L232 140" fill="none" stroke="#212522" stroke-width="2.1"/>
+<path d="M221.36 145.54 221.36 134.46 232 140Z" fill="#212522" stroke="none" stroke-width="0"/>
+<circle cx="170" cy="140" r="24" fill="#212522"/>
+<text x="170" y="150" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M288 140L322 140" fill="none" stroke="#212522" stroke-width="2.1"/>
+<path d="M311.36 145.54 311.36 134.46 322 140Z" fill="#212522" stroke="none" stroke-width="0"/>
+<circle cx="260" cy="140" r="24" fill="#212522"/>
+<text x="260" y="150" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M378 140L412 140" fill="none" stroke="#212522" stroke-width="2.1"/>
+<path d="M401.36 145.54 401.36 134.46 412 140Z" fill="#212522" stroke="none" stroke-width="0"/>
+<circle cx="350" cy="140" r="24" fill="#212522"/>
+<text x="350" y="150" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M468 140L502 140" fill="none" stroke="#212522" stroke-width="2.1"/>
+<path d="M491.36 145.54 491.36 134.46 502 140Z" fill="#212522" stroke="none" stroke-width="0"/>
+<circle cx="440" cy="140" r="24" fill="#212522"/>
+<text x="440" y="150" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M558 140L592 140" fill="none" stroke="#212522" stroke-width="2.1"/>
+<path d="M581.36 145.54 581.36 134.46 592 140Z" fill="#212522" stroke="none" stroke-width="0"/>
+<circle cx="530" cy="140" r="24" fill="#212522"/>
+<text x="530" y="150" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M648 140L682 140" fill="none" stroke="#212522" stroke-width="2.1"/>
+<path d="M671.36 145.54 671.36 134.46 682 140Z" fill="#212522" stroke="none" stroke-width="0"/>
+<circle cx="620" cy="140" r="24" fill="#212522"/>
+<text x="620" y="150" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<circle cx="710" cy="140" r="24" fill="#212522"/>
+<text x="710" y="150" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M55 204L745 204" fill="none" stroke="#b6b7a8" stroke-width="1.4"/>
+<text x="55" y="254" fill="#212522" text-anchor="start" font-size="28">两个累加器</text>
+<path d="M108 309L142 309" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<path d="M131.36 314.54 131.36 303.46 142 309Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<circle cx="80" cy="309" r="24" fill="#146c60"/>
+<text x="80" y="319" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M198 309L232 309" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<path d="M221.36 314.54 221.36 303.46 232 309Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<circle cx="170" cy="309" r="24" fill="#146c60"/>
+<text x="170" y="319" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M288 309L322 309" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<path d="M311.36 314.54 311.36 303.46 322 309Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<circle cx="260" cy="309" r="24" fill="#146c60"/>
+<text x="260" y="319" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<circle cx="350" cy="309" r="24" fill="#146c60"/>
+<text x="350" y="319" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M374 309 C437 309 437 342 500 342" fill="none" stroke="#146c60" stroke-width="2.4"/>
+<path d="M108 375L142 375" fill="none" stroke="#bc4829" stroke-width="2.1"/>
+<path d="M131.36 380.54 131.36 369.46 142 375Z" fill="#bc4829" stroke="none" stroke-width="0"/>
+<circle cx="80" cy="375" r="24" fill="#bc4829"/>
+<text x="80" y="385" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M198 375L232 375" fill="none" stroke="#bc4829" stroke-width="2.1"/>
+<path d="M221.36 380.54 221.36 369.46 232 375Z" fill="#bc4829" stroke="none" stroke-width="0"/>
+<circle cx="170" cy="375" r="24" fill="#bc4829"/>
+<text x="170" y="385" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M288 375L322 375" fill="none" stroke="#bc4829" stroke-width="2.1"/>
+<path d="M311.36 380.54 311.36 369.46 322 375Z" fill="#bc4829" stroke="none" stroke-width="0"/>
+<circle cx="260" cy="375" r="24" fill="#bc4829"/>
+<text x="260" y="385" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<circle cx="350" cy="375" r="24" fill="#bc4829"/>
+<text x="350" y="385" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M374 375 C437 375 437 342 500 342" fill="none" stroke="#bc4829" stroke-width="2.4"/>
+<path d="M492.47 348 492.47 336 504 342Z" fill="#212522" stroke="none" stroke-width="0"/>
+<circle cx="533" cy="342" r="24" fill="#212522"/>
+<text x="533" y="352" fill="#faf9f4" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<path d="M561 342L630 342" fill="none" stroke="#212522" stroke-width="2"/>
+<path d="M617.58 348.46 617.58 335.54 630 342Z" fill="#212522" stroke="none" stroke-width="0"/>
+<text x="686" y="358" fill="#212522" text-anchor="middle" font-size="53" font-family="Georgia,Times New Roman,serif" font-style="italic">Σ</text>
+</svg>

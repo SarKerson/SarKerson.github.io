@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>从表达式到语法树</title>
+<desc>Go 表达式中乘法的优先级更高。语法树先把 b 和 c 组织成乘法子树，再让它与 a 一起成为加法的两个操作数。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#eeeadd"/>
+<text x="195" y="222" fill="#212522" text-anchor="middle" font-size="45" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">a + b * c</text>
+<path d="M185 243L325 243" fill="none" stroke="#bc4829" stroke-width="4"/>
+<path d="M185 250L185 232" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M325 250L325 232" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M342 209L406 209" fill="none" stroke="#62675f" stroke-width="2.2"/>
+<path d="M394.47 215 394.47 203 406 209Z" fill="#62675f" stroke="none" stroke-width="0"/>
+<path d="M539 86L452 209" fill="none" stroke="#212522" stroke-width="2.6"/>
+<path d="M539 86L628 209" fill="none" stroke="#212522" stroke-width="2.6"/>
+<path d="M628 209L551 337" fill="none" stroke="#bc4829" stroke-width="2.6"/>
+<path d="M628 209L702 337" fill="none" stroke="#bc4829" stroke-width="2.6"/>
+<circle cx="539" cy="86" r="38" fill="#212522" stroke="#212522" stroke-width="2.5"/>
+<text x="539" y="100" fill="#faf9f4" text-anchor="middle" font-size="44" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">+</text>
+<circle cx="452" cy="209" r="38" fill="#faf9f4" stroke="#212522" stroke-width="2.5"/>
+<text x="452" y="222" fill="#212522" text-anchor="middle" font-size="46" font-family="Georgia,Times New Roman,serif" font-style="italic">a</text>
+<circle cx="628" cy="209" r="38" fill="#bc4829" stroke="#bc4829" stroke-width="2.5"/>
+<text x="628" y="223" fill="#faf9f4" text-anchor="middle" font-size="44" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">×</text>
+<circle cx="551" cy="337" r="38" fill="#faf9f4" stroke="#bc4829" stroke-width="2.5"/>
+<text x="551" y="350" fill="#212522" text-anchor="middle" font-size="46" font-family="Georgia,Times New Roman,serif" font-style="italic">b</text>
+<circle cx="702" cy="337" r="38" fill="#faf9f4" stroke="#bc4829" stroke-width="2.5"/>
+<text x="702" y="350" fill="#212522" text-anchor="middle" font-size="46" font-family="Georgia,Times New Roman,serif" font-style="italic">c</text>
+</svg>

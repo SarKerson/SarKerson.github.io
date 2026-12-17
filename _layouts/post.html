@@ -7,7 +7,7 @@ layout: default
         <span>{{ page.author | default: site.title }}</span>
         <time datetime="{{ page.date | date: '%F' }}">{{ page.date | date: '%Y / %m / %d' }}</time>
     </div>
-    <h1>{% include story-title.html title=page.title %}</h1>
+    <h1{% if page.title_anchor %} id="{{ page.title_anchor | escape }}"{% endif %}>{% include story-title.html title=page.title %}</h1>
     {% if page.subtitle or page.description %}<p>{{ page.subtitle | default: page.description }}</p>{% endif %}
     <div class="story-topics">
         {% for tag in page.tags %}<a href="{{ site.baseurl }}/tags/#{{ tag }}">{{ tag }}</a>{% endfor %}
@@ -18,7 +18,7 @@ layout: default
         {% if page.dot_probe %}
         {% include jianpu-probe.html %}
         {% else %}
-        <img src="{{ page.plate | relative_url }}" alt="{{ page.plate_alt }}">
+        <img src="{{ page.plate | relative_url }}" width="1600" height="876" alt="{{ page.plate_alt | escape }}">
         {% endif %}
         <figcaption>{{ page.plate_alt }}</figcaption>
     </figure>

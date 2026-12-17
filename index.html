@@ -23,7 +23,7 @@ description: "Thinking will not overcome fear but action will."
       <h2>{% if post.plate %}{% include story-title.html title=post.title %}{% else %}{{ post.title }}{% endif %}</h2>
       <p>{{ post.description | default: post.subtitle | default: post.excerpt | strip_html | strip | truncate: 110 | escape }}</p>
     </div>
-    {% if post.plate %}<img src="{{ post.plate | relative_url }}" alt="">{% else %}<span class="next-mark" aria-hidden="true">↗</span>{% endif %}
+    {% if post.plate %}{% include story-thumbnail.html post=post %}{% else %}<span class="next-mark" aria-hidden="true">↗</span>{% endif %}
   </a>
   {% endfor %}
 

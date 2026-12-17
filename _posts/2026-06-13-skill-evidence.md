@@ -9,6 +9,8 @@ edited_article: true
 tags: ["Agent", "Skills"]
 series: "skills"
 series_order: 3
+plate: /img/posts/covers/paired-outcomes.svg
+plate_alt: "教学示例中，两组各有 100 项任务，通过数都净增 3 项。左侧修好 15 项却引入 12 项回归，右侧修好 3 项且没有回归。"
 ---
 
 同一批任务，加入 Skill 后通过率提高了。这个结果很容易让人想立即扩大技能库。但如果新配置多用了几轮模型调用、额外读取了任务相关文档，或者只有本来就容易成功的请求被统计进去，涨分究竟说明了什么？

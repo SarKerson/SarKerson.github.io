@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>订单聚合的修改入口</title>
+<desc>订单作为聚合根接收修改请求，在同一边界内检查商品、优惠券与运费之间的一致性。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#eeeadd"/>
+<circle cx="346" cy="218" r="178" fill="none" stroke="#62675f" stroke-width="1.8"/>
+<path d="M370 204L251 125" fill="none" stroke="#212522" stroke-width="2.2"/>
+<circle cx="251" cy="125" r="40" fill="#faf9f4" stroke="#212522" stroke-width="2"/>
+<text x="251" y="134" fill="#212522" text-anchor="middle" font-size="24">商品</text>
+<path d="M370 204L243 289" fill="none" stroke="#212522" stroke-width="2.2"/>
+<circle cx="243" cy="289" r="40" fill="#faf9f4" stroke="#212522" stroke-width="2"/>
+<text x="243" y="298" fill="#212522" text-anchor="middle" font-size="24">运费</text>
+<path d="M370 204L419 317" fill="none" stroke="#212522" stroke-width="2.2"/>
+<circle cx="419" cy="317" r="40" fill="#faf9f4" stroke="#212522" stroke-width="2"/>
+<text x="419" y="326" fill="#212522" text-anchor="middle" font-size="24">优惠券</text>
+<circle cx="370" cy="204" r="67" fill="#146c60"/>
+<text x="370" y="215" fill="#faf9f4" text-anchor="middle" font-size="33">订单</text>
+<path d="M633 204L442 204" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M456.19 196.61 456.19 211.39 442 204Z" fill="#bc4829" stroke="none" stroke-width="0"/>
+<text x="640" y="155" fill="#212522" text-anchor="middle" font-size="29">修改订单</text>
+<circle cx="640" cy="204" r="9" fill="#bc4829"/>
+<text x="590" y="320" fill="#62675f" text-anchor="middle" font-size="26">聚合边界</text>
+<path d="M514 278L572 286" fill="none" stroke="#62675f" stroke-width="1.6"/>
+</svg>

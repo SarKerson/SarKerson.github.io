@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>用递增令牌识别迟到的写入</title>
+<desc>客户端 A 暂停时，存储服务先接受了令牌 34 的写入。A 恢复后再带着令牌 33 写入，服务端据此拒绝过期请求。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#f2e8df"/>
+<path d="M109 94L109 391" fill="none" stroke="#62675f" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="109" y="66" fill="#212522" text-anchor="middle" font-size="30">客户端 A</text>
+<path d="M400 94L400 391" fill="none" stroke="#62675f" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="400" y="66" fill="#212522" text-anchor="middle" font-size="30">客户端 B</text>
+<path d="M690 94L690 391" fill="none" stroke="#62675f" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="690" y="66" fill="#212522" text-anchor="middle" font-size="30">存储服务</text>
+<path d="M91 146L100 137" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 155L109 137" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 164L118 137" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 173L127 137" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 182L127 146" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 191L127 155" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 200L127 164" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 209L127 173" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 218L127 182" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 227L127 191" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 236L127 200" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 245L127 209" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 254L127 218" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 263L127 227" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 272L127 236" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 281L127 245" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M91 290L127 254" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M97 293L127 263" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M106 293L127 272" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M115 293L127 281" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<path d="M124 293L127 290" fill="none" stroke="#b6b7a8" stroke-width="2"/>
+<circle cx="109" cy="119" r="8" fill="#212522"/>
+<text x="161" y="129" fill="#212522" text-anchor="middle" font-size="32" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">33</text>
+<text x="146" y="235" fill="#62675f" text-anchor="start" font-size="26">暂停</text>
+<path d="M400 204L685 204" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M669.03 212.31 669.03 195.69 685 204Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<circle cx="400" cy="204" r="8" fill="#146c60"/>
+<text x="540" y="185" fill="#146c60" text-anchor="middle" font-size="39" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">34</text>
+<circle cx="690" cy="204" r="10" fill="#146c60"/>
+<text x="691" y="249" fill="#146c60" text-anchor="middle" font-size="26">接受</text>
+<path d="M109 324L657 324" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M641.03 332.31 641.03 315.69 657 324Z" fill="#bc4829" stroke="none" stroke-width="0"/>
+<circle cx="109" cy="324" r="8" fill="#bc4829"/>
+<text x="535" y="305" fill="#bc4829" text-anchor="middle" font-size="39" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">33</text>
+<path d="M678 312L702 336" fill="none" stroke="#bc4829" stroke-width="5"/>
+<path d="M678 336L702 312" fill="none" stroke="#bc4829" stroke-width="5"/>
+<text x="691" y="373" fill="#bc4829" text-anchor="middle" font-size="26">拒绝</text>
+</svg>

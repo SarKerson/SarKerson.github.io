@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>从清洗结果到演示文稿</title>
+<desc>清洗后的表格是图表与汇总的共同输入。四条记录分别生成四根条形，保留的公式给出总额 20，便于核对两个下游结果。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#e4ebe5"/>
+<rect x="58" y="106" width="223" height="207" fill="#faf9f4" stroke="#212522" stroke-width="2"/>
+<rect x="59" y="107" width="221" height="36" fill="#146c60"/>
+<path d="M58 143L281 143" fill="none" stroke="#62675f" stroke-width="1.4"/>
+<path d="M58 177L281 177" fill="none" stroke="#62675f" stroke-width="1.4"/>
+<path d="M58 211L281 211" fill="none" stroke="#62675f" stroke-width="1.4"/>
+<path d="M58 245L281 245" fill="none" stroke="#62675f" stroke-width="1.4"/>
+<path d="M153 106L153 279" fill="none" stroke="#62675f" stroke-width="1.5"/>
+<text x="106" y="169" fill="#212522" text-anchor="middle" font-size="24" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">A</text>
+<text x="219" y="169" fill="#212522" text-anchor="middle" font-size="24" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<path d="M281 159 C378 159 378 100 475 100" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<path d="M475 100L500 100" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<rect x="500" y="84" width="124" height="32" fill="#146c60"/>
+<text x="106" y="203" fill="#212522" text-anchor="middle" font-size="24" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">B</text>
+<text x="219" y="203" fill="#212522" text-anchor="middle" font-size="24" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">7</text>
+<path d="M281 193 C378 193 378 154 475 154" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<path d="M475 154L500 154" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<rect x="500" y="138" width="217" height="32" fill="#212522"/>
+<text x="106" y="237" fill="#212522" text-anchor="middle" font-size="24" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">C</text>
+<text x="219" y="237" fill="#212522" text-anchor="middle" font-size="24" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<path d="M281 227 C378 227 378 208 475 208" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<path d="M475 208L500 208" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<rect x="500" y="192" width="93" height="32" fill="#146c60"/>
+<text x="106" y="271" fill="#212522" text-anchor="middle" font-size="24" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">D</text>
+<text x="219" y="271" fill="#212522" text-anchor="middle" font-size="24" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
+<path d="M281 261 C378 261 378 262 475 262" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<path d="M475 262L500 262" fill="none" stroke="#146c60" stroke-width="2.1"/>
+<rect x="500" y="246" width="186" height="32" fill="#146c60"/>
+<text x="170" y="304" fill="#146c60" text-anchor="middle" font-size="23" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">=SUM(B2:B5)</text>
+<text x="106" y="133" fill="#faf9f4" text-anchor="middle" font-size="23" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">ID</text>
+<text x="219" y="133" fill="#faf9f4" text-anchor="middle" font-size="23" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">B</text>
+<path d="M500 74L500 286" fill="none" stroke="#212522" stroke-width="2"/>
+<path d="M500 286L730 286" fill="none" stroke="#212522" stroke-width="2"/>
+<path d="M281 295 C386.5 295 386.5 319 492 319" fill="none" stroke="#bc4829" stroke-width="2.4"/>
+<circle cx="492" cy="319" r="5" fill="#bc4829"/>
+<text x="568" y="330" fill="#bc4829" text-anchor="middle" font-size="30" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">Σ = 20</text>
+<text x="169" y="385" fill="#212522" text-anchor="middle" font-size="27" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">cleaned.xlsx</text>
+<text x="604" y="385" fill="#212522" text-anchor="middle" font-size="28">图表与汇总</text>
+</svg>

@@ -9,6 +9,8 @@ edited_article: true
 tags: ["Agent", "Skills"]
 series: "skills"
 series_order: 2
+plate: /img/posts/covers/row-order.svg
+plate_alt: "方格中保留原始行号。先删除第 5 行，再删除第 2 行，其余记录按原顺序留下。执行后还要核对内容和公式。"
 ---
 
 一个表格 Agent 连续把销售额放进透视表的行标签。把失败日志交给模型，让它重写操作手册，似乎就能解决问题。可是另一批相似失败来自工具升级：计划没有错，旧参数已经不再被接口接受。继续强化“正确放置销售额”的文字，对第二种失败没有帮助。

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>沿 B+ 树叶节点做范围查询</title>
+<desc>先定位第一个满足条件的键 13，再沿叶节点指针依次读取 17、20 和 23。遇到 26 时停止，右边界 24 不包含在结果内。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#eeeadd"/>
+<text x="400" y="67" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">13 ≤ k &lt; 24</text>
+<rect x="309" y="99" width="182" height="60" fill="#faf9f4" stroke="#212522" stroke-width="2"/>
+<path d="M400 99L400 159" fill="none" stroke="#212522" stroke-width="2"/>
+<text x="354" y="140" fill="#212522" text-anchor="middle" font-size="31" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">10</text>
+<text x="446" y="140" fill="#212522" text-anchor="middle" font-size="31" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">20</text>
+<path d="M312 159L150 267" fill="none" stroke="#62675f" stroke-width="1.7"/>
+<rect x="53" y="267" width="65" height="65" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="85" y="309" fill="#212522" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<rect x="118" y="267" width="65" height="65" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="150" y="309" fill="#212522" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<rect x="183" y="267" width="65" height="65" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="215" y="309" fill="#212522" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">7</text>
+<path d="M253 301L295 301" fill="none" stroke="#62675f" stroke-width="2.3"/>
+<path d="M282.58 307.46 282.58 294.54 295 301Z" fill="#62675f" stroke="none" stroke-width="0"/>
+<path d="M400 159L398 267" fill="none" stroke="#146c60" stroke-width="3"/>
+<path d="M393.54 256.58 406.46 256.58 400 269Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<rect x="301" y="267" width="65" height="65" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="333" y="309" fill="#212522" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">10</text>
+<rect x="366" y="267" width="65" height="65" fill="#146c60" stroke="#212522" stroke-width="1.8"/>
+<text x="398" y="309" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">13</text>
+<rect x="431" y="267" width="65" height="65" fill="#146c60" stroke="#212522" stroke-width="1.8"/>
+<text x="463" y="309" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">17</text>
+<path d="M501 301L543 301" fill="none" stroke="#146c60" stroke-width="2.3"/>
+<path d="M530.58 307.46 530.58 294.54 543 301Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<path d="M488 159L646 267" fill="none" stroke="#62675f" stroke-width="1.7"/>
+<rect x="549" y="267" width="65" height="65" fill="#146c60" stroke="#212522" stroke-width="1.8"/>
+<text x="581" y="309" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">20</text>
+<rect x="614" y="267" width="65" height="65" fill="#146c60" stroke="#212522" stroke-width="1.8"/>
+<text x="646" y="309" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">23</text>
+<rect x="679" y="267" width="65" height="65" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="711" y="309" fill="#212522" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">26</text>
+<path d="M398 368L648 368" fill="none" stroke="#bc4829" stroke-width="3"/>
+<path d="M633.92 375.85 633.92 360.15 649 368Z" fill="#bc4829" stroke="none" stroke-width="0"/>
+<circle cx="398" cy="368" r="6" fill="#bc4829"/>
+</svg>

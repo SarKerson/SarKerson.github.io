@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>用计数矩阵估算访问频率</title>
+<desc>同一个键经过四个哈希函数，各命中一个计数器。取 6、3、5、4 中的最小值 3 作为频率估计，用于比较候选键与被淘汰键。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#e4ebe5"/>
+<text x="76" y="232" fill="#212522" text-anchor="middle" font-size="68" font-family="Georgia,Times New Roman,serif" font-style="italic">k</text>
+<path d="M106 211 C152.5 211 152.5 108 199 108" fill="none" stroke="#146c60" stroke-width="2"/>
+<rect x="202" y="83" width="50" height="50" fill="#cbdad1"/>
+<rect x="257" y="83" width="50" height="50" fill="#146c60"/>
+<text x="282" y="118" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
+<rect x="312" y="83" width="50" height="50" fill="#cbdad1"/>
+<rect x="367" y="83" width="50" height="50" fill="#cbdad1"/>
+<rect x="422" y="83" width="50" height="50" fill="#cbdad1"/>
+<rect x="477" y="83" width="50" height="50" fill="#cbdad1"/>
+<path d="M530 108 C571.5 108 571.5 219 613 219" fill="none" stroke="#62675f" stroke-width="2"/>
+<path d="M106 211 C152.5 211 152.5 182 199 182" fill="none" stroke="#146c60" stroke-width="2"/>
+<rect x="202" y="157" width="50" height="50" fill="#cbdad1"/>
+<rect x="257" y="157" width="50" height="50" fill="#cbdad1"/>
+<rect x="312" y="157" width="50" height="50" fill="#cbdad1"/>
+<rect x="367" y="157" width="50" height="50" fill="#cbdad1"/>
+<rect x="422" y="157" width="50" height="50" fill="#bc4829"/>
+<text x="447" y="192" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<rect x="477" y="157" width="50" height="50" fill="#cbdad1"/>
+<path d="M530 182 C571.5 182 571.5 219 613 219" fill="none" stroke="#bc4829" stroke-width="2"/>
+<path d="M106 211 C152.5 211 152.5 256 199 256" fill="none" stroke="#146c60" stroke-width="2"/>
+<rect x="202" y="231" width="50" height="50" fill="#146c60"/>
+<text x="227" y="266" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">5</text>
+<rect x="257" y="231" width="50" height="50" fill="#cbdad1"/>
+<rect x="312" y="231" width="50" height="50" fill="#cbdad1"/>
+<rect x="367" y="231" width="50" height="50" fill="#cbdad1"/>
+<rect x="422" y="231" width="50" height="50" fill="#cbdad1"/>
+<rect x="477" y="231" width="50" height="50" fill="#cbdad1"/>
+<path d="M530 256 C571.5 256 571.5 219 613 219" fill="none" stroke="#62675f" stroke-width="2"/>
+<path d="M106 211 C152.5 211 152.5 330 199 330" fill="none" stroke="#146c60" stroke-width="2"/>
+<rect x="202" y="305" width="50" height="50" fill="#cbdad1"/>
+<rect x="257" y="305" width="50" height="50" fill="#cbdad1"/>
+<rect x="312" y="305" width="50" height="50" fill="#cbdad1"/>
+<rect x="367" y="305" width="50" height="50" fill="#146c60"/>
+<text x="392" y="340" fill="#faf9f4" text-anchor="middle" font-size="29" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<rect x="422" y="305" width="50" height="50" fill="#cbdad1"/>
+<rect x="477" y="305" width="50" height="50" fill="#cbdad1"/>
+<path d="M530 330 C571.5 330 571.5 219 613 219" fill="none" stroke="#62675f" stroke-width="2"/>
+<circle cx="619" cy="219" r="5" fill="#bc4829"/>
+<text x="688" y="191" fill="#62675f" text-anchor="middle" font-size="31" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">min</text>
+<text x="688" y="268" fill="#bc4829" text-anchor="middle" font-size="84" font-family="Georgia,Times New Roman,serif" font-style="italic">3</text>
+</svg>

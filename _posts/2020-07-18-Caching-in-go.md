@@ -7,9 +7,10 @@ author:     Eric.Y
 catalog: true
 tags:
     - golang
+title_anchor: 缓存设计go-缓存的实现与评测
+plate: /img/posts/covers/cache-shards.svg
+plate_alt: "示例将 20 个请求按键的哈希值分到四个环形缓冲区。每个分片独立加锁，落到同一分片的请求仍可能相互等待。"
 ---
-
-# 缓存设计：Go 缓存的实现与评测
 
 本文主要介绍 Go 生态下面比较有名的几个 Cache，剖析这些 Cache 实现的原理，并分析各自存在的不足之处。最后，介绍如何编写 Benchmark 来对比不同的 Cache，方便喜欢造轮子的同学进行测试。
 

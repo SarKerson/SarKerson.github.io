@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="876" viewBox="0 0 800 438" font-family="Helvetica Neue,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img">
+<title>二分搜索的左边界</title>
+<desc>从零开始编号。每轮比较橙色位置，若值大于或等于 4 就保留左半区和中点。最终区间收敛到下标 3，即第一个 4。</desc>
+<rect x="0" y="0" width="800" height="438" fill="#e7eaeb"/>
+<text x="60" y="66" fill="#212522" text-anchor="start" font-size="30">第一个 ≥ 4 的位置</text>
+<rect x="57" y="94" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="91" y="132" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<rect x="145" y="94" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="179" y="132" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<rect x="233" y="94" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="267" y="132" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<rect x="321" y="94" width="68" height="54" fill="#bc4829" stroke="#bc4829" stroke-width="1.8"/>
+<text x="355" y="132" fill="#faf9f4" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<rect x="409" y="94" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="443" y="132" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<rect x="497" y="94" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="531" y="132" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<rect x="585" y="94" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="619" y="132" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
+<rect x="673" y="94" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="707" y="132" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">9</text>
+<path d="M355 152L179 166" fill="none" stroke="#62675f" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="57" y="170" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="91" y="208" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
+<rect x="145" y="170" width="68" height="54" fill="#bc4829" stroke="#bc4829" stroke-width="1.8"/>
+<text x="179" y="208" fill="#faf9f4" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2</text>
+<rect x="233" y="170" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="267" y="208" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<rect x="321" y="170" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="355" y="208" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<circle cx="443" cy="197" r="4.5" fill="#b6b7a8"/>
+<circle cx="531" cy="197" r="4.5" fill="#b6b7a8"/>
+<circle cx="619" cy="197" r="4.5" fill="#b6b7a8"/>
+<circle cx="707" cy="197" r="4.5" fill="#b6b7a8"/>
+<path d="M179 228L267 242" fill="none" stroke="#62675f" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="91" cy="273" r="4.5" fill="#b6b7a8"/>
+<circle cx="179" cy="273" r="4.5" fill="#b6b7a8"/>
+<rect x="233" y="246" width="68" height="54" fill="#bc4829" stroke="#bc4829" stroke-width="1.8"/>
+<text x="267" y="284" fill="#faf9f4" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">3</text>
+<rect x="321" y="246" width="68" height="54" fill="#faf9f4" stroke="#212522" stroke-width="1.8"/>
+<text x="355" y="284" fill="#212522" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<circle cx="443" cy="273" r="4.5" fill="#b6b7a8"/>
+<circle cx="531" cy="273" r="4.5" fill="#b6b7a8"/>
+<circle cx="619" cy="273" r="4.5" fill="#b6b7a8"/>
+<circle cx="707" cy="273" r="4.5" fill="#b6b7a8"/>
+<path d="M267 304L355 318" fill="none" stroke="#62675f" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="321" y="322" width="68" height="54" fill="#146c60" stroke="#146c60" stroke-width="1.8"/>
+<text x="355" y="360" fill="#faf9f4" text-anchor="middle" font-size="33" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4</text>
+<path d="M494 349L402 349" fill="none" stroke="#146c60" stroke-width="2.6"/>
+<path d="M415.3 342.07 415.3 355.93 402 349Z" fill="#146c60" stroke="none" stroke-width="0"/>
+<text x="512" y="359" fill="#146c60" text-anchor="start" font-size="28">下标 3</text>
+</svg>
