@@ -23,7 +23,7 @@ tags: [光学乐谱识别, 计算机视觉, AutoResearch, WebAssembly]
 
 ## 一、从一个小节观察识别过程
 
-[简谱识别](/pages/jianpu/)的样谱取自 Vernon Duke 创作的《Autumn in New York》。我依据 [John Fries 编配版的公开预览](https://www.sheetmusicplus.com/en/product/autumn-in-new-york-22120017.html)，把开头两个小节的主旋律转写成首调数字简谱，保留原调与节奏，省略上方的和弦标记。这里只用这段短谱例分析图像识别。
+[简谱识别](/pages/jianpu/)的样谱取自 Vernon Duke 创作的《Autumn in New York》。我依据 [John Fries 编配版的公开预览](https://www.sheetmusicplus.com/en/product/autumn-in-new-york-22120017.html)，把全曲 32 小节的主旋律转写成首调数字简谱，保留原调与节奏，省略上方的和弦标记。在工具页点击「试用样谱」可识别完整的 8 行简谱。本文的像素坐标、遮挡实验和计时均使用[单独排版的前两小节](/pages/jianpu/sample.png)。
 
 第一小节的五个音依次是 A、G、F、D、C。以 F 为 1，前三个音写作 3、2、1，接下来两个音继续下行，写成下方带点的 6 和 5。漏掉这两个点，旋律就会在 1 之后突然向上跳。即使识别器把五个数字都读对了，唱出来仍然不对。
 
@@ -234,7 +234,7 @@ JPT/0.1; key=F; meter=4/4; tonic_octave=?
 
 这份谱例也暴露了识别器的局限。最初排版时，正文已经正确，堆叠的拍号却被读成问号。调整拍号字形和间距后，原识别器读出了 F 调和 4/4 拍。这个例子适合观察图元归属。它经过排版适配，不能作为对陌生字体的独立测试。
 
-[浏览器对照测试](https://github.com/SarKerson/SarKerson.github.io/blob/master/docs/jianpu/smoke.py)比较页面文本、下载文件和原生 Python 输出。对于《Autumn in New York》，测试还将结果与按参考谱写出的两个小节逐项核对，避免两个运行环境恰好犯同一个错误。
+[浏览器对照测试](https://github.com/SarKerson/SarKerson.github.io/blob/master/docs/jianpu/smoke.py)比较页面文本、下载文件和原生 Python 输出。对于《Autumn in New York》，测试还会逐项核对完整 32 小节的 JPT 和本文的两小节短例，避免两个运行环境恰好犯同一个错误。
 
 在 Linux 云端机器上，用 Chromium 156 访问本地构建的页面，连续试读这张 1600 × 500 像素的简谱。从点击到显示结果，首次用时 7.032 秒，包含联网加载与初始化；随后五次的中位数为 210 毫秒。首次耗时只有一次观测，网络和设备变化都会影响结果。
 
