@@ -7,8 +7,9 @@
   <title>简谱识别</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="/css/journal.css?v=2">
-  <link rel="stylesheet" href="styles.css?v=journal3">
-  <script src="app.js?v=autumn32" defer></script>
+  <link rel="stylesheet" href="styles.css?v=transpose1">
+  <script src="transpose.js?v=1" defer></script>
+  <script src="app.js?v=transpose1" defer></script>
 </head>
 <body>
   <nav class="journal-nav" aria-label="主导航">
@@ -25,7 +26,7 @@
     <section class="intro" aria-labelledby="page-title">
       <div class="intro-copy">
         <h1 id="page-title">简谱识别</h1>
-        <p>将单声部数字简谱转成可编辑的 JPT 谱文。逐行对照原图，核对音高和时值后下载。</p>
+        <p>将单声部数字简谱转成可编辑的 JPT 谱文。逐行对照原图，按需转调后下载。</p>
         <div class="intro-actions">
           <button type="button" id="upload-button" class="button primary">选择谱图</button>
           <span>或拖入 PNG / JPEG 图片，最大 15 MB</span>
@@ -93,6 +94,20 @@
               <div><dt>拍号</dt><dd id="score-meter">?</dd></div>
               <div><dt>谱行</dt><dd id="score-rows">0</dd></div>
             </dl>
+            <section id="transpose" aria-label="转调" hidden>
+              <div class="transpose-controls">
+                <label for="target-key">转调</label>
+                <select id="target-key" aria-label="目标调号"></select>
+                <div class="stepper">
+                  <button type="button" id="step-down" aria-label="降低半音">−</button>
+                  <output id="step-value">0 半音</output>
+                  <button type="button" id="step-up" aria-label="升高半音">+</button>
+                </div>
+                <button type="button" class="quiet-button" id="reset-key">还原</button>
+              </div>
+              <label><input type="checkbox" id="keep-key">保留原调号</label>
+              <span id="transpose-hint"></span>
+            </section>
             <p id="review-summary" class="review-summary" hidden></p>
             <div id="issue-section" class="issue-section" hidden>
               <h3>待核区域</h3>

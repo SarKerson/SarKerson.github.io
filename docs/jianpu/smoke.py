@@ -9,6 +9,50 @@ src = root.parent / 'jianpu-eval'
 sys.path.insert(0, str(src))
 from PIL import Image
 from web_app import DEFAULT_TRAINING, read_page, train_templates
+from protocol import parse, transpose
+
+
+def check_transposition(page, expected):
+    values = page.evaluate("""Array.from({length:25},
+        (_,i) => transposeReading(originalReading, i-12, false).body_jpt)""")
+    assert values == [transpose(expected, n) for n in range(-12, 13)]
+    assert page.evaluate("""[["#",7],["#",3],["b",1],["b",4]].map(([accidental,degree])=>{
+        const n = movePitch({accidental, degree, octave:0}, 0);
+        return [n.accidental, n.degree, n.octave];
+    })""") == [['', 1, 1], ['', 4, 0], ['', 7, -1], ['', 3, 0]]
+    page.select_option('#target-key', 'G')
+    assert page.inner_text('#jpt-text') == transpose(expected, 2)
+    page.check('#keep-key')
+    page.click('#step-down')
+    shifted = page.inner_text('#jpt-text')
+    source, changed = parse(expected), parse(shifted)
+    assert source.key == changed.key == 'F'
+
+    def pitch(e):
+        return 12 * e.octave + (0, 2, 4, 5, 7, 9, 11)[e.degree-1] + {'':0, '#':1, 'b':-1}[e.accidental]
+
+    for bar, out in zip(source.bars, changed.bars, strict=True):
+        for a, b in zip(bar, out, strict=True):
+            assert a.duration == b.duration
+            if not a.degree:
+                assert a == b
+            else:
+                assert b.degree and pitch(b) == pitch(a) + 1
+            if a.degree == 7 and not a.accidental:
+                assert (b.degree, b.octave, b.accidental) == (1, a.octave+1, '')
+    page.context.grant_permissions(['clipboard-read', 'clipboard-write'])
+    page.click('#copy-button')
+    page.wait_for_function('async text => await navigator.clipboard.readText() === text', arg=shifted)
+    with page.expect_download() as event:
+        page.click('#download-button')
+    assert event.value.path().read_text() == shifted
+    page.click('#view-toggle')
+    assert page.locator('.pitch-digit').first.inner_text() == '4'
+    assert page.locator('.pitch .octave.above').count() >= 2
+    page.click('#reset-key')
+    assert page.text_content('#jpt-text') == expected
+    print('Transposition, natural notes, preview, clipboard, download and reset passed')
+
 
 templates = train_templates(DEFAULT_TRAINING)
 with sync_playwright() as playwright:
@@ -52,6 +96,8 @@ with sync_playwright() as playwright:
         with page.expect_download() as event:
             page.click('#download-button')
         assert event.value.path().read_text() == expected
+        if example == "autumn.png":
+            check_transposition(page, expected)
         print(example, 'JPT matches native output')
     assert not posts, posts
     # The article replays measurements. Exercise both ways to explore the grid.
