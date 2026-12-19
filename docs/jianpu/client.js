@@ -37,6 +37,7 @@ function recognizeLocally(file, signal) {
 
 const targetKey = byId("target-key");
 const keepKey = byId("keep-key");
+const moveKey = byId("move-key");
 const displayKey = key => key.replace("b", "♭").replace("#", "♯");
 let originalReading;
 let steps = 0;
@@ -49,9 +50,10 @@ function startTransposition(reading) {
   steps = 0;
   const unknown = !jptKeys.includes(reading.header.key);
   targetKey.hidden = unknown;
-  keepKey.disabled = keepKey.checked = unknown;
+  keepKey.checked = true;
+  moveKey.disabled = unknown;
   targetKey.replaceChildren(...jptKeys.map(key => new Option(displayKey(key), key)));
-  showResult(transposeReading(reading, 0, false));
+  showResult(transposeReading(reading, 0, true));
   updateControls();
 }
 
@@ -61,10 +63,12 @@ function updateControls() {
   byId("step-value").textContent = (steps > 0 ? "+" : "") + steps + " 半音";
   byId("step-down").disabled = steps === -12;
   byId("step-up").disabled = steps === 12;
-  byId("reset-key").disabled = !steps && (!keepKey.checked || keepKey.disabled);
-  byId("transpose-hint").textContent = keepKey.disabled ? "调号未知，仅移动音符"
-    : keepKey.checked ? "按半音数改写数字和八度"
-    : "原调 " + displayKey(originalReading.header.key) + " · 数字不变";
+  byId("reset-key").disabled = !steps && keepKey.checked;
+  const source = displayKey(originalReading.header.key);
+  byId("score-key").textContent = steps && keyIndex >= 0 && targetKey.value !== originalReading.header.key
+    ? source + " → " + displayKey(targetKey.value) : source;
+  byId("transpose-hint").textContent = keyIndex < 0 ? "调号未知"
+    : "按 1 = " + displayKey(result.header.key) + " 记谱";
 }
 
 function applySteps(next) {
@@ -72,7 +76,6 @@ function applySteps(next) {
   steps = Math.max(-12, Math.min(12, next));
   result = transposeReading(originalReading, steps, keepKey.checked);
   if (steps) result.suffix = '-' + (steps > 0 ? 'up' : 'down') + Math.abs(steps) + (keepKey.checked ? '-fixed' : '');
-  byId("score-key").textContent = result.header.key;
   rowList.querySelectorAll(".notation").forEach((element, index) => {
     element.replaceWith(scorePreview(result.rows[index].notation));
   });
@@ -87,8 +90,8 @@ targetKey.addEventListener("change", () => {
 });
 byId("step-down").addEventListener("click", () => applySteps(steps - 1));
 byId("step-up").addEventListener("click", () => applySteps(steps + 1));
-keepKey.addEventListener("change", () => applySteps(steps));
+byId("transpose").querySelector(".notation-mode").addEventListener("change", () => applySteps(steps));
 byId("reset-key").addEventListener("click", () => {
-  keepKey.checked = keepKey.disabled;
+  keepKey.checked = true;
   applySteps(0);
 });

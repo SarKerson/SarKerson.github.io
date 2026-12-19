@@ -20,6 +20,13 @@ def check_transposition(page, expected):
         const n = movePitch({accidental, degree, octave:0}, 0);
         return [n.accidental, n.degree, n.octave];
     })""") == [['', 1, 1], ['', 4, 0], ['', 7, -1], ['', 3, 0]]
+    assert page.is_checked('#keep-key')
+    page.select_option('#target-key', 'A')
+    assert page.inner_text('#score-key') == 'F → A'
+    assert page.inner_text('#jpt-text').splitlines()[1].startswith('| #5@0:1/8 #4@0:1/8 3@0:1/8 #1@0:1/8 7@-1:1/2 |')
+    assert page.locator('.measure').first.locator('.pitch').all_text_contents() == ['♯5', '♯4', '3', '♯1', '•7']
+    page.check('#move-key')
+    assert page.inner_text('#jpt-text') == transpose(expected, 4)
     page.select_option('#target-key', 'G')
     assert page.inner_text('#jpt-text') == transpose(expected, 2)
     page.check('#keep-key')
@@ -50,6 +57,7 @@ def check_transposition(page, expected):
     assert page.locator('.pitch-digit').first.inner_text() == '4'
     assert page.locator('.pitch .octave.above').count() >= 2
     page.click('#reset-key')
+    assert page.is_checked('#keep-key')
     assert page.text_content('#jpt-text') == expected
     print('Transposition, natural notes, preview, clipboard, download and reset passed')
 
