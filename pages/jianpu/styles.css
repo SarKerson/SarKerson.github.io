@@ -212,6 +212,18 @@ p, h1, h2, h3, dl, dd, pre { margin: 0; }
   .workspace:has(.row-item:nth-child(5)) .panel { height: clamp(462px, 66vh, 780px); }
 }
 @media (max-width: 640px) {
-  .result-panel:has(.row-item:nth-child(5)) .result-body { flex: auto; max-height: 40vh; overflow: auto; }
+  .result-panel:has(.row-item:nth-child(5)) .result-body { flex: auto; max-height: clamp(350px, 52vh, 580px); overflow: auto; }
   .result-panel:has(.row-item:nth-child(5)) .result-view-header { position: sticky; top: 0; z-index: 2; background: var(--paper); }
 }
+
+#transpose { padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+.transpose-controls, .stepper { display: flex; align-items: center; }
+.transpose-controls { flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.transpose-controls select, .stepper { border: 1px solid var(--border); background: var(--page); border-radius: 6px; color: inherit; }
+.transpose-controls select { font: inherit; height: 36px; min-width: 54px; padding: 0 4px; }
+.stepper button { border: 0; background: transparent; width: 32px; height: 34px; font-size: 18px; }
+.stepper output { min-width: 56px; text-align: center; font-variant-numeric: tabular-nums; }
+#reset-key { margin-left: auto; font-size: 13px; }
+#keep-key { margin: 0 5px 2px 0; vertical-align: middle; accent-color: var(--ink); }
+#transpose-hint { margin-left: 6px; font-size: 12px; color: var(--muted); }
+@media(max-width: 360px) { .transpose-controls { gap: 3px; } .stepper button { width: 28px; } }
