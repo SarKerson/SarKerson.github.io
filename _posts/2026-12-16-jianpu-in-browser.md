@@ -27,9 +27,10 @@ tags: [光学乐谱识别, 计算机视觉, AutoResearch, WebAssembly]
 
 第一小节的五个音依次是 A、G、F、D、C。以 F 为 1，前三个音写作 3、2、1，接下来两个音继续下行，写成下方带点的 6 和 5。漏掉这两个点，旋律就会在 1 之后突然向上跳。即使识别器把五个数字都读对了，唱出来仍然不对。
 
-<iframe src="/pages/jianpu/measure.html?v=trace4" title="交互图一，查看 Autumn in New York 第一小节的数字、减时线、八度点与延音线" width="100%" height="330" style="display:block;border:0;margin:24px 0 8px"></iframe>
-
-*图 1　第一小节的识别轨迹。点击上方四个选项切换证据。后文所有原理图均可点击放大。框线取自普通模式的实际输出，为便于阅读向外扩展了一个像素。[单独打开图例](/pages/jianpu/measure.html)*
+<figure class="research-figure" id="figure-1">
+<iframe src="/pages/jianpu/measure.html?v=trace4" title="交互图一，查看 Autumn in New York 第一小节的数字、减时线、八度点与延音线" width="100%" height="330" style="display:block;border:0"></iframe>
+<figcaption><span class="figure-label">图 1　第一小节的识别轨迹</span>点击上方四个选项切换证据。后文所有原理图均可点击放大。框线取自普通模式的实际输出，为便于阅读向外扩展了一个像素。<a href="/pages/jianpu/measure.html">单独打开图例</a></figcaption>
+</figure>
 
 封面实验只移动第四个音下方那枚 9 × 9 像素的点。以原图左上角为原点，点中心的横坐标从 354 到 502，纵坐标从 296 到 448，每次移动 4 像素。38 × 39 个位置中，232 个与已有深色笔画重叠，对余下的 **1,250 个位置**，我分别让网页版的识别引擎重读整页。每次只记录第四个音的结果。
 
