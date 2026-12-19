@@ -6,8 +6,8 @@
  * Register service worker.
  * ========================================================== */
 
-const PRECACHE = 'precache-20261217g';
-const RUNTIME = 'runtime-20261217g';
+const PRECACHE = 'precache-20261220a';
+const RUNTIME = 'runtime-20261220a';
 const HOSTNAME_WHITELIST = [
   self.location.hostname,
   "huangxuan.me",
@@ -112,6 +112,8 @@ self.addEventListener('activate',  event => {
  */
 self.addEventListener('fetch', event => {
   const requestUrl = new URL(event.request.url);
+  // Stilltime has its own scoped worker; never serve stale blog-cache copies of its assets.
+  if (requestUrl.origin === self.location.origin && requestUrl.pathname.startsWith("/pages/focus/")) return;
   const retiredArticlePaths = ["/2026/06/27/learning-skills/", "/2026/07/22/skill-evidence/", "/2026/08/17/skill-library-governance/", "/2026/09/11/skill-runtime/", "/2026/10/07/indie-development/"];
   if (requestUrl.origin === self.location.origin && retiredArticlePaths.includes(requestUrl.pathname.replace(/\/?$/, "/"))) {
     event.respondWith(fetch(event.request, {cache: "no-store"}));

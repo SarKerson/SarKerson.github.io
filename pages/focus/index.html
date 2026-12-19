@@ -1,85 +1,160 @@
----
-layout: null
-hide-in-nav: true
-permalink: /pages/focus/
----
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer"><title>夜窗 · 番茄钟</title>
-<style>
-:root{color-scheme:dark;font:16px system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;min-height:100dvh;color:#fff;background:#242333;isolation:isolate}body:before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(#161a31aa,#1d183342 56%,#11121caa),var(--scene) center 53%/cover no-repeat,var(--sky) center/cover no-repeat}body:after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 24%,#17182677 24.2%,transparent 25%,transparent 81%,#10112299 81.2%,transparent 82%),repeating-linear-gradient(102deg,transparent 0 70px,#d3c7ef19 71px 72px,transparent 73px 95px);pointer-events:none}.bar{display:flex;justify-content:space-between;align-items:center;padding:24px 5vw;gap:1rem}.bar a{color:inherit;text-decoration:none}.clock{text-align:center;font-weight:300;letter-spacing:.07em;font-size:clamp(30px,5vw,54px);margin:-5px 0 26px}.clock small{display:block;font-size:12px;letter-spacing:.23em;margin-top:5px}.grid{display:grid;grid-template-columns:1fr minmax(300px,600px) 1fr;gap:24px;align-items:start;padding:0 4vw 35px}.glass{background:#252431aa;backdrop-filter:blur(16px);border:1px solid #fff3;border-radius:24px;box-shadow:0 24px 85px #0b08194f}.timer{grid-column:2;text-align:center;padding:24px clamp(16px,4vw,38px)}.today{max-width:250px;margin-top:36px;padding:17px}.tabs{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}.tabs button[aria-pressed=true]{background:#b3aac45c}.ring{margin:23px auto;display:grid;place-items:center;width:min(73vw,310px);aspect-ratio:1;position:relative}.ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}circle{fill:none;stroke:#ffffff30;stroke-width:2.2}#arc{stroke:#e1d9fb;stroke-linecap:round}.kind{letter-spacing:.24em;font-size:.75rem}#remaining{font-size:clamp(54px,10vw,79px);font-weight:350;font-variant-numeric:tabular-nums;line-height:1.12}.buttons,.progress{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}.progress{margin-top:24px;padding:15px 0 2px;border-top:1px solid #fff3}.dots{display:flex;gap:7px}.dots i{width:10px;height:10px;border:1px solid #fff7;border-radius:100%}.dots i.on{background:#e2dcfc}button,input{font:inherit;color:inherit}button{border:1px solid #fff3;border-radius:22px;background:#ffffff16;padding:8px 13px;cursor:pointer}button.primary{background:#e6def5;color:#252034;font-weight:700;min-width:92px}button:hover{filter:brightness(1.15)}:focus-visible{outline:2px solid #f1c6ff;outline-offset:3px}summary{cursor:pointer}input:not([type=checkbox]){min-width:0;width:100%;border:1px solid #fff4;border-radius:7px;background:#292539;padding:7px}.today ul{padding:0;list-style:none}.task{display:flex;align-items:baseline;gap:8px}.task label{flex:1;overflow-wrap:anywhere}.task button{font-size:12px;padding:2px 7px}dialog{max-width:min(93vw,430px);border:1px solid #fff3;background:#252235;color:white;border-radius:18px;padding:22px}dialog::backdrop{background:#080614ac}dialog form{display:grid;gap:12px}dialog label{display:grid;gap:4px}#status{min-height:1.3em;font-size:.85rem}.hint{color:#ede2fa;font-size:.78rem}@media(max-width:1060px){.grid{max-width:670px;margin:auto;display:block}.today{margin-top:16px;max-width:none}}@media(max-width:520px){.bar{padding:15px 4vw;font-size:13px}.clock{margin-bottom:16px}.timer{padding:17px 12px}.ring{width:min(69vw,270px);margin:16px auto}}
-</style>
-<header class="bar"><a href="{{ '/tools.html' | relative_url }}">← 工具</a><div><button id="config">设置</button> <button id="full">全屏</button></div></header>
-<div class="clock"><time id="clock"></time><small id="date"></small></div>
-<main class="grid"><section class="timer glass" aria-label="番茄钟">
-<div class="tabs"><button data-mode="0">专注</button><button data-mode="1">短休</button><button data-mode="2">长休</button></div>
-<div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle id="arc" cx="50" cy="50" r="47" pathLength="100"/></svg><div><div id="kind" class="kind"></div><div id="remaining" role="timer" aria-live="off"></div></div></div>
-<div class="buttons"><button id="reset">重置</button><button class="primary" id="toggle">开始</button><button id="music" aria-pressed="false">播放音乐</button></div>
-<div class="progress"><span>番茄</span><span class="dots" aria-hidden="true"></span> <span id="count"></span></div>
-<div id="status" role="status"></div>
-</section><aside class="today glass"><details id="today"><summary>今日待办</summary><ul id="tasks"></ul><form id="new-task"><input id="entry" aria-label="新增待办" placeholder="写下下一件事" maxlength="100" required><button>添加</button></form></details></aside></main>
-<dialog id="settings"><form id="prefs"><strong>夜窗设置</strong><label>背景网址（HTTPS，留空恢复默认）<input name="background" type="url"></label><label>音乐网址（HTTPS，留空使用默认复古爵士）<input name="audio" type="url"></label><label>音量<input name="volume" type="range" min="0" max="1" step=".05"></label><div><button value="save">保存</button> <button type="button" id="close">取消</button></div><small>自订网址会向相应网站发送请求；背景在页面打开时载入，自订音乐仅在点击播放后载入。</small><small>默认音乐：<a href="https://commons.wikimedia.org/wiki/File:Cool_Vibes_(ISRC_USUAN1100863).mp3" rel="noreferrer">Cool Vibes · Kevin MacLeod</a> · <a href="https://creativecommons.org/licenses/by/3.0/" rel="noreferrer">CC BY 3.0</a>（压缩转码）</small><small id="config-status" role="status"></small></form></dialog>
-<audio id="audio" loop preload="none"></audio>
-<script>
-'use strict';
-const $=s=>document.querySelector(s), modes=[['专注',25],['短休',5],['长休',15]], total=i=>modes[i][1]*60e3, key='eric-focus-v1';
-function load(){try{return JSON.parse(localStorage.getItem(key))||{}}catch{return {}}}
-const saved=load(), p={background:'',audio:'',volume:.35,...saved.prefs};
-const defaultState=i=>({mode:i,end:null,left:total(i)});
-let st=saved.timer&&modes[saved.timer.mode]&&Number.isFinite(saved.timer.left)?saved.timer:defaultState(0);
-let count=Number.isSafeInteger(saved.count)?Math.max(0,saved.count):0,tasks=Array.isArray(saved.tasks)?saved.tasks:[], audioRun=0, playing=false, slotDay=saved.slotDay;
-let bundled=null,bundling=null;
-const status=$('#status'), clip=$('#audio'), dateKey=()=>new Date().toLocaleDateString('en-CA');
-function syncTasks(){if(slotDay!==dateKey()){tasks=[];slotDay=dateKey();persist();renderTasks()}}
-let last=JSON.stringify({prefs:p,timer:st,count,tasks,slotDay});
-function persist(){try{const current={prefs:p,timer:st,count,tasks,slotDay},before=JSON.parse(last),joined=load();for(const k of Object.keys(current))if(JSON.stringify(current[k])!==JSON.stringify(before[k]))joined[k]=current[k];localStorage.setItem(key,JSON.stringify(joined));last=JSON.stringify(current)}catch{}}
-window.addEventListener('storage',e=>{if(e.key!==key||!e.newValue)return;const v=load();if(v.prefs){if(p.audio!==v.prefs.audio){stop();clip.removeAttribute('src');clip.load()}Object.assign(p,v.prefs);apply()}if(v.timer&&modes[v.timer.mode])st=v.timer;if(Number.isSafeInteger(v.count))count=v.count;if(Array.isArray(v.tasks))tasks=v.tasks;if(v.slotDay)slotDay=v.slotDay;last=JSON.stringify({prefs:p,timer:st,count,tasks,slotDay});renderTasks();draw()});
-function draw(){
- const now=new Date(), left=Math.max(0,st.end===null?st.left:st.end-now);
- if(st.end!==null&&left===0){const durable=load();if(durable.timer&&modes[durable.timer.mode]&&(durable.timer.end!==st.end||durable.timer.mode!==st.mode)){st=durable.timer;count=Number.isSafeInteger(durable.count)?durable.count:count;last=JSON.stringify({...JSON.parse(last),timer:st,count});draw();return}const i=st.mode;if(i===0)count++;st=defaultState(i===0?(count%4===0?2:1):0);persist();status.textContent=modes[i][0]+'结束，可开始'+modes[st.mode][0]+'。';draw();return}
- let secs=Math.ceil(left/1000);$('#remaining').textContent=String(Math.floor(secs/60)).padStart(2,'0')+':'+String(secs%60).padStart(2,'0');
- $('#arc').style.strokeDasharray=Math.min(100,left/total(st.mode)*100)+' 100';
- $('#kind').textContent=modes[st.mode][0];$('#toggle').textContent=st.end===null?'开始':'暂停';$('#count').textContent=(count===0?0:count%4||4)+' / 4';
- document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.mode===st.mode));
- document.querySelectorAll('.dots i').forEach((b,i)=>b.classList.toggle('on',i<(count===0?0:count%4||4)));
- $('#clock').textContent=now.toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'});$('#date').textContent=now.toLocaleDateString('zh-CN',{month:'long',day:'numeric',weekday:'long'});syncTasks();
-}
-function toggle(){draw();if(st.end!==null){st.left=Math.max(0,st.end-Date.now());st.end=null}else st.end=Date.now()+st.left;status.textContent='';persist();draw()}
-$('#toggle').onclick=toggle;
-function switchMode(i){st=defaultState(i);status.textContent='';persist();draw()}
-$('#reset').onclick=()=>switchMode(st.mode);
-document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{if(+b.dataset.mode!==st.mode)switchMode(+b.dataset.mode)});
-document.addEventListener('keydown',e=>{if(e.code==='Space'&&e.target===document.body&&!$('#settings').open){e.preventDefault();toggle()}});
-document.addEventListener('visibilitychange',draw);window.addEventListener('pageshow',draw);
-$('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{status.textContent='当前浏览器不支持全屏。'}};
-function renderTasks(){const ul=$('#tasks');ul.replaceChildren();tasks.forEach((item,i)=>{const li=document.createElement('li'),label=document.createElement('label'), check=document.createElement('input'),remove=document.createElement('button');li.className='task';check.type='checkbox';check.checked=item.done;check.onchange=()=>{item.done=check.checked;persist()};label.append(check,document.createTextNode(item.name));remove.type='button';remove.textContent='×';remove.setAttribute('aria-label','删除 '+item.name);remove.onclick=()=>{tasks.splice(i,1);persist();renderTasks()};li.append(label,remove);ul.append(li)})}
-$('#new-task').onsubmit=e=>{e.preventDefault();let name=$('#entry').value.trim();if(name&&tasks.length<20){tasks.push({name,done:false});persist();renderTasks();$('#entry').value=''}};
-function https(s){if(!s)return '';const u=new URL(s);if(u.protocol!=='https:'||u.username||u.password)throw Error();return u.href}
-function apply(){document.body.style.setProperty('--scene',p.background?'url('+JSON.stringify(p.background)+')':'none');clip.volume=p.volume}
-function prepareDefault(){if(bundled||bundling||p.audio||typeof fetch!=='function')return;bundling=fetch('./cool-vibes.mp3',{credentials:'same-origin'}).then(r=>{if(!r.ok||!r.headers.get('Content-Type')?.includes('audio/'))throw Error();return r.blob()}).then(blob=>{bundled=URL.createObjectURL(blob)}).catch(()=>{}).finally(()=>{bundling=null});}
-if(typeof requestIdleCallback==='function')requestIdleCallback(prepareDefault,{timeout:2500});else setTimeout(prepareDefault,1200);
-function onSound(flag){playing=flag;$('#music').textContent=flag?'暂停音乐':'播放音乐';$('#music').setAttribute('aria-pressed',flag)}
-function stop(){audioRun++;clip.pause();onSound(false)}
-clip.addEventListener('error',()=>{if(playing){stop();status.textContent='音乐无法播放，计时不受影响。'}});
-async function play(){
- const run=++audioRun;
- try{
- if(!clip.getAttribute('src'))clip.src=p.audio||bundled||'./cool-vibes.mp3';await clip.play();if(run===audioRun)onSound(true);
-
- }catch{if(run===audioRun){stop();if(!p.audio){clip.removeAttribute('src');clip.load();prepareDefault()}status.textContent='音乐无法播放，可再次尝试；计时不受影响。'}}
-}
-$('#music').onclick=()=>{if(playing||!clip.paused){stop();return}play()};
-const form=$('#prefs'), dlg=$('#settings');
-$('#config').onclick=()=>{['background','audio','volume'].forEach(k=>form.elements[k].value=p[k]);$('#config-status').textContent='';dlg.showModal()};
-$('#close').onclick=()=>dlg.close();
-form.onsubmit=e=>{e.preventDefault();try{const next={background:https(form.elements.background.value.trim()),audio:https(form.elements.audio.value.trim()),volume:+form.elements.volume.value};if(next.audio!==p.audio){stop();clip.removeAttribute('src');clip.load()}Object.assign(p,next);apply();prepareDefault();persist();dlg.close()}catch{$('#config-status').textContent='请输入不带账号密码的 HTTPS 网址。'}};
-</script>
-<script>
-// Original full-frame procedural vector, generated once; no network.
-let seed=42;const n=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/2**32};
-let sky='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900"><defs><linearGradient id="d" x2="0" y2="1"><stop stop-color="#192841"/><stop offset=".45" stop-color="#3c4660"/><stop offset=".74" stop-color="#ba706b"/><stop offset="1" stop-color="#302734"/></linearGradient><radialGradient id="l"><stop stop-color="#ffad61" stop-opacity=".83"/><stop offset="1" stop-color="#e26d3a" stop-opacity="0"/></radialGradient></defs><path fill="url(#d)" d="M0 0h1600v900H0z"/>';
-for(let j=0;j<2;j++)for(let x=0;x<1600;){let w=15+n()*43,h=45+n()*160,y=710-h+j*50;sky+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+(900-y)+'" fill="'+(j?'#202334':'#303244')+'"/>';for(let a=x+5;a<x+w-3;a+=9) for(let b=y+7;b<760;b+=12)if(n()<.19)sky+='<rect x="'+a+'" y="'+b+'" width="2" height="4" fill="#f8a66d" opacity="'+(.17+n()*.5)+'"/>';x+=w+3}
-for(let i=0;i<460;i++){const x=n()*1600,y=n()*900;sky+='<path d="M'+x+' '+y+'l-1 '+(3+n()*11)+'" stroke="#dacfe5" opacity="'+(.03+n()*.15)+'"/>'}
-sky+='<path d="M0 768L460 817 567 900H0z" fill="#2c1d26"/><ellipse cx="125" cy="774" rx="255" ry="166" fill="url(#l)"/><path d="M28 638q45-94 159 0zm82 0h6v126h-6z" fill="#241e28"/><ellipse cx="108" cy="640" rx="78" ry="4" fill="#ffbf8e"/><path d="M252 775h54l-5 43h-43z" fill="#201d25"/><path d="M306 782q28-1 10 21h-12" fill="none" stroke="#201d25" stroke-width="7"/></svg>';
-document.body.style.setProperty('--sky','url("data:image/svg+xml,'+encodeURIComponent(sky)+'")');
-$('.dots').innerHTML='<i></i><i></i><i></i><i></i>';$('#today').open=matchMedia('(min-width:1061px)').matches;apply();renderTasks();draw();setInterval(draw,250);
-</script></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#253438">
+<meta name="referrer" content="no-referrer">
+<title>Focus</title>
+<link rel="icon" href="./assets/icon.png">
+<link rel="apple-touch-icon" href="./assets/icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./extras.css">
+<link rel="stylesheet" href="./blog.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<img class="landscape" id="landscape" src="./assets/night-window.svg" alt="">
+<div class="edge-shade" aria-hidden="true"></div>
+<header class="chrome">
+  <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Focus <a class="tools-home" href="../../tools/">工具箱</a></div>
+  <nav aria-label="计时工具"><button class="tool blog-tasks" id="today-button" title="今日待办" aria-label="今日待办">☷</button>
+    <button class="tool" id="weekly" title="Weekly" aria-label="Weekly" hidden><svg viewBox="0 0 24 24"><path d="m3 6 2 2 4-5M12 6h9M3 16l2 2 4-5m3 3h9"/></svg></button>
+    <button class="tool" id="music-button" title="Music" aria-label="Music"><svg viewBox="0 0 24 24"><path d="M9 17V6l12-3v12M9 10l12-3"/><ellipse cx="6" cy="17" rx="3" ry="2.5"/><ellipse cx="18" cy="15" rx="3" ry="2.5"/></svg></button>
+    <button class="tool" id="sound" aria-label="Mute chime" title="Mute chime"><i data-icon="sound"></i></button>
+    <button class="tool" id="settings" aria-label="Timer settings" title="Timer settings"><i data-icon="settings"></i></button>
+    <span class="tool-divider"></span>
+    <button class="tool" id="expand" aria-label="Enter fullscreen" title="Enter fullscreen (F)"><i data-icon="expand"></i></button>
+  </nav>
+</header>
+<main class="clock">
+  <svg class="session-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle id="session-arc" cx="50" cy="50" r="47" pathLength="100"/></svg>
+  <div class="phase adaptive" id="phase"><span class="phase-light"></span><span id="phase-name">Focus</span></div>
+  <div class="digits adaptive" id="time" role="timer" aria-live="off" aria-label="Time remaining">25:00</div>
+  <div id="task-name" class="adaptive" hidden></div>
+  <div class="actions chrome">
+    <button class="primary" id="toggle"><i data-icon="play"></i><span>Start focus</span></button>
+    <button class="reset" id="reset" title="Restart this session" aria-label="Restart this session" hidden><i data-icon="reset"></i></button>
+  </div>
+</main>
+<footer class="chrome">
+  <div class="cycle"><div class="ticks" aria-hidden="true"><b></b><b></b><b></b><b></b></div><span id="cycle-label">Session 1 of 4</span></div>
+  <button class="scenery" id="scenery" title="切换图库背景"><i data-icon="photo"></i><span id="scenery-name">雨夜窗景</span><i data-icon="chevron"></i></button>
+</footer>
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="panel-head"><h1 id="panel-title">图库</h1><button class="close" id="close" aria-label="Close"><i data-icon="close"></i></button></div>
+  <section id="gallery">
+    <details id="look">
+      <summary>Clock appearance</summary>
+      <label>Typeface <select id="font">
+        <option value="inter">Minimal · Inter</option>
+        <option value="eb-garamond">Classic · EB Garamond</option>
+        <option value="cormorant-garamond">Elegant · Cormorant</option>
+        <option value="space-grotesk">Modern · Space Grotesk</option>
+        <option value="jetbrains-mono">Mono · JetBrains Mono</option>
+      </select></label>
+      <label>Size <input id="size" type="range" min="70" max="125" step="5"></label>
+      <label>Weight <input id="weight" type="range" min="400" max="700" step="50"></label>
+      <div class="row"><button class="chip" id="auto">Auto</button><div id="palette"></div>
+        <input id="color" aria-label="Custom color" type="color"></div>
+      <button class="link" id="restore">Restore defaults</button>
+      <p class="hint">Saved for this backdrop</p>
+    </details>
+    <h2>内置图库</h2>
+    <div class="presets"  role="group" aria-label="Built-in backdrops">
+      <button class="preset" data-backdrop="./assets/night-window.svg" aria-pressed="true"><img src="./assets/night-window.svg" alt="" loading="lazy"><span>雨夜窗景</span></button>
+      <button class="preset" data-backdrop="./assets/green-valley.webp" aria-pressed="false"><img src="./assets/green-valley.webp" alt="" loading="lazy"><span>绿谷深处</span></button>
+      <button class="preset" data-backdrop="./assets/palm-dusk.webp" aria-pressed="false"><img src="./assets/palm-dusk.webp" alt="" loading="lazy"><span>椰影暮海</span></button>
+      <button class="preset" data-backdrop="./assets/golden-larches.webp" aria-pressed="false"><img src="./assets/golden-larches.webp" alt="" loading="lazy"><span>针叶林里的秋金</span></button>
+      <button class="preset" data-backdrop="./assets/misty-forest.webp" aria-pressed="false"><img src="./assets/misty-forest.webp" alt="" loading="lazy"><span>雾落山林</span></button>
+    </div>
+    <p class="hint">照片来源：<a href="https://www.pexels.com/photo/38757799/" rel="noreferrer">zkadoshi</a> · <a href="https://www.pexels.com/photo/9149280/" rel="noreferrer">Asad Photo Maldives</a> · <a href="https://www.pexels.com/photo/40717376/" rel="noreferrer">Franco Sulli</a> · <a href="https://www.pexels.com/photo/34169628/" rel="noreferrer">raulling</a>（<a href="https://www.pexels.com/license/" rel="noreferrer">Pexels License</a>）</p>
+    <h2>我的照片</h2>
+    <div class="presets" id="personal"></div>
+    <button class="upload"  id="choose"><i data-icon="upload"></i>Add photos</button>
+    <p class="hint">Drop a JPG, PNG, or WebP here. Your photo stays on this device.</p>
+    <input type="file" id="photo-file" multiple accept="image/jpeg,image/png,image/webp" hidden>
+    <label>Next photo after focus <input type="checkbox" id="rotate"></label>
+  </section>
+  <form id="preferences" hidden>
+    <fieldset><legend>Session lengths</legend>
+      <label>Focus <span><input name="focus" type="number" min="1" max="180" required inputmode="numeric"> min</span></label>
+      <label>Short break <span><input name="short" type="number" min="1" max="180" required inputmode="numeric"> min</span></label>
+      <label>Long break <span><input name="long" type="number" min="1" max="180" required inputmode="numeric"> min</span></label>
+    </fieldset>
+    <p class="hint">A long break follows every fourth focus session.</p>
+    <button class="save" type="submit">Save settings</button>
+  </form>
+  <p class="error" id="panel-error" role="alert"></p>
+</dialog>
+<dialog id="music" aria-labelledby="music-title">
+  <div class="panel-head"><h1 id="music-title">Music</h1><button class="close" aria-label="Close music" data-icon="close"></button></div>
+  <p class="error" id="music-error" role="alert"></p>
+  <div class="row"><button type="button" class="chip" id="jazz">播放《Cool Vibes》</button><input id="jazz-volume" aria-label="背景音乐音量" type="range" min="0" max="1" step=".05"></div>
+  <button type="button" class="chip" id="legacy-music" hidden>播放原来的背景音乐</button>
+  <p class="hint"><a href="https://commons.wikimedia.org/wiki/File:Cool_Vibes_(ISRC_USUAN1100863).mp3" rel="noreferrer">Kevin MacLeod · Cool Vibes</a> · <a href="https://creativecommons.org/licenses/by/3.0/" rel="noreferrer">CC BY 3.0</a>（压缩转码）</p>
+  <div id="library-controls" hidden>
+    <label>Playlist <select id="playlists"></select></label>
+    <div id="local-player">
+      <audio id="audio" controls preload="metadata"></audio>
+      <div class="row">
+        <button class="chip" id="previous-track" aria-label="Previous track">⏮</button>
+        <select id="repeat" aria-label="Playback mode"><option value="all">Repeat all</option><option value="one">Repeat one</option><option value="once">Play once</option></select>
+        <button class="chip" id="next-track" aria-label="Next track">⏭</button>
+      </div>
+      <ol id="tracks"></ol>
+      <button class="link" id="append-tracks">+ Add tracks</button>
+    </div>
+    <div id="online-player" hidden>
+      <div class="row"><button class="chip" id="load-player">Open player ↗</button><button id="stop-player" class="link">Stop</button>
+        <button class="link" id="external">Open NetEase ↗</button></div>
+      <p class="hint">Use the official player window to play or pause. Availability and repeat depend on NetEase.</p>
+    </div>
+    <button class="link" id="remove-playlist">Delete playlist</button>
+  </div>
+  <details id="new-list" open>
+    <summary>New playlist</summary>
+    <input id="list-name" placeholder="Playlist name (optional)" aria-label="Playlist name" maxlength="80">
+    <button class="save" id="import-tracks">Import local music</button>
+    <input hidden multiple type="file" id="audio-files" accept="audio/*,.m3u,.m3u8,.flac,.opus,.m4a">
+    <p class="hint">Select or drop audio files, optionally with an M3U playlist. Saved on this device. Encrypted NCM files are unsupported.</p>
+    <form id="netease">
+      <label for="share">网易云音乐 · NetEase Cloud Music</label>
+      <input id="share" required placeholder="Playlist URL or ID" maxlength="2048">
+      <button class="save" type="submit">Add NetEase playlist</button>
+      <p class="hint">Saves a link to the official online player. Use a full music.163.com playlist link or numeric ID.</p>
+    </form>
+  </details>
+</dialog>
+<dialog id="today-panel" aria-label="今日待办">
+  <div class="panel-head"><h1>今日待办</h1><button id="today-close" class="close" aria-label="关闭今日待办">×</button></div>
+  <ul id="today-items" class="today-items"></ul>
+  <form id="today-form" class="row"><input id="today-input" maxlength="100" required aria-label="新增待办" placeholder="写下下一件事"><button class="chip" type="submit">添加</button></form>
+  <p class="hint">待办保存在当前浏览器。<a href="./legacy.html">查看旧版夜窗</a></p>
+</dialog>
+<dialog id="board" aria-label="Weekly tasks">
+  <div class="panel-head"><h1>Weekly</h1><button class="close" aria-label="Close weekly" data-icon="close"></button></div>
+  <div class="row"><button class="chip" id="prev" aria-label="Previous week">‹</button>
+    <button class="link" id="week" title="Return to current week"></button>
+    <button class="chip" id="next" aria-label="Next week">›</button></div>
+  <p id="theme"></p>
+  <form id="capture">
+    <input id="idea" placeholder="Capture a thought…" aria-label="New task" maxlength="500" required>
+    <div class="row"><input type="date" aria-label="Due date" id="due"><button class="chip" type="submit">+ Inbox</button></div>
+    <p class="hint">Saved to the current week · Ctrl / ⌘ K</p>
+  </form>
+  <p class="error" id="problem" role="alert"></p>
+  <div id="pending"></div>
+  <div id="tasks"></div>
+  <div id="stats"></div>
+  <label>Show task on clock<input id="show-task" type="checkbox" checked></label>
+  <button class="link" id="clear-task">Focus without a task</button>
+  <div class="row"><button class="link" id="open-note">Open Weekly ↗</button>
+    <button class="link" id="refresh">Refresh</button></div>
+  <button class="save" id="vault">Choose Obsidian vault</button>
+  <p class="hint" id="vault-hint"></p>
+</dialog>
+<p id="notice"  class="notice" role="status"></p>
+</body>
+</html>
