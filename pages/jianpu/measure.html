@@ -4,49 +4,73 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>《Autumn in New York》第一小节的图元归属</title>
 <style>
-*{box-sizing:border-box}body{margin:0;padding:10px 4% 15px;background:#f3f1e9;color:#22221f;font:15px/1.55 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;padding:6px 4% 18px;background:#f3f1e9;color:#22221f;font:14px/1.65 -apple-system,system-ui,sans-serif}
 nav{display:flex;border-bottom:1px solid #c9c6b9}button{flex:1;padding:10px 0;border:none;border-bottom:2px solid transparent;background:none;color:#66655c;cursor:pointer;font:inherit}
 button[aria-pressed=true]{color:#a4391f;border-color:currentColor}
-svg{display:block;width:100%;height:clamp(94px,23vw,144px);margin:10px auto;mix-blend-mode:multiply}
+svg{display:block;width:100%;max-width:630px;height:auto;margin:6px auto 14px;mix-blend-mode:multiply}
 #boxes rect{stroke:#16685f;stroke-width:3;fill:#16685f;fill-opacity:.1}
 #boxes .mark{stroke:#bd4326;fill:#bd4326;fill-opacity:.18}
-p{margin:10px 0 0}code{display:block;font:clamp(12px,3vw,17px)/1.6 monospace;white-space:pre;text-align:center}
+#details{display:grid}
+#details p{grid-area:1/1;visibility:hidden}
+#details p.current{visibility:visible}
+p{margin:0;color:#474740;text-wrap:pretty}
+#labels{text-anchor:middle;font:500 19px system-ui;fill:#16685f}
+@media(max-width:520px){#labels{font-size:28px}p,button{font-size:13px}}
+@media(max-width:360px){#labels{font-size:32px}}
 </style>
 <nav aria-label="查看图元及其归属">
 <button aria-pressed="true">数字</button><button aria-pressed="false">减时线</button><button aria-pressed="false">八度点</button><button aria-pressed="false">小节</button>
 </nav>
-<svg viewBox="40 278 760 180" role="img" aria-label="第一小节为 3、2、1、低音 6 和低音 5。框线随所选步骤变化。">
+<svg viewBox="40 290 760 200" role="img" aria-label="第一小节为 3、2、1、低音 6 和低音 5。框线随所选步骤变化。">
 <clipPath id="measure"><rect x="40" y="278" width="760" height="180"/></clipPath>
 <image href="sample.png?v=autumn2" width="1600" height="500" clip-path="url(#measure)"/>
-<g id="boxes"></g>
+<g id="boxes"></g><g id="labels"></g>
 </svg>
-<div aria-live="polite"><code></code><p></p></div>
+<div id="details" aria-live="polite"></div>
 <script>
 // Coordinates from the ordinary page reader, padded by one pixel for visibility.
 const bounds = [[85,337,119,388],[80,396,233,402],[194,337,228,387],
                 [303,338,327,387],[296,396,449,402],[409,337,444,388],
                 [422,416,431,425],[528,338,561,388],[540,416,549,425],
                 [646,358,695,364],[759,314,763,409]];
+// Use the same image coordinates for detections and their readings.
 const stages = [
-  [[0,2,3,5,7],"3    2    1    6    5","五个数字按横坐标排成一行。第四个数字 6 占据横向 35 像素、纵向 51 像素。"],
-  [[0,1,2,3,4,5],"［3  2］    ［1  6］","第二条线从第 296 列延伸至第 448 列。1 和 6 的中心都在这个范围内，时值各减半。"],
-  [[5,6,7,8],"6@-1:1/8     5@-1:1/2","6 和 5 下方各有一枚 9 × 9 像素的点。前一枚隔着减时线，与数字 6 的水平中心对齐。"],
-  [[7,8,9,10],"½ + ½ + ½ + ½ + 2 = 4","5 右侧的延音线为它增加一拍。前四个音占两拍，低音 5 占两拍，合计四拍。"]
+  [[0,2,3,5,7], [[0,"3"],[2,"2"],[3,"1"],[5,"6"],[7,"5"]], "按从左到右的顺序读出五个数字。第四个数字 6 的检测框宽 35 像素，高 51 像素。"],
+  [[0,1,2,3,4,5], [[0,"⅛"],[2,"⅛"],[3,"⅛"],[5,"⅛"]], "第二条减时线从第 296 列延伸至第 448 列，覆盖 1 和 6 的中心。两个音都读作八分音符。"],
+  [[5,6,7,8], [[5,"低音 6"],[7,"低音 5"]], "6 和 5 下方各有一个 9 × 9 像素的点。第一个点隔着减时线，仍与 6 的水平中心对齐。"],
+  [[7,8,9,10], [[0,"½"],[2,"½"],[3,"½"],[5,"½"],[7,"2"],[10,"4 拍"]], "前四个音各占半拍，低音 5 加上延音线占两拍。全小节合计四拍。"]
 ];
 const buttons = document.querySelectorAll("button");
+// Stack descriptions in one grid cell to reserve space for the longest stage.
+const details=stages.map(([, ,text])=>{
+  const p=document.createElement("p");
+  p.textContent=text;
+  document.querySelector("#details").append(p);
+  return p;
+});
 function draw(i) {
   buttons.forEach((b,n)=>b.setAttribute("aria-pressed",String(n===i)));
-  const [ids,text,detail] = stages[i];
+  const [ids,labels] = stages[i];
   document.querySelector("#boxes").replaceChildren(...ids.map(n=>{
     const [x,y,right,bottom]=bounds[n];
     const box=document.createElementNS("http://www.w3.org/2000/svg","rect");
     for (const [k,v] of Object.entries({x:x-1,y:y-1,width:right-x+2,height:bottom-y+2,class:[1,4,6,8,9,10].includes(n)?"mark":""})) box.setAttribute(k,v);
     return box;
   }));
-  document.querySelector("code").textContent=text;
-  document.querySelector("p").textContent=detail;
+  document.querySelector("#labels").replaceChildren(...labels.map(([n,value])=>{
+    const label=document.createElementNS("http://www.w3.org/2000/svg","text");
+    label.setAttribute("x",(bounds[n][0]+bounds[n][2])/2);
+    label.setAttribute("y",476);
+    label.textContent=value;
+    return label;
+  }));
+  details.forEach((p,n)=>p.classList.toggle("current",n===i));
 }
 buttons.forEach((b,i)=>b.onclick=()=>draw(i));
 draw(0);
+if (window.frameElement) {
+  new ResizeObserver(()=>window.frameElement.height=Math.ceil(document.body.getBoundingClientRect().height))
+    .observe(document.body);
+}
 </script>
 </html>
