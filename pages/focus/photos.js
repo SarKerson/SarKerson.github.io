@@ -123,7 +123,7 @@ async function storage(write, operation) {
   }
 }
 
-export async function setupPhotos({ image, targets, defaultUrl }) {
+export async function setupPhotos({ image, targets, defaultUrl, sampleOverlay }) {
   const canvas = document.createElement('canvas');
   canvas.width = 40;
   canvas.height = 20;
@@ -155,6 +155,10 @@ export async function setupPhotos({ image, targets, defaultUrl }) {
         ctx.fillRect(0, 0, canvas.width, canvas.height);
         ctx.imageSmoothingEnabled = false;
         ctx.drawImage(active, crop.x, crop.y, crop.width, crop.height, 0, 0, canvas.width, canvas.height);
+        if (sampleOverlay) {
+          ctx.fillStyle = sampleOverlay();
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+        }
         const sample = ctx.getImageData(0, 0, canvas.width, canvas.height);
         const {
           ink,

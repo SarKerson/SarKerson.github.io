@@ -16,3 +16,83 @@
 @media(prefers-reduced-motion:reduce){.session-ring #session-arc{transition:none}}
 
 #legacy-music[hidden]{display:none}
+
+/* Keep the type inside the dial at every scale; glass is a surface, not a white overlay. */
+.clock {
+  --dial: min(264px, 49dvh, 68vw);
+  width: min(392px, calc(100vw - 36px));
+  top: 48%;
+  gap: 0;
+  padding: 24px 20px 19px;
+  border: 1px solid #fff2;
+  border-radius: 26px;
+  background: #181e2aae;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 16px 50px #0e141d30;
+}
+.dial { position:relative; isolation:isolate; width:var(--dial); aspect-ratio:1; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:8px }
+.session-ring { inset:0; width:100%; height:100%; transform:rotate(-90deg) }
+.session-ring circle { stroke:#f2f3ff34; stroke-width:.8 }
+.session-ring #session-arc { stroke:#edf0ffca; stroke-width:1 }
+.phase { font-size:11px; line-height:1.4; letter-spacing:.16em; font-weight:600; }
+.digits {
+  font-size:min(calc(var(--dial) * .235 * var(--scale,1)), calc(var(--dial) * .255));
+  line-height:1.07;
+  letter-spacing:-.057em;
+  padding-right:.057em;
+}
+.clock .actions { position:relative; inset:auto; margin-top:12px }
+.primary { height:44px; padding:0 24px; color:#1b2431; background:#f7f5f1 }
+#task-name { max-width:calc(min(392px, 100vw - 36px) - 48px); margin-top:4px }
+.brand { letter-spacing:-.75px }
+.tools-home { opacity:.73; letter-spacing:0 }
+nav { padding:2px 3px; background:#161c27a8 }
+.tool { width:39px; height:42px }
+#today-panel {
+  color:#f4f4f3;
+  color-scheme:dark;
+  border:1px solid #ffffff32;
+  background:linear-gradient(155deg,#242c39f2,#141c26f7);
+  border-radius:20px;
+  box-shadow:0 18px 50px #0c111964;
+  padding:16px;
+  width:min(352px,calc(100vw - 32px));
+  inset:76px max(16px,3.7vw) auto auto;
+}
+#today-panel::backdrop { background:#10172339 }
+#today-panel .panel-head { margin-bottom:9px }
+#today-panel h1 { font:600 16px/1.4 system-ui,sans-serif; letter-spacing:0 }
+#today-panel .close { min-width:40px; min-height:40px; background:#ffffff0d; font-size:18px }
+.today-items { margin:0; gap:0; }
+.today-items li { align-items:center; border-bottom:1px solid #fff1; min-height:43px }
+.today-items label { justify-content:flex-start; color:#f4f4f3; line-height:1.45 }
+.today-items input { accent-color:#ccd6ed }
+.today-items button { background:transparent; opacity:.76; min-height:40px }
+.today-items:empty { display:none }
+.today-items:not(:empty) + .today-empty { display:none }
+.today-empty { font-size:13px; color:#c9cdda; margin:10px 0 14px }
+#today-form { display:grid; grid-template-columns:minmax(0,1fr) max-content; gap:8px; margin-top:13px }
+#today-input { min-height:44px; padding:0 11px; border-radius:10px; border:1px solid #ffffff2e; background:#0a142259; color:#fff; font-size:16px }
+#today-input::placeholder { color:#b2b8c7 }
+#today-form .chip { min-height:44px; padding:0 14px; border-radius:10px; background:#edf0f8; color:#1b2634; white-space:nowrap }
+#today-form .chip:hover { background:white }
+#today-panel .hint { color:#bfc6d3; font-size:12px }
+@media(max-width:600px) {
+  header,footer { left:16px; right:16px }
+  .clock { width:min(332px,calc(100vw - 36px)); padding:16px 12px 14px; border-radius:23px; --dial:min(222px,43dvh,64vw) }
+  .brand { font-size:23px; flex-wrap:nowrap; gap:5px }
+  .tool { width:36px; height:42px }
+  .tool-divider { margin:0 1px }
+  #today-panel { inset:auto 16px max(16px,env(safe-area-inset-bottom)) 16px; margin:0 auto; max-height:calc(100dvh - 30px); width:min(380px,calc(100vw - 32px)) }
+}
+@media(max-width:345px) { .tool{width:32px} .brand{font-size:20px} .tools-home{font-size:11px} }
+@media(max-height:500px) {
+  .clock { --dial:min(37dvh,58vw,216px); top:48%; padding:8px 12px; border-radius:18px }
+  .clock .actions { margin-top:3px }
+  .dial { gap:3px }
+  .primary { height:38px }
+  #today-panel { max-height:calc(100dvh - 32px) }
+}
+@media (max-width:600px) and (min-height:700px){
+  body:has(#today-panel[open]) .clock { top:39%; }
+}

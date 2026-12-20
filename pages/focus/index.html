@@ -19,7 +19,7 @@
 <div class="edge-shade" aria-hidden="true"></div>
 <header class="chrome">
   <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Focus <a class="tools-home" href="../../tools/">工具箱</a></div>
-  <nav aria-label="计时工具"><button class="tool blog-tasks" id="today-button" title="今日待办" aria-label="今日待办">☷</button>
+  <nav aria-label="计时工具"><button class="tool blog-tasks" id="today-button" title="今日待办" aria-label="今日待办"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8 12 2.5 2.5L16 9"/></svg></button>
     <button class="tool" id="weekly" title="Weekly" aria-label="Weekly" hidden><svg viewBox="0 0 24 24"><path d="m3 6 2 2 4-5M12 6h9M3 16l2 2 4-5m3 3h9"/></svg></button>
     <button class="tool" id="music-button" title="Music" aria-label="Music"><svg viewBox="0 0 24 24"><path d="M9 17V6l12-3v12M9 10l12-3"/><ellipse cx="6" cy="17" rx="3" ry="2.5"/><ellipse cx="18" cy="15" rx="3" ry="2.5"/></svg></button>
     <button class="tool" id="sound" aria-label="Mute chime" title="Mute chime"><i data-icon="sound"></i></button>
@@ -29,9 +29,11 @@
   </nav>
 </header>
 <main class="clock">
+  <div class="dial">
   <svg class="session-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle id="session-arc" cx="50" cy="50" r="47" pathLength="100"/></svg>
   <div class="phase adaptive" id="phase"><span class="phase-light"></span><span id="phase-name">Focus</span></div>
   <div class="digits adaptive" id="time" role="timer" aria-live="off" aria-label="Time remaining">25:00</div>
+  </div>
   <div id="task-name" class="adaptive" hidden></div>
   <div class="actions chrome">
     <button class="primary" id="toggle"><i data-icon="play"></i><span>Start focus</span></button>
@@ -39,7 +41,7 @@
   </div>
 </main>
 <footer class="chrome">
-  <div class="cycle"><div class="ticks" aria-hidden="true"><b></b><b></b><b></b><b></b></div><span id="cycle-label">Session 1 of 4</span></div>
+  <div class="cycle"><div class="ticks" aria-hidden="true"><b></b><b></b><b></b><b></b></div><span id="cycle-label">第 1 / 4 轮</span></div>
   <button class="scenery" id="scenery" title="切换图库背景"><i data-icon="photo"></i><span id="scenery-name">雨夜窗景</span><i data-icon="chevron"></i></button>
 </footer>
 <dialog id="panel" aria-labelledby="panel-title">
@@ -130,6 +132,7 @@
 <dialog id="today-panel" aria-label="今日待办">
   <div class="panel-head"><h1>今日待办</h1><button id="today-close" class="close" aria-label="关闭今日待办">×</button></div>
   <ul id="today-items" class="today-items"></ul>
+  <p class="today-empty">还没有待办</p>
   <form id="today-form" class="row"><input id="today-input" maxlength="100" required aria-label="新增待办" placeholder="写下下一件事"><button class="chip" type="submit">添加</button></form>
   <p class="hint">待办保存在当前浏览器。<a href="./legacy.html">查看旧版夜窗</a></p>
 </dialog>

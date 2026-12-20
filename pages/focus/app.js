@@ -122,7 +122,7 @@ function render(next) {
   icon(toggle.querySelector('i'), state.status === 'running' ? 'pause' : 'play');
   byId('reset').hidden = state.status === 'ready';
   const session = state.phase === 'focus' ? state.completed % 4 + 1 : (state.completed - 1 + 4) % 4 + 1;
-  byId('cycle-label').textContent = 'Session ' + session + ' of 4';
+  byId('cycle-label').textContent = '第 ' + session + ' / 4 轮';
   document.querySelectorAll('.ticks b').forEach((el, i) => {
     el.className = i < session - 1 || (state.phase !== 'focus' && i === session - 1) ? 'done' : i === session - 1 ? 'current' : '';
   });
@@ -254,7 +254,8 @@ document.addEventListener('keydown', e => {
   }
 });
 document.addEventListener('fullscreenchange', () => setFullscreen(Boolean(document.fullscreenElement)));
-const initPhotos = setupPhotos({image, targets:[byId('phase'),byId('time'),byId('task-name')], defaultUrl:'./assets/night-window.svg'})
+const initPhotos = setupPhotos({image, targets:[byId('phase'),byId('time'),byId('task-name')], defaultUrl:'./assets/night-window.svg',
+  sampleOverlay:()=>getComputedStyle(byId('time').closest('.clock')).backgroundColor})
   .then(controller => { photos = controller; syncPhotoName();
     drawGallery=gallery(photos,changePhoto,syncPhotoName,text=>{byId('panel-error').textContent=text;});
     drawGallery(); })
