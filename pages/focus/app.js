@@ -126,8 +126,9 @@ function render(next) {
   document.querySelectorAll('.ticks b').forEach((el, i) => {
     el.className = i < session - 1 || (state.phase !== 'focus' && i === session - 1) ? 'done' : i === session - 1 ? 'current' : '';
   });
-  const muteLabel = state.settings.sound ? 'Mute chime' : 'Enable chime';
-  byId('sound').setAttribute('aria-label', muteLabel);
+  const muteLabel = state.settings.sound ? '关闭结束提示音' : '开启结束提示音';
+  byId('sound').setAttribute('aria-pressed', String(state.settings.sound));
+
   byId('sound').title = muteLabel;
   icon(byId('sound').firstElementChild, state.settings.sound ? 'sound' : 'mute');
   reveal();
@@ -200,6 +201,7 @@ async function changePhoto(change) {
 }
 function openPanel(kind) {
   const settings = kind === 'settings';
+  panel.dataset.kind = kind;
   preferences.hidden = !settings;
   byId('gallery').hidden = settings;
   byId('panel-title').textContent = settings ? '计时设置' : '图库';
@@ -215,12 +217,21 @@ byId('expand').addEventListener('click', flipFullscreen);
 byId('scenery').addEventListener('click', () => openPanel('gallery'));
 byId('settings').addEventListener('click', () => openPanel('settings'));
 byId('close').addEventListener('click', () => panel.close());
-panel.addEventListener('close', reveal);
-panel.addEventListener('click', e => {
-  if (e.target !== panel) return;
-  const r = panel.getBoundingClientRect();
-  if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) panel.close();
-});
+for (const dialog of [panel, music, byId('today-panel')]) {
+  let startedOutside = false;
+  function outside(e) {
+    if (e.target !== dialog) return false;
+    const r = dialog.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  }
+  dialog.addEventListener('pointerdown', e => { startedOutside = outside(e); });
+  dialog.addEventListener('pointercancel', () => { startedOutside = false; });
+  dialog.addEventListener('click', e => {
+    if (startedOutside && outside(e)) dialog.close();
+    startedOutside = false;
+  });
+  dialog.addEventListener('close', () => { startedOutside = false; reveal(); });
+}
 preferences.addEventListener('submit', async e => {
   e.preventDefault();
   const values = Object.fromEntries(['focus','short','long'].map(key => [key, preferences.elements[key].valueAsNumber]));
@@ -254,8 +265,7 @@ document.addEventListener('keydown', e => {
   }
 });
 document.addEventListener('fullscreenchange', () => setFullscreen(Boolean(document.fullscreenElement)));
-const initPhotos = setupPhotos({image, targets:[byId('phase'),byId('time'),byId('task-name')], defaultUrl:'./assets/night-window.svg',
-  sampleOverlay:()=>getComputedStyle(byId('time').closest('.clock')).backgroundColor})
+const initPhotos = setupPhotos({image, targets:[byId('phase'),byId('time'),byId('task-name')], defaultUrl:'./assets/night-window.svg'})
   .then(controller => { photos = controller; syncPhotoName();
     drawGallery=gallery(photos,changePhoto,syncPhotoName,text=>{byId('panel-error').textContent=text;});
     drawGallery(); })

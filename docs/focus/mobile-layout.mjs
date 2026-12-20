@@ -43,12 +43,40 @@ try {
    await page.locator('#photo-file').setInputFiles({name:'White.png',mimeType:'image/png',buffer:Buffer.from(white,'base64')})
    await page.waitForFunction(()=>document.querySelector('#landscape').src.startsWith('blob:')&&document.querySelector('#landscape').complete)
    const ink=()=>page.locator('#time').evaluate(el=>getComputedStyle(el).getPropertyValue('--ink').trim())
-   await page.waitForFunction(()=>parseInt(getComputedStyle(document.querySelector('#time')).getPropertyValue('--ink').trim().slice(1,3),16)>180)
+   await page.waitForFunction(()=>parseInt(getComputedStyle(document.querySelector('#time')).getPropertyValue('--ink').trim().slice(1,3),16)<90)
    if(!(await page.locator('#panel').isVisible()))await page.locator('#scenery').click()
    await page.getByText('Clock appearance',{exact:true}).click()
-   await page.locator('#color').fill('#111111')
-   await page.waitForFunction(()=>getComputedStyle(document.querySelector('#time')).getPropertyValue('--ink').trim()==='#111111')
+   await page.locator('#color').fill('#ffffff')
+   await page.waitForFunction(()=>getComputedStyle(document.querySelector('#time')).getPropertyValue('--ink').trim()==='#ffffff')
    assert.notEqual(await page.locator('#time').evaluate(el=>getComputedStyle(el).getPropertyValue('--scrim').trim()),'transparent',await ink())
+  }
+  if(width===390||width===1440) {
+   if(await page.locator('dialog[open]').count()) await page.keyboard.press('Escape')
+   const clockBg=await page.locator('.clock').evaluate(el=>getComputedStyle(el).backgroundColor)
+   assert.equal(clockBg,'rgba(0, 0, 0, 0)')
+   await page.locator('#music-button').click()
+   assert.equal(await page.locator('#new-list').getAttribute('open'),null)
+   await page.locator('#new-list summary').click()
+   await page.getByRole('button',{name:'导入本地音乐',exact:true}).waitFor()
+   await page.locator('#new-list summary').click()
+   await page.mouse.click(8,8)
+   assert.equal(await page.locator('#music').isVisible(),false)
+   assert.equal(await page.evaluate(()=>document.activeElement?.id),'music-button')
+   await page.locator('#settings').click()
+   await page.locator('#preferences input[name=focus]').fill('30')
+   await page.getByRole('button',{name:'保存',exact:true}).click()
+   await page.waitForFunction(()=>document.querySelector('#time').textContent==='30:00')
+   const sound=page.locator('#sound')
+   const before=await sound.getAttribute('aria-pressed'); await sound.click()
+   assert.notEqual(await sound.getAttribute('aria-pressed'),before)
+   await page.locator("#expand").click();
+   await page.waitForFunction(()=>document.querySelector("#expand").getAttribute("aria-label")==="Exit fullscreen");
+   await page.locator("#expand").click();
+   await page.waitForFunction(()=>document.querySelector("#expand").getAttribute("aria-label")==="Enter fullscreen");
+   await page.locator('#today-button').click()
+   assert.equal(await page.evaluate(()=>document.activeElement?.id),'today-close')
+   await page.mouse.click(8,8)
+   assert.equal(await page.locator('#today-panel').isVisible(),false)
   }
   assert.deepEqual(errors,[])
   console.log('PASS',width,height,layout)

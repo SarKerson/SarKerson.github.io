@@ -24,11 +24,6 @@
   top: 48%;
   gap: 0;
   padding: 24px 20px 19px;
-  border: 1px solid #fff2;
-  border-radius: 26px;
-  background: #181e2aae;
-  backdrop-filter: blur(12px);
-  box-shadow: 0 16px 50px #0e141d30;
 }
 .dial { position:relative; isolation:isolate; width:var(--dial); aspect-ratio:1; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:8px }
 .session-ring { inset:0; width:100%; height:100%; transform:rotate(-90deg) }
@@ -48,21 +43,6 @@
 .tools-home { opacity:.73; letter-spacing:0 }
 nav { padding:2px 3px; background:#161c27a8 }
 .tool { width:39px; height:42px }
-#today-panel {
-  color:#f4f4f3;
-  color-scheme:dark;
-  border:1px solid #ffffff32;
-  background:linear-gradient(155deg,#242c39f2,#141c26f7);
-  border-radius:20px;
-  box-shadow:0 18px 50px #0c111964;
-  padding:16px;
-  width:min(352px,calc(100vw - 32px));
-  inset:76px max(16px,3.7vw) auto auto;
-}
-#today-panel::backdrop { background:#10172339 }
-#today-panel .panel-head { margin-bottom:9px }
-#today-panel h1 { font:600 16px/1.4 system-ui,sans-serif; letter-spacing:0 }
-#today-panel .close { min-width:40px; min-height:40px; background:#ffffff0d; font-size:18px }
 .today-items { margin:0; gap:0; }
 .today-items li { align-items:center; border-bottom:1px solid #fff1; min-height:43px }
 .today-items label { justify-content:flex-start; color:#f4f4f3; line-height:1.45 }
@@ -95,4 +75,61 @@ nav { padding:2px 3px; background:#161c27a8 }
 }
 @media (max-width:600px) and (min-height:700px){
   body:has(#today-panel[open]) .clock { top:39%; }
+}
+
+/* Only open panels have a surface; the timer lives directly on the photo. */
+.session-ring { filter:drop-shadow(0 1px 2px #080e1794) }
+:is(#panel,#music,#today-panel) {
+  color:#f5f5f3; color-scheme:dark;
+  border:1px solid #ffffff2a; border-radius:20px;
+  background:#17202beb; box-shadow:0 12px 38px #09101d38;
+  padding:14px 18px 18px; width:min(358px,calc(100vw - 28px));
+  max-height:calc(100dvh - 96px);
+  inset:76px max(16px,3.7vw) auto auto;
+}
+@supports (backdrop-filter:blur(1px)) {
+  :is(#panel,#music,#today-panel) {
+    background:#17212b61;
+    backdrop-filter:blur(19px) saturate(115%) brightness(.53);
+  }
+}
+:is(#panel,#music,#today-panel)::backdrop {background:#0a111922}
+:is(#panel,#music,#today-panel) .panel-head {margin:0 0 10px; gap:10px}
+:is(#panel,#music,#today-panel) h1 {font:600 16px/1.4 system-ui,sans-serif; letter-spacing:0}
+:is(#panel,#music,#today-panel) .close {width:42px; height:42px; background:#ffffff16; font-size:18px}
+:is(#panel,#music,#today-panel) :is(.hint,legend,h2,label span) {color:#d1d8df}
+:is(#panel,#music) .error {color:#ffd0be}
+:is(#panel,#music) :is(.save,.upload) {background:#f0f1ee; color:#202833; border-radius:11px; min-height:44px}
+:is(#panel,#music) :is(select,input:not([type=checkbox],[type=range],[type=color],[type=file])) {background:#111a265c; color:#fff; border:1px solid #ffffff39; border-radius:10px}
+:is(#panel,#music) input::placeholder {color:#c2c9d1}
+:is(#panel,#music) :is(details,#netease) {border-top-color:#ffffff24}
+:is(#panel,#music) .chip {background:#ffffff21}
+:is(#panel,#music) .chip[aria-pressed=true] {background:#ffffff35}
+#panel[data-kind=gallery] {inset:auto max(16px,3.7vw) max(72px,10vh) auto}
+#preferences fieldset {display:grid; gap:0}
+#preferences label {min-height:49px; border-bottom:1px solid #ffffff24}
+#preferences input {font-size:16px; width:62px; min-height:36px}
+#preferences .save {margin-top:14px}
+#music .record {display:grid; grid-template-columns:42px minmax(0,1fr) auto; gap:11px; align-items:center; padding:8px 0 10px}
+#music .record-mark {display:grid; place-items:center; width:42px; height:42px; border-radius:50%; border:1px solid #ffffff34; color:#e2e9f5; background:#ffffff14}
+#music .record strong {display:block; font-size:15px; font-weight:620}
+#music .record small {color:#cdd4dd; font-size:11px}
+#music #jazz {background:#f0f1ee; color:#202833; min-width:60px; min-height:44px; border-radius:24px; white-space:nowrap; font-weight:600}
+#music .volume {display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px; align-items:center; padding:6px 0; color:#d7dde5; font-size:12px}
+#music #jazz-volume {padding:0; margin:0; height:28px; min-width:0; accent-color:#e5eaf1}
+#music #new-list {margin-top:12px}
+#music #new-list input:not([hidden]) {font-size:16px}
+#music #new-list .save {margin-top:9px}
+#music #remove-playlist {float:none; color:#ffd4c4}
+#tracks li[aria-current=true] {background:#ffffff24; color:#fff}
+@media(min-height:700px) and (max-width:600px) {body:has(:is(#panel,#music,#today-panel)[open]) .clock {top:39%}}
+@media(max-width:600px) {
+  :is(#panel,#music,#today-panel),#panel[data-kind=gallery] {
+    inset:auto 12px max(12px,env(safe-area-inset-bottom)) 12px;
+    margin:0 auto; max-height:78dvh; width:min(390px,calc(100vw - 24px));
+  }
+  @media(prefers-reduced-motion:no-preference) {
+    :is(#panel,#music,#today-panel)[open] {animation:sheet-in .17s ease-out}
+    @keyframes sheet-in {from {opacity:0;transform:translateY(9px)} to {opacity:1;transform:translateY(0)}}
+  }
 }
