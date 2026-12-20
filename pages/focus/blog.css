@@ -38,7 +38,7 @@
 .primary { height:44px; padding:0 24px; color:#1b2431; background:#f7f5f1 }
 #task-name { max-width:calc(min(392px, 100vw - 36px) - 48px); margin-top:4px }
 .brand { letter-spacing:-.75px }
-nav { padding:2px 3px; background:#161c27a8 }
+nav { padding:2px 3px }
 .tool { width:39px; height:42px }
 .today-items { margin:0; gap:0; }
 .today-items li { align-items:center; border-bottom:1px solid #fff1; min-height:43px }
@@ -91,7 +91,7 @@ nav { padding:2px 3px; background:#161c27a8 }
 :is(#panel,#music,#today-panel) :is(.close,.chip,.save,.upload,input,select) { text-shadow:none; }
 body:has(#today-panel[open]) #today-button,
 body:has(#music[open]) #music-button,
-body:has(#panel[data-kind=settings][open]) #settings { background:#ffffff25; }
+body:has(#panel[data-kind=settings][open]) #settings { background:color-mix(in srgb,currentColor 16%,transparent); }
 :is(#panel,#music,#today-panel) .panel-head {margin:0 0 10px; gap:10px}
 :is(#panel,#music,#today-panel) h1 {font:600 16px/1.4 system-ui,sans-serif; letter-spacing:0}
 :is(#panel,#music,#today-panel) .close {width:42px; height:42px; background:#ffffff16; font-size:18px}
@@ -153,3 +153,30 @@ body:has(#panel[data-kind=settings][open]) #settings { background:#ffffff25; }
 .focus-brand svg { width:21px; height:21px; opacity:.9; stroke-width:1.45; flex:none; }
 .focus-brand:focus-visible { outline:2px solid #f1f5ff; outline-offset:4px; border-radius:4px; }
 @media(max-width:600px){.focus-brand {font-size:21px;gap:6px}.focus-brand svg {width:19px;height:19px}}
+
+/* Chrome is sampled against the photo itself, not against a persistent dark pill. */
+.edge-shade { background:none; }
+header nav, .focus-brand, footer .cycle, #scenery {
+  isolation:isolate;
+  position:relative;
+  color:var(--ink,#faf9f5);
+  text-shadow:none;
+}
+header nav, #scenery { background:transparent; backdrop-filter:none; }
+header nav { border:0; }
+#scenery {
+  min-height:44px;
+  border:1px solid color-mix(in srgb,currentColor 26%,transparent);
+}
+header nav::before, .focus-brand::before, footer .cycle::before, #scenery::before {
+  content:""; position:absolute; z-index:-1; inset:-14px -12px;
+  pointer-events:none;
+  background:radial-gradient(ellipse,var(--scrim,transparent) 42%,transparent 74%);
+}
+header nav .tool:hover, #music-button.active, #scenery:hover {
+  background:color-mix(in srgb,currentColor 12%,transparent);
+}
+.tool-divider { background:color-mix(in srgb,currentColor 26%,transparent); }
+.ticks b { background:color-mix(in srgb,currentColor 32%,transparent); }
+.ticks b.current { background:currentColor; }
+.focus-brand:focus-visible { outline-color:currentColor; }

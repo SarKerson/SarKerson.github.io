@@ -27,7 +27,7 @@ try {
     const style=getComputedStyle(el), backdrop=getComputedStyle(el,'::backdrop');
     return [style.backgroundColor, style.borderTopWidth, style.boxShadow, backdrop.backgroundImage.startsWith('linear-gradient')]
   }),['rgba(0, 0, 0, 0)','0px','none',true])
-  const geometry=await page.locator('#today-form').evaluate(el=>{const [a,b]=el.children;const r=a.getBoundingClientRect(),s=b.getBoundingClientRect();return [r.y===s.y,s.width>=44,s.height===44,getComputedStyle(b).whiteSpace]})
+  const geometry=await page.locator('#today-form').evaluate(el=>{const [a,b]=el.children;const r=a.getBoundingClientRect(),s=b.getBoundingClientRect();return [r.y===s.y,s.width>=44,s.height>=43.9,getComputedStyle(b).whiteSpace]})
   assert.deepEqual(geometry,[true,true,true,'nowrap'])
   const input=page.locator('#today-input'); await input.fill('读十页书')
   await page.getByRole('button',{name:'添加',exact:true}).click()

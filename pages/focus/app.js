@@ -265,7 +265,8 @@ document.addEventListener('keydown', e => {
   }
 });
 document.addEventListener('fullscreenchange', () => setFullscreen(Boolean(document.fullscreenElement)));
-const initPhotos = setupPhotos({image, targets:[byId('phase'),byId('time'),byId('task-name')], defaultUrl:'./assets/night-window.svg'})
+const initPhotos = setupPhotos({image, targets:[byId('phase'),byId('time'),byId('task-name')],
+  chromeTargets:[...document.querySelectorAll('header nav, .focus-brand, footer .cycle, #scenery')], defaultUrl:'./assets/night-window.svg'})
   .then(controller => { photos = controller; syncPhotoName();
     drawGallery=gallery(photos,changePhoto,syncPhotoName,text=>{byId('panel-error').textContent=text;});
     drawGallery(); })
