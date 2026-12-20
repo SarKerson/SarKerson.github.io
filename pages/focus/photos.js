@@ -145,11 +145,13 @@ export async function setupPhotos({ image, targets, chromeTargets = [], defaultU
       const frame = image.getBoundingClientRect();
       for (const target of [...targets, ...chromeTargets]) {
         const chrome = chromeTargets.includes(target);
+        // Use the visible glyph for toolbar contrast, not the whole hit area.
+        const glyph = chrome && target.classList.contains('tool') ? target.querySelector('svg') : null;
         const crop = sourceRegion(
           active.naturalWidth,
           active.naturalHeight,
           frame,
-          target.getBoundingClientRect(),
+          (glyph || target).getBoundingClientRect(),
         );
         if (!crop) continue;
         ctx.fillStyle = backing;

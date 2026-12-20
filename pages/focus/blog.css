@@ -156,7 +156,7 @@ body:has(#panel[data-kind=settings][open]) #settings { background:color-mix(in s
 
 /* Chrome is sampled against the photo itself, not against a persistent dark pill. */
 .edge-shade { background:none; }
-header nav, .focus-brand, footer .cycle, #scenery {
+header nav .tool, .focus-brand, footer .cycle, #scenery {
   isolation:isolate;
   position:relative;
   color:var(--ink,#faf9f5);
@@ -168,15 +168,24 @@ header nav { border:0; }
   min-height:44px;
   border:1px solid color-mix(in srgb,currentColor 26%,transparent);
 }
-header nav::before, .focus-brand::before, footer .cycle::before, #scenery::before {
+header nav .tool::before, .focus-brand::before, footer .cycle::before, #scenery::before {
   content:""; position:absolute; z-index:-1; inset:-14px -12px;
   pointer-events:none;
   background:radial-gradient(ellipse,var(--scrim,transparent) 42%,transparent 74%);
 }
+header nav .tool::before {
+  inset:-6px;
+  background:radial-gradient(circle,var(--scrim,transparent) 13px,transparent 24px);
+}
+header nav .tool:focus-visible {
+  outline:2px solid #fff;
+  outline-offset:1px;
+  box-shadow:0 0 0 1px #161c22, 0 0 0 4px #161c22;
+}
 header nav .tool:hover, #music-button.active, #scenery:hover {
   background:color-mix(in srgb,currentColor 12%,transparent);
 }
-.tool-divider { background:color-mix(in srgb,currentColor 26%,transparent); }
+.tool-divider { background:#989b9c70; }
 .ticks b { background:color-mix(in srgb,currentColor 32%,transparent); }
 .ticks b.current { background:currentColor; }
 .focus-brand:focus-visible { outline-color:currentColor; }
