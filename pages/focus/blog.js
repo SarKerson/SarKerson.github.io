@@ -56,7 +56,7 @@ export function setupBlog(legacy) {
     const playing=active===jazz&&!player.paused;
     jazz.textContent=playing?'暂停':'播放';
     jazz.setAttribute('aria-label',playing?'暂停背景音乐':'播放《Cool Vibes》');
-    oldMusic.textContent=active===oldMusic&&!player.paused?'暂停原来的背景音乐':'播放原来的背景音乐';
+    oldMusic.textContent=active===oldMusic&&!player.paused?'暂停自定义音乐':'播放自定义音乐';
   };
   for(const event of ['play','pause','ended']) player.addEventListener(event,label);
   userAudio.addEventListener('play',()=>player.pause());

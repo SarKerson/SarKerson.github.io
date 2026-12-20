@@ -5,12 +5,12 @@ const host=process.env.FOCUS_URL || 'http://127.0.0.1:8008/pages/focus/';
 try{
  const c=await b.newContext({viewport:{width:390,height:844}});const p=await c.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.goto(host);
- await p.waitForFunction(()=>document.querySelector('#scenery-name').textContent==='雨夜窗景');
+ await p.waitForFunction(()=>document.querySelector('#scenery-name').textContent==='雨夜');
  a.equal(await p.title(),'Focus');
  a.equal(await p.locator('#time').textContent(),'25:00');
  await p.getByRole('button',{name:'开始专注',exact:true}).click();await p.getByRole('button',{name:'暂停',exact:true}).waitFor();
  await p.getByRole('button',{name:'暂停',exact:true}).click();await p.getByRole('button',{name:'继续',exact:true}).waitFor();await p.locator('#reset').click();
- for(const title of ['绿谷深处','椰影暮海','针叶林里的秋金','雾落山林','雨夜窗景']){
+ for(const title of ['绿谷深处','椰影暮海','针叶林里的秋金','雾落山林','雨夜']){
    await p.locator('#scenery').click(); const pick=p.getByRole('button',{name:title,exact:true});await pick.click();
    await p.waitForFunction(label=>document.querySelector('#scenery-name').textContent===label,title);
    a.ok(await p.locator('#landscape').evaluate(img=>img.naturalWidth>0));
@@ -29,7 +29,7 @@ try{
  await q.locator('#today-button').click();a.equal(await q.getByRole('checkbox',{name:'旧任务'}).isChecked(),true);a.equal(await q.evaluate(()=>JSON.parse(localStorage.getItem('eric-focus-v1')).count),3);
  await q.keyboard.press('Escape');
  await q.locator('#music-button').click();
- await q.getByRole('button',{name:'播放原来的背景音乐',exact:true}).click();
+ await q.getByRole('button',{name:'播放自定义音乐',exact:true}).click();
  await q.getByText('无法播放这段音乐，计时不受影响。').waitFor();
  await q.getByRole('button',{name:'播放《Cool Vibes》',exact:true}).click();
  await q.getByRole('button',{name:'暂停背景音乐',exact:true}).waitFor();

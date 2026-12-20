@@ -1,5 +1,3 @@
-.tools-home{font-size:12px;color:inherit;text-decoration:none;opacity:.85;margin-left:4px;white-space:nowrap}
-.tools-home:hover,.tools-home:focus-visible{text-decoration:underline}
 .brand{gap:8px}.blog-tasks{font-size:23px}
 .clock{isolation:isolate;padding:12px}
 .session-ring{position:absolute;z-index:-1;inset:50% auto auto 50%;transform:translate(-50%,-50%) rotate(-90deg);width:clamp(230px,min(38vw,53vh),440px);height:auto;overflow:visible;pointer-events:none}
@@ -11,7 +9,7 @@
 .today-items button{min-width:32px}
 #today-input{width:100%;min-width:0}
 #gallery a,#music a,#today-panel a{color:inherit}
-@media(max-width:600px){.brand{display:flex;flex-wrap:wrap;column-gap:6px}.brand-mark{display:none}.tools-home{margin:0}.clock .actions{top:calc(100% + 45px)}.session-ring{width:clamp(204px,58vw,250px)}}
+@media(max-width:600px){.brand{display:flex;flex-wrap:wrap;column-gap:6px}.brand-mark{display:none}.clock .actions{top:calc(100% + 45px)}.session-ring{width:clamp(204px,58vw,250px)}}
 @media(max-height:470px){.session-ring{width:clamp(120px,52vh,220px)}.clock .actions{top:calc(100% + 4px)}}
 @media(prefers-reduced-motion:reduce){.session-ring #session-arc{transition:none}}
 
@@ -40,7 +38,6 @@
 .primary { height:44px; padding:0 24px; color:#1b2431; background:#f7f5f1 }
 #task-name { max-width:calc(min(392px, 100vw - 36px) - 48px); margin-top:4px }
 .brand { letter-spacing:-.75px }
-.tools-home { opacity:.73; letter-spacing:0 }
 nav { padding:2px 3px; background:#161c27a8 }
 .tool { width:39px; height:42px }
 .today-items { margin:0; gap:0; }
@@ -65,7 +62,7 @@ nav { padding:2px 3px; background:#161c27a8 }
   .tool-divider { margin:0 1px }
   #today-panel { inset:auto 16px max(16px,env(safe-area-inset-bottom)) 16px; margin:0 auto; max-height:calc(100dvh - 30px); width:min(380px,calc(100vw - 32px)) }
 }
-@media(max-width:345px) { .tool{width:32px} .brand{font-size:20px} .tools-home{font-size:11px} }
+@media(max-width:345px) { .tool{width:32px} .brand{font-size:20px} }
 @media(max-height:500px) {
   .clock { --dial:min(37dvh,58vw,216px); top:48%; padding:8px 12px; border-radius:18px }
   .clock .actions { margin-top:3px }
@@ -147,3 +144,12 @@ body:has(#panel[data-kind=settings][open]) #settings { background:#ffffff25; }
     @keyframes sheet-in {from {opacity:0;transform:translateY(9px)} to {opacity:1;transform:translateY(0)}}
   }
 }
+
+.focus-brand {
+  display:inline-flex; align-items:center; gap:8px; flex-wrap:nowrap;
+  min-height:44px; color:#faf9f5; text-decoration:none; white-space:nowrap;
+  font:550 23px/1 inter,system-ui,sans-serif; letter-spacing:-.045em;
+}
+.focus-brand svg { width:21px; height:21px; opacity:.9; stroke-width:1.45; flex:none; }
+.focus-brand:focus-visible { outline:2px solid #f1f5ff; outline-offset:4px; border-radius:4px; }
+@media(max-width:600px){.focus-brand {font-size:21px;gap:6px}.focus-brand svg {width:19px;height:19px}}
