@@ -5,21 +5,21 @@ description: "两个随手用的小工具。"
 ---
 <div class="tool-cards">
   <a class="tool-card" href="{{ '/pages/jianpu/' | relative_url }}">
+    <div class="tool-copy"><h2>简谱</h2><p>把简谱图片转成可编辑的谱文，支持逐行校对和转调。</p></div>
     <div class="tool-cover"><img src="{{ '/img/tools/jianpu-cover.webp' | relative_url }}" alt="" width="1080" height="399"></div>
-    <div class="tool-copy"><h2>简谱</h2><p>把简谱图片转成可编辑的谱文，支持逐行校对和转调。</p><span aria-hidden="true">↗</span></div>
   </a>
   <a class="tool-card" href="{{ '/pages/focus/' | relative_url }}">
+    <div class="tool-copy"><h2>Focus</h2><p>打开就能开始专注，可换背景、听音乐、写待办。</p></div>
     <div class="tool-cover"><img src="{{ '/img/tools/focus-cover.webp' | relative_url }}" alt="" width="1080" height="399"></div>
-    <div class="tool-copy"><h2>Focus</h2><p>打开就能开始专注，可换背景、听音乐、写待办。</p><span aria-hidden="true">↗</span></div>
   </a>
 </div>
 <style>
-.tool-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:24px 0 40px}
-.tool-card,.tool-card:visited{display:block;overflow:hidden;border-radius:14px;border:1px solid #7773;color:inherit;text-decoration:none!important;transition:box-shadow .18s ease,transform .18s ease}
+.tool-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:24px 0 40px}
+.tool-card,.tool-card:visited{display:grid;grid-template-columns:minmax(0,1fr) clamp(80px,24vw,116px);align-items:center;gap:14px;padding:12px 12px 12px 17px;border-radius:14px;border:1px solid #7773;color:inherit;text-decoration:none!important;transition:box-shadow .18s ease,transform .18s ease}
 .tool-card:hover,.tool-card:focus-visible{box-shadow:0 8px 25px #16252920;transform:translateY(-2px);color:inherit}
-.tool-cover{display:grid;place-items:center;position:relative;overflow:hidden;aspect-ratio:1080/399;background:#26352d}
-.tool-cover img{width:100%;height:100%;object-fit:cover;margin:0;position:absolute;inset:0}
-.tool-copy{position:relative;padding:15px 38px 16px 16px}.tool-copy h2{font-size:20px;margin:0 0 5px}.tool-copy p{font-size:14px;line-height:1.6;margin:0}.tool-copy>span{position:absolute;right:15px;top:17px}
-@media(max-width:630px){.tool-cards{grid-template-columns:1fr;gap:16px}}
+.tool-cover{overflow:hidden;aspect-ratio:1;border-radius:8px;background:#26352d;position:relative}
+.tool-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;margin:0;position:absolute;inset:0}
+.tool-copy h2{font-size:20px;margin:0 0 5px}.tool-copy p{font-size:14px;line-height:1.6;margin:0;overflow-wrap:anywhere}
+@media(max-width:767px){.tool-cards{grid-template-columns:1fr;gap:14px}}
 @media(prefers-reduced-motion:reduce){.tool-card{transition:none}}
 </style>
