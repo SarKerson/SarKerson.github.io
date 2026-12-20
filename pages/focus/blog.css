@@ -1,5 +1,3 @@
-.tools-home{font-size:12px;color:inherit;text-decoration:none;opacity:.85;margin-left:4px;white-space:nowrap}
-.tools-home:hover,.tools-home:focus-visible{text-decoration:underline}
 .brand{gap:8px}.blog-tasks{font-size:23px}
 .clock{isolation:isolate;padding:12px}
 .session-ring{position:absolute;z-index:-1;inset:50% auto auto 50%;transform:translate(-50%,-50%) rotate(-90deg);width:clamp(230px,min(38vw,53vh),440px);height:auto;overflow:visible;pointer-events:none}
@@ -11,8 +9,183 @@
 .today-items button{min-width:32px}
 #today-input{width:100%;min-width:0}
 #gallery a,#music a,#today-panel a{color:inherit}
-@media(max-width:600px){.brand{display:flex;flex-wrap:wrap;column-gap:6px}.brand-mark{display:none}.tools-home{margin:0}.clock .actions{top:calc(100% + 45px)}.session-ring{width:clamp(204px,58vw,250px)}}
+@media(max-width:600px){.brand{display:flex;flex-wrap:wrap;column-gap:6px}.brand-mark{display:none}.clock .actions{top:calc(100% + 45px)}.session-ring{width:clamp(204px,58vw,250px)}}
 @media(max-height:470px){.session-ring{width:clamp(120px,52vh,220px)}.clock .actions{top:calc(100% + 4px)}}
 @media(prefers-reduced-motion:reduce){.session-ring #session-arc{transition:none}}
 
 #legacy-music[hidden]{display:none}
+
+/* Keep the type inside the dial at every scale; glass is a surface, not a white overlay. */
+.clock {
+  --dial: min(264px, 49dvh, 68vw);
+  width: min(392px, calc(100vw - 36px));
+  top: 48%;
+  gap: 0;
+  padding: 24px 20px 19px;
+}
+.dial { position:relative; isolation:isolate; width:var(--dial); aspect-ratio:1; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:8px }
+.session-ring { inset:0; width:100%; height:100%; transform:rotate(-90deg) }
+.session-ring circle { stroke:#f2f3ff34; stroke-width:.8 }
+.session-ring #session-arc { stroke:#edf0ffca; stroke-width:1 }
+.phase { font-size:11px; line-height:1.4; letter-spacing:.16em; font-weight:600; }
+.digits {
+  font-size:min(calc(var(--dial) * .235 * var(--scale,1)), calc(var(--dial) * .255));
+  line-height:1.07;
+  letter-spacing:-.057em;
+  padding-right:.057em;
+}
+.clock .actions { position:relative; inset:auto; margin-top:12px }
+.primary { height:44px; padding:0 24px; color:#1b2431; background:#f7f5f1 }
+#task-name { max-width:calc(min(392px, 100vw - 36px) - 48px); margin-top:4px }
+.brand { letter-spacing:-.75px }
+nav { padding:2px 3px }
+.tool { width:39px; height:42px }
+.today-items { margin:0; gap:0; }
+.today-items li { align-items:center; border-bottom:1px solid #fff1; min-height:43px }
+.today-items label { justify-content:flex-start; color:#f4f4f3; line-height:1.45 }
+.today-items input { accent-color:#ccd6ed }
+.today-items button { background:transparent; opacity:.76; min-height:40px }
+.today-items:empty { display:none }
+.today-items:not(:empty) + .today-empty { display:none }
+.today-empty { font-size:13px; color:#c9cdda; margin:10px 0 14px }
+#today-form { display:grid; grid-template-columns:minmax(0,1fr) max-content; gap:8px; margin-top:13px }
+#today-input { min-height:44px; padding:0 11px; border-radius:10px; border:1px solid #ffffff2e; background:#0a142259; color:#fff; font-size:16px }
+#today-input::placeholder { color:#b2b8c7 }
+#today-form .chip { min-height:44px; padding:0 14px; border-radius:10px; background:#edf0f8; color:#1b2634; white-space:nowrap }
+#today-form .chip:hover { background:white }
+#today-panel .hint { color:#bfc6d3; font-size:12px }
+@media(max-width:600px) {
+  header,footer { left:16px; right:16px }
+  .clock { width:min(332px,calc(100vw - 36px)); padding:16px 12px 14px; border-radius:23px; --dial:min(222px,43dvh,64vw) }
+  .brand { font-size:23px; flex-wrap:nowrap; gap:5px }
+  .tool { width:36px; height:42px }
+  .tool-divider { margin:0 1px }
+  #today-panel { inset:auto 16px max(16px,env(safe-area-inset-bottom)) 16px; margin:0 auto; max-height:calc(100dvh - 30px); width:min(380px,calc(100vw - 32px)) }
+}
+@media(max-width:345px) { .tool{width:32px} .brand{font-size:20px} }
+@media(max-height:500px) {
+  .clock { --dial:min(37dvh,58vw,216px); top:48%; padding:8px 12px; border-radius:18px }
+  .clock .actions { margin-top:3px }
+  .dial { gap:3px }
+  .primary { height:38px }
+  #today-panel { max-height:calc(100dvh - 32px) }
+}
+@media (max-width:600px) and (min-height:700px){
+  body:has(#today-panel[open]) .clock { top:39%; }
+}
+
+/* Only open panels have a surface; the timer lives directly on the photo. */
+.session-ring { filter:drop-shadow(0 1px 2px #080e1794) }
+:is(#panel,#music,#today-panel) {
+  color:#f5f5f3; color-scheme:dark;
+  border:0; border-radius:0;
+  background:transparent; box-shadow:none; backdrop-filter:none;
+  padding:14px 18px 18px; width:min(358px,calc(100vw - 28px));
+  max-height:calc(100dvh - 96px);
+  inset:76px max(16px,3.7vw) auto auto;
+}
+:is(#panel,#music,#today-panel)::backdrop {
+  background:linear-gradient(270deg,#101721ce,#101721a8 calc(358px + 3.7vw),transparent min(610px,75vw));
+}
+:is(#panel,#music,#today-panel) { text-shadow:0 1px 5px #0b121db8; }
+:is(#panel,#music,#today-panel) :is(.close,.chip,.save,.upload,input,select) { text-shadow:none; }
+body:has(#today-panel[open]) #today-button,
+body:has(#music[open]) #music-button,
+body:has(#panel[data-kind=settings][open]) #settings { background:color-mix(in srgb,currentColor 16%,transparent); }
+:is(#panel,#music,#today-panel) .panel-head {margin:0 0 10px; gap:10px}
+:is(#panel,#music,#today-panel) h1 {font:600 16px/1.4 system-ui,sans-serif; letter-spacing:0}
+:is(#panel,#music,#today-panel) .close {width:42px; height:42px; background:#ffffff16; font-size:18px}
+:is(#panel,#music,#today-panel) :is(.hint,legend,h2,label span) {color:#d1d8df}
+:is(#panel,#music) .error {color:#ffd0be}
+:is(#panel,#music) :is(.save,.upload) {background:#f0f1ee; color:#202833; border-radius:11px; min-height:44px}
+:is(#panel,#music) :is(select,input:not([type=checkbox],[type=range],[type=color],[type=file])) {background:#111a265c; color:#fff; border:1px solid #ffffff39; border-radius:10px}
+:is(#panel,#music) input::placeholder {color:#c2c9d1}
+:is(#panel,#music) :is(details,#netease) {border-top-color:#ffffff24}
+:is(#panel,#music) .chip {background:#ffffff21}
+:is(#panel,#music) .chip[aria-pressed=true] {background:#ffffff35}
+#panel[data-kind=gallery] {inset:auto max(16px,3.7vw) max(72px,10vh) auto}
+#preferences fieldset {display:grid; gap:0}
+#preferences label {min-height:49px; border-bottom:1px solid #ffffff24}
+#preferences input {font-size:16px; width:62px; min-height:36px}
+#preferences .save {margin-top:14px}
+#music .record {display:grid; grid-template-columns:42px minmax(0,1fr) auto; gap:11px; align-items:center; padding:8px 0 10px}
+#music .record-mark {display:grid; place-items:center; width:42px; height:42px; border-radius:50%; border:1px solid #ffffff34; color:#e2e9f5; background:#ffffff14}
+#music .record strong {display:block; font-size:15px; font-weight:620}
+#music .record small {color:#cdd4dd; font-size:11px}
+#music #jazz {background:#f0f1ee; color:#202833; min-width:60px; min-height:44px; border-radius:24px; white-space:nowrap; font-weight:600}
+#music .volume {display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px; align-items:center; padding:6px 0; color:#d7dde5; font-size:12px}
+#music #jazz-volume {padding:0; margin:0; height:28px; min-width:0; accent-color:#e5eaf1}
+#music #new-list {margin-top:12px}
+#music #new-list input:not([hidden]) {font-size:16px}
+#music #new-list .save {margin-top:9px}
+#music #remove-playlist {float:none; color:#ffd4c4}
+#tracks li[aria-current=true] {background:#ffffff24; color:#fff}
+@media(min-height:700px) and (max-width:600px) {body:has(:is(#panel,#music,#today-panel)[open]) .clock {top:39%}}
+@media(max-width:600px) {
+  :is(#panel,#music,#today-panel),#panel[data-kind=gallery] {
+    inset:auto 12px max(12px,env(safe-area-inset-bottom)) 12px;
+    margin:0 auto; max-height:78dvh; width:min(390px,calc(100vw - 24px));
+  }
+  :is(#panel,#music,#today-panel)::backdrop {
+    background:linear-gradient(180deg,transparent 25%,#10172121 38%,#101721a3 50%,#101721bd 77%,#101721e3);
+  }
+  #panel[data-kind=settings]::backdrop {
+    background:linear-gradient(180deg,transparent 24%,#10172136 32%,#101721a8 44%,#101721bc 75%,#101721e3);
+  }
+  #panel[data-kind=gallery]::backdrop,#music:has(#new-list[open],#library-controls:not([hidden]))::backdrop,#today-panel:has(.today-items li:nth-child(3))::backdrop {
+    background:linear-gradient(180deg,#10172112,#101721a2 20%,#101721ad 47%,#101721df);
+  }
+  body:has(:is(#panel,#music,#today-panel)[open]) :is(footer,.clock .actions) { visibility:hidden; }
+  @media(max-height:500px) {
+    #panel[data-kind]::backdrop,#music:has(#new-list[open],#library-controls:not([hidden]))::backdrop,#today-panel:has(.today-items li:nth-child(3))::backdrop,:is(#panel,#music,#today-panel)::backdrop { background:linear-gradient(180deg,#101721a6,#101721cf 55%,#101721ed); }
+  }
+  @media(prefers-reduced-motion:no-preference) {
+    :is(#panel,#music,#today-panel)[open] {animation:sheet-in .17s ease-out}
+    @keyframes sheet-in {from {opacity:0;transform:translateY(9px)} to {opacity:1;transform:translateY(0)}}
+  }
+}
+
+.focus-brand {
+  display:inline-flex; align-items:center; gap:8px; flex-wrap:nowrap;
+  min-height:44px; color:#faf9f5; text-decoration:none; white-space:nowrap;
+  font:550 23px/1 inter,system-ui,sans-serif; letter-spacing:-.045em;
+}
+.focus-brand svg { width:21px; height:21px; opacity:.9; stroke-width:1.45; flex:none; }
+.focus-brand:focus-visible { outline:2px solid #f1f5ff; outline-offset:4px; border-radius:4px; }
+@media(max-width:600px){.focus-brand {font-size:21px;gap:6px}.focus-brand svg {width:19px;height:19px}}
+
+/* Chrome is sampled against the photo itself, not against a persistent dark pill. */
+.edge-shade { background:none; }
+header nav .tool, .focus-brand, footer .cycle, #scenery {
+  isolation:isolate;
+  position:relative;
+  color:var(--ink,#faf9f5);
+  text-shadow:none;
+}
+header nav, #scenery { background:transparent; backdrop-filter:none; }
+header nav { border:0; }
+#scenery {
+  min-height:44px;
+  border:1px solid color-mix(in srgb,currentColor 26%,transparent);
+}
+header nav .tool::before, .focus-brand::before, footer .cycle::before, #scenery::before {
+  content:""; position:absolute; z-index:-1; inset:-14px -12px;
+  pointer-events:none;
+  background:radial-gradient(ellipse,var(--scrim,transparent) 42%,transparent 74%);
+}
+header nav .tool::before {
+  inset:-6px;
+  background:radial-gradient(circle,var(--scrim,transparent) 13px,transparent 24px);
+}
+header nav .tool:focus-visible {
+  outline:2px solid #fff;
+  outline-offset:1px;
+  box-shadow:0 0 0 1px #161c22, 0 0 0 4px #161c22;
+}
+header nav .tool:hover, #music-button.active, #scenery:hover {
+  background:color-mix(in srgb,currentColor 12%,transparent);
+}
+.tool-divider { background:#989b9c70; }
+.ticks b { background:color-mix(in srgb,currentColor 32%,transparent); }
+.ticks b.current { background:currentColor; }
+.focus-brand:focus-visible { outline-color:currentColor; }

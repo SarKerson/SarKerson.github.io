@@ -18,20 +18,25 @@
 <img class="landscape" id="landscape" src="./assets/night-window.svg" alt="">
 <div class="edge-shade" aria-hidden="true"></div>
 <header class="chrome">
-  <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Focus <a class="tools-home" href="../../tools/">工具箱</a></div>
-  <nav aria-label="计时工具"><button class="tool blog-tasks" id="today-button" title="今日待办" aria-label="今日待办">☷</button>
+  <a class="brand focus-brand" href="../../tools/" aria-label="Focus，返回工具箱" title="返回工具箱">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7.6c-3.8-3.3-8.7-.2-8.7 4.5 0 4.7 3.7 8.1 8.7 8.1s8.7-3.4 8.7-8.1c0-4.7-4.9-7.8-8.7-4.5Zm0-.5V4.2m0 .4 3-1.1m-3 9.4 2.6-2.6"/></svg>
+    <span>Focus</span>
+  </a>
+  <nav aria-label="计时工具"><button class="tool blog-tasks" id="today-button" aria-haspopup="dialog" aria-controls="today-panel" title="今日待办" aria-label="今日待办"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8 12 2.5 2.5L16 9"/></svg></button>
     <button class="tool" id="weekly" title="Weekly" aria-label="Weekly" hidden><svg viewBox="0 0 24 24"><path d="m3 6 2 2 4-5M12 6h9M3 16l2 2 4-5m3 3h9"/></svg></button>
-    <button class="tool" id="music-button" title="Music" aria-label="Music"><svg viewBox="0 0 24 24"><path d="M9 17V6l12-3v12M9 10l12-3"/><ellipse cx="6" cy="17" rx="3" ry="2.5"/><ellipse cx="18" cy="15" rx="3" ry="2.5"/></svg></button>
-    <button class="tool" id="sound" aria-label="Mute chime" title="Mute chime"><i data-icon="sound"></i></button>
-    <button class="tool" id="settings" aria-label="Timer settings" title="Timer settings"><i data-icon="settings"></i></button>
+    <button class="tool" id="music-button" aria-haspopup="dialog" aria-controls="music" title="背景音乐" aria-label="背景音乐"><svg viewBox="0 0 24 24"><path d="M9 17V6l12-3v12M9 10l12-3"/><ellipse cx="6" cy="17" rx="3" ry="2.5"/><ellipse cx="18" cy="15" rx="3" ry="2.5"/></svg></button>
+    <button class="tool" id="sound" aria-label="结束提示音" aria-pressed="true" title="关闭结束提示音"><i data-icon="sound"></i></button>
+    <button class="tool" id="settings" aria-haspopup="dialog" aria-controls="panel" aria-label="计时设置" title="计时设置"><i data-icon="settings"></i></button>
     <span class="tool-divider"></span>
     <button class="tool" id="expand" aria-label="Enter fullscreen" title="Enter fullscreen (F)"><i data-icon="expand"></i></button>
   </nav>
 </header>
 <main class="clock">
+  <div class="dial">
   <svg class="session-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle id="session-arc" cx="50" cy="50" r="47" pathLength="100"/></svg>
   <div class="phase adaptive" id="phase"><span class="phase-light"></span><span id="phase-name">Focus</span></div>
   <div class="digits adaptive" id="time" role="timer" aria-live="off" aria-label="Time remaining">25:00</div>
+  </div>
   <div id="task-name" class="adaptive" hidden></div>
   <div class="actions chrome">
     <button class="primary" id="toggle"><i data-icon="play"></i><span>Start focus</span></button>
@@ -39,11 +44,11 @@
   </div>
 </main>
 <footer class="chrome">
-  <div class="cycle"><div class="ticks" aria-hidden="true"><b></b><b></b><b></b><b></b></div><span id="cycle-label">Session 1 of 4</span></div>
-  <button class="scenery" id="scenery" title="切换图库背景"><i data-icon="photo"></i><span id="scenery-name">雨夜窗景</span><i data-icon="chevron"></i></button>
+  <div class="cycle"><div class="ticks" aria-hidden="true"><b></b><b></b><b></b><b></b></div><span id="cycle-label">第 1 / 4 轮</span></div>
+  <button class="scenery" id="scenery" aria-haspopup="dialog" aria-controls="panel" title="切换图库背景"><i data-icon="photo"></i><span id="scenery-name">雨夜</span><i data-icon="chevron"></i></button>
 </footer>
 <dialog id="panel" aria-labelledby="panel-title">
-  <div class="panel-head"><h1 id="panel-title">图库</h1><button class="close" id="close" aria-label="Close"><i data-icon="close"></i></button></div>
+  <div class="panel-head"><h1 id="panel-title">图库</h1><button class="close" id="close" autofocus aria-label="关闭"><i data-icon="close"></i></button></div>
   <section id="gallery">
     <details id="look">
       <summary>Clock appearance</summary>
@@ -63,7 +68,7 @@
     </details>
     <h2>内置图库</h2>
     <div class="presets"  role="group" aria-label="Built-in backdrops">
-      <button class="preset" data-backdrop="./assets/night-window.svg" aria-pressed="true"><img src="./assets/night-window.svg" alt="" loading="lazy"><span>雨夜窗景</span></button>
+      <button class="preset" data-backdrop="./assets/night-window.svg" aria-pressed="true"><img src="./assets/night-window.svg" alt="" loading="lazy"><span>雨夜</span></button>
       <button class="preset" data-backdrop="./assets/green-valley.webp" aria-pressed="false"><img src="./assets/green-valley.webp" alt="" loading="lazy"><span>绿谷深处</span></button>
       <button class="preset" data-backdrop="./assets/palm-dusk.webp" aria-pressed="false"><img src="./assets/palm-dusk.webp" alt="" loading="lazy"><span>椰影暮海</span></button>
       <button class="preset" data-backdrop="./assets/golden-larches.webp" aria-pressed="false"><img src="./assets/golden-larches.webp" alt="" loading="lazy"><span>针叶林里的秋金</span></button>
@@ -78,21 +83,22 @@
     <label>Next photo after focus <input type="checkbox" id="rotate"></label>
   </section>
   <form id="preferences" hidden>
-    <fieldset><legend>Session lengths</legend>
-      <label>Focus <span><input name="focus" type="number" min="1" max="180" required inputmode="numeric"> min</span></label>
-      <label>Short break <span><input name="short" type="number" min="1" max="180" required inputmode="numeric"> min</span></label>
-      <label>Long break <span><input name="long" type="number" min="1" max="180" required inputmode="numeric"> min</span></label>
+    <fieldset><legend>时长 · 分钟</legend>
+      <label>专注 <span><input name="focus" type="number" min="1" max="180" required inputmode="numeric"></span></label>
+      <label>短休息 <span><input name="short" type="number" min="1" max="180" required inputmode="numeric"></span></label>
+      <label>长休息 <span><input name="long" type="number" min="1" max="180" required inputmode="numeric"></span></label>
     </fieldset>
-    <p class="hint">A long break follows every fourth focus session.</p>
-    <button class="save" type="submit">Save settings</button>
+    <p class="hint">每完成 4 轮专注，进入一次长休息。</p>
+    <button class="save" type="submit">保存</button>
   </form>
   <p class="error" id="panel-error" role="alert"></p>
 </dialog>
 <dialog id="music" aria-labelledby="music-title">
-  <div class="panel-head"><h1 id="music-title">Music</h1><button class="close" aria-label="Close music" data-icon="close"></button></div>
+  <div class="panel-head"><h1 id="music-title">背景音乐</h1><button class="close" autofocus aria-label="关闭背景音乐" data-icon="close"></button></div>
   <p class="error" id="music-error" role="alert"></p>
-  <div class="row"><button type="button" class="chip" id="jazz">播放《Cool Vibes》</button><input id="jazz-volume" aria-label="背景音乐音量" type="range" min="0" max="1" step=".05"></div>
-  <button type="button" class="chip" id="legacy-music" hidden>播放原来的背景音乐</button>
+  <div class="record"><span class="record-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/></svg></span><div><strong>Cool Vibes</strong><small>Kevin MacLeod · 爵士</small></div><button type="button" class="chip" id="jazz" aria-label="播放《Cool Vibes》">播放</button></div>
+  <label class="volume">音量 <input id="jazz-volume" aria-label="背景音乐音量" type="range" min="0" max="1" step=".05"></label>
+  <button type="button" class="chip" id="legacy-music" hidden>播放自定义音乐</button>
   <p class="hint"><a href="https://commons.wikimedia.org/wiki/File:Cool_Vibes_(ISRC_USUAN1100863).mp3" rel="noreferrer">Kevin MacLeod · Cool Vibes</a> · <a href="https://creativecommons.org/licenses/by/3.0/" rel="noreferrer">CC BY 3.0</a>（压缩转码）</p>
   <div id="library-controls" hidden>
     <label>Playlist <select id="playlists"></select></label>
@@ -113,25 +119,26 @@
     </div>
     <button class="link" id="remove-playlist">Delete playlist</button>
   </div>
-  <details id="new-list" open>
-    <summary>New playlist</summary>
+  <details id="new-list">
+    <summary>添加自己的音乐</summary>
     <input id="list-name" placeholder="Playlist name (optional)" aria-label="Playlist name" maxlength="80">
-    <button class="save" id="import-tracks">Import local music</button>
+    <button class="save" id="import-tracks">导入本地音乐</button>
     <input hidden multiple type="file" id="audio-files" accept="audio/*,.m3u,.m3u8,.flac,.opus,.m4a">
     <p class="hint">Select or drop audio files, optionally with an M3U playlist. Saved on this device. Encrypted NCM files are unsupported.</p>
     <form id="netease">
       <label for="share">网易云音乐 · NetEase Cloud Music</label>
       <input id="share" required placeholder="Playlist URL or ID" maxlength="2048">
-      <button class="save" type="submit">Add NetEase playlist</button>
+      <button class="save" type="submit">添加网易云歌单</button>
       <p class="hint">Saves a link to the official online player. Use a full music.163.com playlist link or numeric ID.</p>
     </form>
   </details>
 </dialog>
 <dialog id="today-panel" aria-label="今日待办">
-  <div class="panel-head"><h1>今日待办</h1><button id="today-close" class="close" aria-label="关闭今日待办">×</button></div>
+  <div class="panel-head"><h1>今日待办</h1><button id="today-close" class="close" autofocus aria-label="关闭今日待办"><i data-icon="close"></i></button></div>
   <ul id="today-items" class="today-items"></ul>
+  <p class="today-empty">还没有待办</p>
   <form id="today-form" class="row"><input id="today-input" maxlength="100" required aria-label="新增待办" placeholder="写下下一件事"><button class="chip" type="submit">添加</button></form>
-  <p class="hint">待办保存在当前浏览器。<a href="./legacy.html">查看旧版夜窗</a></p>
+  <p class="hint">待办保存在当前浏览器。</p>
 </dialog>
 <dialog id="board" aria-label="Weekly tasks">
   <div class="panel-head"><h1>Weekly</h1><button class="close" aria-label="Close weekly" data-icon="close"></button></div>

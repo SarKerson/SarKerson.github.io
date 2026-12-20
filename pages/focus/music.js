@@ -106,7 +106,6 @@ export function setupMusic(desktop, reveal) {
     el('library-controls').hidden = !list;
     el('local-player').hidden = !list?.tracks;
     el('online-player').hidden = !list?.netease;
-    el('new-list').open = !list;
     el('tracks').replaceChildren(
       ...(list?.tracks || []).map((track, i) => {
         const row = document.createElement('li');

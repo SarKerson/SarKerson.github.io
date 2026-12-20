@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'stilltime:' + scope + ':';
-const cacheName = prefix + 'blog-1';
+const cacheName = prefix + 'blog-7';
 const files = [
   'blog.css', 'blog.js', 'assets/night-window.svg', 'cool-vibes.mp3', 'assets/green-valley.webp', 'assets/palm-dusk.webp', 'assets/golden-larches.webp', 'assets/misty-forest.webp',
   'music.js', 'playlist.js', 'week.js', 'board.js', 'gallery.js', 'extras.css',

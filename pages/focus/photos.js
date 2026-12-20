@@ -123,7 +123,7 @@ async function storage(write, operation) {
   }
 }
 
-export async function setupPhotos({ image, targets, defaultUrl }) {
+export async function setupPhotos({ image, targets, chromeTargets = [], defaultUrl }) {
   const canvas = document.createElement('canvas');
   canvas.width = 40;
   canvas.height = 20;
@@ -143,12 +143,15 @@ export async function setupPhotos({ image, targets, defaultUrl }) {
     frameRequest = requestAnimationFrame(() => {
       frameRequest = 0;
       const frame = image.getBoundingClientRect();
-      for (const target of targets) {
+      for (const target of [...targets, ...chromeTargets]) {
+        const chrome = chromeTargets.includes(target);
+        // Use the visible glyph for toolbar contrast, not the whole hit area.
+        const glyph = chrome && target.classList.contains('tool') ? target.querySelector('svg') : null;
         const crop = sourceRegion(
           active.naturalWidth,
           active.naturalHeight,
           frame,
-          target.getBoundingClientRect(),
+          (glyph || target).getBoundingClientRect(),
         );
         if (!crop) continue;
         ctx.fillStyle = backing;
@@ -160,7 +163,7 @@ export async function setupPhotos({ image, targets, defaultUrl }) {
           ink,
           scrim,
           palette: colors,
-        } = contrastStyle(sample.data, library.styles[library.active]?.color);
+        } = contrastStyle(sample.data, chrome ? undefined : library.styles[library.active]?.color);
         if (target.id === 'time') palette = colors;
         target.style.setProperty('--ink', ink);
         target.style.setProperty('--scrim', scrim);
@@ -248,7 +251,7 @@ export async function setupPhotos({ image, targets, defaultUrl }) {
   }
   appearance(library.styles[library.active]);
   const resize = new ResizeObserver(refresh);
-  for (const element of [image, ...targets]) resize.observe(element);
+  for (const element of [image, ...targets, ...chromeTargets]) resize.observe(element);
   window.addEventListener('resize', refresh);
   document.fonts?.ready.then(refresh);
 
