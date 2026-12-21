@@ -41,16 +41,20 @@ try{
    // entire icon. Check the rendered glyph and keyboard focus at 390px.
    const glyph=p.locator('#today-button svg')
    const rect=await glyph.boundingBox()
-   const patch=await p.evaluate(({x,y,width,height})=>{
+   for(const pattern of ['detail','checkerboard']){
+   const patch=await p.evaluate(({x,y,width,height,pattern})=>{
     const c=document.createElement('canvas');c.width=innerWidth;c.height=innerHeight
     const g=c.getContext('2d')
     g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height)
-    g.fillStyle='#000';g.fillRect(x+2,y+2,width-4,height-4)
+    g.fillStyle='#000'
+    if(pattern==='detail') g.fillRect(x+2,y+2,width-4,height-4)
+    else for(let dy=0;dy<height;dy+=3)for(let dx=0;dx<width;dx+=3)
+     if((dx/3+dy/3)%2===0)g.fillRect(x+dx,y+dy,3,3)
     return c.toDataURL('image/png').split(',')[1]
-   },rect)
+   },{...rect,pattern})
    const old=await p.locator('#landscape').getAttribute('src')
    await p.locator('#scenery').click()
-   await p.locator('#photo-file').setInputFiles({name:'Local dark detail.png',mimeType:'image/png',buffer:Buffer.from(patch,'base64')})
+   await p.locator('#photo-file').setInputFiles({name:pattern+'.png',mimeType:'image/png',buffer:Buffer.from(patch,'base64')})
    await p.waitForFunction(old=>{const img=document.querySelector('#landscape');return img.src!==old&&img.complete&&img.src.startsWith('blob:')&&!document.querySelector('#panel').open},old)
    await p.mouse.move(100,100)
    await p.locator('.focus-brand').focus()
@@ -58,12 +62,19 @@ try{
    assert.equal(await p.evaluate(()=>document.activeElement.id),'today-button')
    assert.ok(await p.locator('#today-button').evaluate(el=>el.matches(':focus-visible')))
    const shot=async()=> (await glyph.screenshot()).toString('base64')
-   const ink=await glyph.evaluate(el=>getComputedStyle(el).stroke)
    const withInk=await shot()
    await glyph.evaluate(el=>el.style.opacity='0')
    const background=await shot()
    await glyph.evaluate(el=>el.style.removeProperty('opacity'))
-   const contrast=await p.evaluate(async({withInk,background,ink})=>{
+   // The changed-pixel color can be ink OR its outline. Measure both against
+   // the actual photo, with a glyph-only mask to count missing stroke pixels.
+   const mask=(await glyph.screenshot({style:`
+    body {background:#fff!important}
+    .landscape {visibility:hidden!important}
+    #today-button {background:transparent!important}
+    #today-button svg {stroke:#000!important;filter:none!important}
+   `})).toString('base64')
+   const contrast=await p.evaluate(async({withInk,background,mask})=>{
     const c=document.createElement('canvas'),g=c.getContext('2d',{willReadFrequently:true})
     async function pixels(data){
      const image=new Image();image.src='data:image/png;base64,'+data;await image.decode()
@@ -74,17 +85,25 @@ try{
      const v=rgb[i]/255;return sum+weight*(v<=.04045?v/12.92:((v+.055)/1.055)**2.4)
     },0)}
     function ratio(a,b){return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)}
-    const fore=await pixels(withInk),back=await pixels(background)
-    const stroke=lum(ink.match(/\d+/g).slice(0,3).map(Number)), ratios=[]
-    for(let i=0;i<fore.length;i+=4){
-     const fg=lum(fore.subarray(i,i+3)),bg=lum(back.subarray(i,i+3))
-     if(ratio(fg,bg)>=3) ratios.push(ratio(stroke,bg))
+    const fore=await pixels(withInk),back=await pixels(background),shape=await pixels(mask)
+    let total=0, supported=0
+    const index=(x,y)=>(y*c.width+x)*4
+    const visible=(x,y)=>{
+     if(x<0||x>=c.width||y<0||y>=c.height)return false
+     const i=index(x,y)
+     return ratio(lum(fore.subarray(i,i+3)),lum(back.subarray(i,i+3)))>=3
     }
-    return {visiblePixels:ratios.length, inkRatio:Math.min(...ratios)}
-   },{withInk,background,ink})
-   assert.ok(contrast.visiblePixels>=12&&contrast.inkRatio>=4.5,JSON.stringify(contrast))
+    for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){
+     if(shape[index(x,y)]>=80)continue
+     total++
+     if([[0,0],[0,1],[0,-1],[1,0],[-1,0]].some(([dx,dy])=>visible(x+dx,y+dy)))supported++
+    }
+    return {total,supported}
+   },{withInk,background,mask})
+   assert.ok(contrast.total>=12&&contrast.supported/contrast.total>=.9,JSON.stringify(contrast))
    assert.equal(await p.locator('header nav').evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(0, 0, 0, 0)')
-   console.log('PASS local toolbar detail',JSON.stringify(contrast))
+   console.log('PASS local toolbar',pattern,JSON.stringify(contrast))
+   }
    const before=await p.locator(selector).evaluateAll(els=>els.map(el=>el.style.getPropertyValue('--ink')))
    await p.locator('#scenery').click()
    await p.getByText('Clock appearance',{exact:true}).click()
