@@ -167,6 +167,10 @@ export async function setupPhotos({ image, targets, chromeTargets = [], defaultU
         if (target.id === 'time') palette = colors;
         target.style.setProperty('--ink', ink);
         target.style.setProperty('--scrim', scrim);
+        if (chrome) {
+          const edge = scrim === 'transparent' ? 'transparent' : scrim.startsWith('rgba(255') ? '#fffc' : '#14191ecc';
+          target.style.setProperty('--ink-edge', edge);
+        }
       }
     });
   }

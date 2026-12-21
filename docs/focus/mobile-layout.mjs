@@ -25,8 +25,8 @@ try {
   await page.getByText('还没有待办',{exact:true}).waitFor()
   assert.deepEqual(await page.locator('#today-panel').evaluate(el=>{
     const style=getComputedStyle(el), backdrop=getComputedStyle(el,'::backdrop');
-    return [style.backgroundColor, style.borderTopWidth, style.boxShadow, backdrop.backgroundImage.startsWith('linear-gradient')]
-  }),['rgba(0, 0, 0, 0)','0px','none',true])
+    return [style.backgroundColor !== 'rgba(0, 0, 0, 0)', style.borderTopWidth, backdrop.backgroundColor, backdrop.backgroundImage]
+  }),[true,'1px','rgba(0, 0, 0, 0)','none'])
   const geometry=await page.locator('#today-form').evaluate(el=>{const [a,b]=el.children;const r=a.getBoundingClientRect(),s=b.getBoundingClientRect();return [r.y===s.y,s.width>=44,s.height>=43.9,getComputedStyle(b).whiteSpace]})
   assert.deepEqual(geometry,[true,true,true,'nowrap'])
   const input=page.locator('#today-input'); await input.fill('读十页书')
